@@ -95,12 +95,11 @@ The folder READMEs have the commands. In the order of the report:
 
 ## Authors
 
-- **Xuyan Huang** proposed the project and built the benchmark, the constraint SFT data and the GRPO training
-  (`bench/`).
+- **Xuyan Huang** proposed the project and built the benchmark, the constraint SFT data and the GRPO training.
 - **Ziheng Shangguan** built the note-list data set, wrote the SFT training code used for both SFT models, trained
-  the note-list models and ran GRPO from them (`relabel/`, `scripts/`, `train/`, `tests/`).
+  the note-list models and ran GRPO from them.
 - **Zhuyue Zhang** generated model samples and evaluated them with CLaMP 3, and wrote the scoring pipeline and the
-  MIDI-to-audio renderer for that evaluation (`eval/`).
+  MIDI-to-audio renderer for that evaluation.
 
 
 ## Sources and licences
