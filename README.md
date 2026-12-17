@@ -58,34 +58,6 @@ What the experiments show:
 - **Cost.** The CLaMP 3 match to the caption of note-list SFT + GRPO falls from 6.4 to 5.3 when the constraint
   sentences are added to the prompt; the base model and the two SFT models change by 0.3 or less.
 
-## Repository layout
-
-| Folder | What is in it | Start here |
-|---|---|---|
-| `bench/` | The benchmark (`v3/`, built on the checks in `v0/` and the scoring by stop time in `v2/`), the constraint SFT data (`sft/`), GRPO (`rl/`), vLLM sampling and the stripped captions (`oscar/`), with the results of every run | [`bench/README.md`](bench/README.md) |
-| `relabel/`, `scripts/` | Note-list data, scoring and reports. `relabel/` is the shared library: text and token formats, decoding, metrics | [`scripts/README.md`](scripts/README.md) |
-| `train/` | The LoRA trainer used for both SFT models, generation, and the jobs that run the benchmark and GRPO from the note-list model | [`train/README.md`](train/README.md) |
-| `eval/` | CLaMP 3 match to the caption, with the MIDI-to-audio renderer | [`eval/README.md`](eval/README.md) |
-| `tests/` | pytest suite for `relabel/`, `scripts/` and `train/` (CPU, no model) | |
-
-## From the report to the code
-
-| In the report | Code | Stored results |
-|---|---|---|
-| Benchmark prompts: captions without key, tempo, meter or chords, one sentence per constraint, 15 combinations × 1,000 prompts | `bench/oscar/captions/strip_captions.py`, `bench/v3/prompts_v3.py`; rules in `bench/v3/SPEC.md` | `bench/v3/main.jsonl`, `bench/oscar/captions/` |
-| Sampling: 2,046 tokens, temperature 1.0, top-p 0.98, top-k 50 | `bench/oscar/gen_vllm.py`; jobs `bench/v3/bench_v3_job.sh` (SFT checkpoints) and `bench/rl/bench_adapter_job.sh` (RL adapters) | |
-| Scoring by stop time, chance level, instrument following | `bench/v3/score.py`, with the checks in `bench/v0/reward.py` | `bench/v3/results/` |
-| Constraint SFT data | `bench/sft/build_sft.py`, job `bench/sft/build_sft_v5_job.sh` | `bench/sft/results/sft_v5_*` |
-| Note-list SFT data | `relabel/`, `scripts/01`–`25` | |
-| SFT training (both SFT models) | `train/sft_lora.py`; jobs `bench/sft/train_job.sh` and `train/jobs/train.sbatch` | |
-| Reward with the chance term and guards, per-note credit, GRPO | `bench/rl/reward_rl.py`, `bench/rl/credit.py`, `bench/rl/grpo.py`; job `bench/rl/rl_job.sh` | `bench/rl/runs/<run>/`: settings and per-step logs |
-| GRPO from the base model and from constraint SFT | `bench/rl/grpo.py` | `bench/rl/runs/rl_v3_keyrange_base/`, `bench/rl/runs/rl_v3_keyrange/` |
-| GRPO from note-list SFT, and the full-data variant | `train/jobs/rl_v3_sftv0.sh`, `train/jobs/full_v3.sh`: the same recipe, only the starting model changed | |
-| Ablations, range study, paired ranges, reading probe | `bench/rl/` (`pairs.py`, `read_probe.py`); one section per run in `bench/rl/README.md` | `bench/rl/runs/` |
-| Note-list task and paired bootstrap intervals | `scripts/21_eval_sft.py`, `22_compare_sft.py`, `24_test_set_report.py`, `46_bench_v3_paired.py` | |
-| Match to the caption (CLaMP 3, as MIDI and as audio) | `eval/` | |
-
-[`bench/README.md`](bench/README.md) lists the run name and the result files behind each model of the report.
 
 ## Setup
 
@@ -123,46 +95,6 @@ The folder READMEs have the commands. In the order of the report:
 5. **CLaMP 3.** `bash eval/submit_all.sh RUN MODEL_NAME MODEL_PATH` for a merged model
    ([`eval/README.md`](eval/README.md)).
 
-## Tests
-
-These run on a CPU without a model:
-
-```bash
-python -m pytest tests/
-python bench/v0/test_v0.py
-python bench/v1/test_v1.py
-python bench/v3/test_v3.py
-python bench/sft/test_build_sft.py
-```
-
-`bench/rl/test_rl.py` needs torch as well. Tests in `tests/` that need generated data are skipped when it is
-missing.
-
-## Not in the repository
-
-- Model weights, LoRA adapters and merged models.
-- Raw generations and per-sample scores (about 2.9 GB for the benchmark runs alone), rendered audio and CLaMP 3
-  embeddings.
-- MidiCaps itself, and the note-list data, results and reports that `scripts/` builds from it: `data/`, `runs/`,
-  `docs/` and `logs/` are ignored by git.
-
-## History
-
-The three parts were developed separately and put together for this release: the benchmark, constraint SFT and GRPO
-(`bench/`), the CLaMP 3 evaluation (`eval/`), and note-list SFT with its benchmark scores and GRPO from it
-(`relabel/`, `scripts/`, `train/`, `tests/`). The scripts in `scripts/` and `train/` use `bench/` directly. The GRPO
-runs from the note-list model used an earlier version of `bench/`, from before the range study; the final one has
-the same scoring code and prompts, and adds the range study's options to `bench/rl/grpo.py` and `credit.py`. Scripts
-for the first two versions of the benchmark (v0 and v2) on the note-list models, which the report does not use, are
-not included.
-
-## Limitations
-
-- Each model was trained once, with one seed, and there was no listening study.
-- No model follows one-sided ranges, banned intervals or the difference between four and eight notes.
-- Both changes that teach range have side effects: paired ranges hurt the constraints that earn no reward, and GRPO
-  from note-list SFT narrows the parts.
-- Only MIDI-LLM was trained, and outputs are scored at fixed stop times instead of teaching the model when to stop.
 
 ## Authors
 
