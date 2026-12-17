@@ -36,9 +36,6 @@ model follows the request. GRPO rows are step 390 of the same recipe.
 | Constraint SFT + GRPO | 30.3 | 24.4 (10.5) | 22.3 | **98.5** (11.8) | 15.5 (14.1) | 46.4 | **45.7** |
 | Note-list SFT + GRPO | **38.3** | **33.7** (13.8) | **31.2** | 96.7 (14.8) | **37.5** (16.8) | 13.4 | 31.4 |
 
-Limit 1: each instrument plays one note at a time. Instr.: every instrument named in the caption plays at least 8
-notes (chance about 11). Banned intervals and the limit of 4 vs 8 notes stay at chance for every model. The
-note-list rows are compared with a separate run of the base model, which scores 8.4 (7.4) at 20 s.
 
 What the experiments show:
 
