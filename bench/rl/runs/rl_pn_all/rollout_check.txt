@@ -1,0 +1,35 @@
+== rl_pn_all/step_00001.jsonl: 128 samples, 67% pass the RL gates
+  key        n  72   own  19.4%   other   0.9%
+  range      n  64   own   0.0%   other   1.6%
+  polyphony  n  56   own  28.6%   other  18.0%   line when asked for 1:   8.3% (n 24)   line when asked for 4 or 8:   0.0% (n 32)
+  intervals  n  72   own   8.3%   other   9.1%
+  music, prompts with a key    (n  52): pitch classes 8.42, effective 6.43, texture 2.69, note length 0.22 s, last onset 47 s
+  music, prompts without a key (n  34): pitch classes 9.03, effective 6.76, texture 2.43, note length 0.18 s, last onset 48 s
+== rl_pn_all/step_00011.jsonl: 128 samples, 78% pass the RL gates
+  key        n  88   own  36.4%   other   2.6%
+  range      n  64   own   1.6%   other   0.9%
+  polyphony  n  72   own  31.9%   other  25.0%   line when asked for 1:   0.0% (n 16)   line when asked for 4 or 8:   1.8% (n 56)
+  intervals  n  72   own  16.7%   other  17.5%
+  music, prompts with a key    (n  75): pitch classes 7.40, effective 5.52, texture 2.62, note length 0.25 s, last onset 43 s
+  music, prompts without a key (n  25): pitch classes 9.00, effective 6.50, texture 2.52, note length 0.21 s, last onset 47 s
+== rl_pn_all/step_00021.jsonl: 128 samples, 90% pass the RL gates
+  key        n  72   own  58.3%   other   4.9%
+  range      n  80   own  11.2%   other   5.8%
+  polyphony  n  72   own  58.3%   other  55.0%   line when asked for 4 or 8:   1.4% (n 72)
+  intervals  n  72   own  15.3%   other  12.7%
+  music, prompts with a key    (n  60): pitch classes 6.78, effective 4.75, texture 2.59, note length 0.26 s, last onset 59 s
+  music, prompts without a key (n  55): pitch classes 7.98, effective 5.51, texture 2.43, note length 0.18 s, last onset 41 s
+== rl_pn_all/step_00031.jsonl: 128 samples, 84% pass the RL gates
+  key        n  64   own  85.9%   other   2.6%
+  range      n  72   own   4.2%   other   2.8%
+  polyphony  n  56   own  37.5%   other  30.2%   line when asked for 4 or 8:   0.0% (n 56)
+  intervals  n  88   own   9.1%   other   9.1%
+  music, prompts with a key    (n  60): pitch classes 6.80, effective 5.17, texture 3.20, note length 0.50 s, last onset 35 s
+  music, prompts without a key (n  48): pitch classes 8.00, effective 5.59, texture 3.08, note length 0.39 s, last onset 44 s
+== rl_pn_all/step_00041.jsonl: 128 samples, 97% pass the RL gates
+  key        n  48   own  83.3%   other   0.4%
+  range      n  72   own   1.4%   other   1.6%
+  polyphony  n  72   own  62.5%   other  37.5%   line when asked for 4 or 8:   0.0% (n 72)
+  intervals  n  72   own  20.8%   other  15.8%
+  music, prompts with a key    (n  46): pitch classes 7.13, effective 5.19, texture 4.32, note length 0.42 s, last onset 33 s
+  music, prompts without a key (n  78): pitch classes 7.83, effective 5.47, texture 3.07, note length 0.34 s, last onset 33 s

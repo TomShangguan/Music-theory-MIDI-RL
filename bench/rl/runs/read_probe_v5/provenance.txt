@@ -1,0 +1,6 @@
+job 10137294 node gpu3004.oscar.ccv.brown.edu 2026-12-05T13:52:37-05:00 n 400
+281d53e7618906c533ce23f83ab1244d6a3bd9a9c8808d495337b37c4af3cfdd  bench/rl/read_probe.py
+b93a9ab2c08bfc344c554b7c2ea00ad3a27ad883fb6d453a20614caf0c9d264d  bench/rl/grpo.py
+b97e73eb6a1ca3758dc4d14376de276413ecc67844e3d521594914088ef11e35  bench/rl/credit.py
+e8515fd4b224171567c83e5df380e58d4b89133277a0e8b35013bad70e17503c  bench/v3/prompts_v3.py
+f8c445dae52d5bf1be0bb8b90e28a3925af337c54b9ba331bb7cda8bfef623a5  bench/v0/prompts.py

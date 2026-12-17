@@ -1,0 +1,9 @@
+== bench/rl/runs/rl_v3_range8: advantages replayed on the saved samples, blocks of 6 saved steps
+    steps    notes    out     adv in / out      tok in / out   |  key notes    out     adv in / out
+   1-26     170565  28.2%   +0.309 / -0.684   +0.268 / -0.678   |         0   nan%   +nan / +nan
+  31-56     177548  26.6%   +0.296 / -0.728   +0.255 / -0.710   |         0   nan%   +nan / +nan
+  61-86     184067  21.0%   +0.243 / -0.794   +0.207 / -0.767   |         0   nan%   +nan / +nan
+  91-116    162700  23.7%   +0.267 / -0.740   +0.224 / -0.725   |         0   nan%   +nan / +nan
+ 121-146    184564  22.6%   +0.238 / -0.763   +0.214 / -0.733   |         0   nan%   +nan / +nan
+ 151-176    194925  24.9%   +0.246 / -0.676   +0.221 / -0.651   |         0   nan%   +nan / +nan
+ 181-206    192358  27.2%   +0.242 / -0.590   +0.206 / -0.571   |         0   nan%   +nan / +nan

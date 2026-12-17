@@ -1,0 +1,81 @@
+{
+ "model": "Qwen/Qwen3.8-27B-FP8",
+ "revision_arg": "c3a462cc3d38cf351f3b26cbd763469eeb74ef81",
+ "vllm": "0.32.0",
+ "no_thinking": true,
+ "language_model_only": true,
+ "gpu_mem": 0.94,
+ "max_num_seqs": 128,
+ "kv_cache_dtype": null,
+ "max_model_len": 4096,
+ "rows": 8419,
+ "offset": 0,
+ "startup_s": 108.4,
+ "rounds": [
+  {
+   "round": 0,
+   "n_sent": 8419,
+   "s": 1973.4,
+   "problems": 205,
+   "by_reason": {
+    "tempo": 75,
+    "key": 22,
+    "chord": 105,
+    "added": 4,
+    "meter": 1
+   }
+  },
+  {
+   "round": 1,
+   "n_sent": 205,
+   "s": 59.6,
+   "problems": 10,
+   "by_reason": {
+    "chord": 9,
+    "tempo": 1
+   }
+  },
+  {
+   "round": 2,
+   "n_sent": 10,
+   "s": 10.3,
+   "problems": 4,
+   "by_reason": {
+    "chord": 4
+   }
+  },
+  {
+   "round": 3,
+   "n_sent": 4,
+   "s": 2.9,
+   "problems": 0,
+   "by_reason": {}
+  }
+ ],
+ "round0_finish": {
+  "stop": 8419
+ },
+ "example_raw_output": "A classical piece, likely part of a film soundtrack, featuring a string ensemble of violin, cello, and viola. The composition evokes a dark yet relaxing atmosphere, with a cinematic and slightly romantic feel.",
+ "gen_s": 2046.2,
+ "gen_tokens": 349805,
+ "captions_per_s_round0": 4.27,
+ "captions_per_s_total": 4.11,
+ "revision": "c3a462cc3d38cf351f3b26cbd763469eeb74ef81",
+ "quantization": "fp8 (e4m3)",
+ "kept": 8419,
+ "rejected": 0,
+ "rejected_by_reason": {},
+ "kept_by_repair_round": {
+  "0": 8214,
+  "1": 195,
+  "2": 6,
+  "3": 4
+ },
+ "rejected_by_rounds_used": {},
+ "soft_flags_all_rows": {
+  "lost_instrument": 2
+ },
+ "soft_flags_kept": {
+  "lost_instrument": 2
+ }
+}

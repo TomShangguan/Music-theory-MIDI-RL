@@ -1,0 +1,4 @@
+job 10232168 node gpu3002.oscar.ccv.brown.edu shard 0/1 n 1 seed 0 model ~/scratch/midi_rl_oscar/rl/merged/rl_v3_keyrange_base_step390 2026-12-07T15:58:24-05:00
+cd813ec9de5c12cfc41167db3226a4a104471de3481e156afbb64b0bc29d068a  gen_vllm.py
+580379b6fb620562220779802a7a5e5dbe935d0cd292739a41452b06d5b89c9e  ~/midi_rl_oscar/rl_code/bench/v3/main.jsonl
+a5b10dab0c06d02259db428687f8f3263cab39e0cd9d563ad1d3e641fe2108cb  ~/scratch/midi_rl_oscar/rl/rl_v3_keyrange_base/adapters/step_00390/adapter_model.safetensors

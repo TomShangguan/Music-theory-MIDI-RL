@@ -1,0 +1,90 @@
+{
+ "model": "Qwen/Qwen3.8-27B-FP8",
+ "revision_arg": "c3a462cc3d38cf351f3b26cbd763469eeb74ef81",
+ "vllm": "0.32.0",
+ "no_thinking": true,
+ "language_model_only": true,
+ "gpu_mem": 0.94,
+ "max_num_seqs": 128,
+ "kv_cache_dtype": null,
+ "max_model_len": 4096,
+ "rows": 8419,
+ "offset": 8419,
+ "startup_s": 79.7,
+ "rounds": [
+  {
+   "round": 0,
+   "n_sent": 8419,
+   "s": 1982.9,
+   "problems": 168,
+   "by_reason": {
+    "key": 31,
+    "chord": 78,
+    "tempo": 63,
+    "added": 3,
+    "meter": 2
+   }
+  },
+  {
+   "round": 1,
+   "n_sent": 168,
+   "s": 49.3,
+   "problems": 6,
+   "by_reason": {
+    "chord": 5,
+    "tempo": 1
+   }
+  },
+  {
+   "round": 2,
+   "n_sent": 6,
+   "s": 4.1,
+   "problems": 4,
+   "by_reason": {
+    "chord": 3,
+    "tempo": 1
+   }
+  },
+  {
+   "round": 3,
+   "n_sent": 4,
+   "s": 3.6,
+   "problems": 3,
+   "by_reason": {
+    "chord": 2,
+    "tempo": 1
+   }
+  }
+ ],
+ "round0_finish": {
+  "stop": 8419
+ },
+ "example_raw_output": "This short electronic song is characterized by its energetic and melodic nature, evoking a sense of happiness and epic grandeur that would be well-suited for film.",
+ "gen_s": 2040.0,
+ "gen_tokens": 346333,
+ "captions_per_s_round0": 4.25,
+ "captions_per_s_total": 4.13,
+ "revision": "c3a462cc3d38cf351f3b26cbd763469eeb74ef81",
+ "quantization": "fp8 (e4m3)",
+ "kept": 8416,
+ "rejected": 3,
+ "rejected_by_reason": {
+  "chord": 2,
+  "tempo": 1
+ },
+ "kept_by_repair_round": {
+  "0": 8251,
+  "1": 162,
+  "2": 2,
+  "3": 1
+ },
+ "rejected_by_rounds_used": {
+  "3": 3
+ },
+ "soft_flags_all_rows": {
+  "lost_instrument": 2
+ },
+ "soft_flags_kept": {
+  "lost_instrument": 2
+ }
+}

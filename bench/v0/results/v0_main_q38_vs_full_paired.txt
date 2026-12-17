@@ -1,0 +1,24 @@
+paired items 15000 (A 15000, B 15000)
+
+gate                               A 0.924  B 0.974  B-A +0.050 [+0.045, +0.055]  n=15000
+hit max_tokens                     A 0.133  B 1.000  B-A +0.867 [+0.861, +0.872]  n=15000
+pass@1 (all constraints)           A 0.071  B 0.045  B-A -0.026 [-0.031, -0.022]  n=15000
+mean partial                       A 0.704  B 0.737  B-A +0.032 [+0.027, +0.037]  n=15000
+pass@1, 1 constraint(s)            A 0.176  B 0.115  B-A -0.062 [-0.075, -0.049]  n=4000
+pass@1, 2 constraint(s)            A 0.049  B 0.029  B-A -0.019 [-0.026, -0.012]  n=6000
+pass@1, 3 constraint(s)            A 0.018  B 0.010  B-A -0.008 [-0.013, -0.004]  n=4000
+pass@1, 4 constraint(s)            A 0.003  B 0.002  B-A -0.001 [-0.005, +0.004]  n=1000
+
+per type, items where both samples pass the gate (strict pass / partial / shuffled pass):
+key pass                           A 0.094  B 0.059  B-A -0.035 [-0.043, -0.026]  n=7189
+key partial                        A 0.718  B 0.717  B-A -0.001 [-0.006, +0.005]  n=7189
+key shuffled pass                  A 0.033  B 0.016  B-A -0.016 [-0.021, -0.011]  n=7189
+range pass                         A 0.035  B 0.020  B-A -0.015 [-0.020, -0.010]  n=7176
+range partial                      A 0.618  B 0.615  B-A -0.003 [-0.009, +0.003]  n=7176
+range shuffled pass                A 0.034  B 0.020  B-A -0.014 [-0.019, -0.009]  n=7176
+polyphony pass                     A 0.363  B 0.271  B-A -0.092 [-0.105, -0.079]  n=7190
+polyphony partial                  A 0.742  B 0.722  B-A -0.020 [-0.027, -0.013]  n=7190
+polyphony shuffled pass            A 0.391  B 0.299  B-A -0.092 [-0.107, -0.078]  n=7190
+intervals pass                     A 0.242  B 0.143  B-A -0.099 [-0.112, -0.087]  n=7206
+intervals partial                  A 0.973  B 0.971  B-A -0.001 [-0.002, +0.000]  n=7206
+intervals shuffled pass            A 0.235  B 0.145  B-A -0.090 [-0.102, -0.079]  n=7206

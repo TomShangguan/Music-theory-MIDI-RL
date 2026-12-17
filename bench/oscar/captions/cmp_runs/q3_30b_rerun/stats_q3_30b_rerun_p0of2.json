@@ -1,0 +1,105 @@
+{
+ "model": "Qwen/Qwen3-30B-A3B-Instruct-2507-FP8",
+ "revision_arg": null,
+ "vllm": "0.32.0",
+ "no_thinking": false,
+ "language_model_only": false,
+ "gpu_mem": 0.9,
+ "max_num_seqs": null,
+ "kv_cache_dtype": null,
+ "max_model_len": 4096,
+ "rows": 8419,
+ "offset": 0,
+ "startup_s": 115.7,
+ "rounds": [
+  {
+   "round": 0,
+   "n_sent": 8419,
+   "s": 196.0,
+   "problems": 2953,
+   "by_reason": {
+    "tempo": 1667,
+    "meter": 571,
+    "added": 541,
+    "chord": 1209,
+    "key": 207
+   }
+  },
+  {
+   "round": 1,
+   "n_sent": 2953,
+   "s": 83.4,
+   "problems": 1016,
+   "by_reason": {
+    "chord": 588,
+    "tempo": 321,
+    "meter": 116,
+    "key": 47,
+    "added": 349
+   }
+  },
+  {
+   "round": 2,
+   "n_sent": 1016,
+   "s": 40.2,
+   "problems": 656,
+   "by_reason": {
+    "added": 165,
+    "tempo": 200,
+    "meter": 121,
+    "chord": 444,
+    "key": 43
+   }
+  },
+  {
+   "round": 3,
+   "n_sent": 656,
+   "s": 19.4,
+   "problems": 533,
+   "by_reason": {
+    "chord": 378,
+    "tempo": 159,
+    "meter": 97,
+    "added": 149,
+    "key": 32
+   }
+  }
+ ],
+ "round0_finish": {
+  "stop": 8419
+ },
+ "example_raw_output": "A slow-paced classical piece, likely part of a film soundtrack, featuring a string ensemble of violin, cello, and viola. The composition evokes a dark yet relaxing atmosphere, with a cinematic and slightly romantic feel.",
+ "gen_s": 339.8,
+ "gen_tokens": 576068,
+ "captions_per_s_round0": 42.95,
+ "captions_per_s_total": 24.77,
+ "revision": "5a5a776300a41aaa681dd7ff0106608ef2bc90db",
+ "quantization": "fp8 (e4m3)",
+ "kept": 7886,
+ "rejected": 533,
+ "rejected_by_reason": {
+  "chord": 378,
+  "tempo": 159,
+  "meter": 97,
+  "added": 149,
+  "key": 32
+ },
+ "kept_by_repair_round": {
+  "0": 5466,
+  "1": 1963,
+  "2": 364,
+  "3": 93
+ },
+ "rejected_by_rounds_used": {
+  "0": 217,
+  "1": 48,
+  "2": 49,
+  "3": 219
+ },
+ "soft_flags_all_rows": {
+  "lost_instrument": 7
+ },
+ "soft_flags_kept": {
+  "lost_instrument": 5
+ }
+}

@@ -1,0 +1,3 @@
+wrote 45506 train and 2458 val rows to /users/xhuan175/scratch/midi_rl_oscar/sft/data/sft_v1_tokens.jsonl; dropped 0
+prompt length (ids): median 77, max 157
+rows cut to fit 2048 ids: 7884, by a median of 75 tokens (max 132)

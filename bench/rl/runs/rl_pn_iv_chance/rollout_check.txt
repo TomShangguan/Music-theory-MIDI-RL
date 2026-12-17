@@ -1,0 +1,6 @@
+file                                                n       gate        req      other   bannable pairs/note   no_pairs        oct        pcs    pitches      len_s    texture
+rl_pn_iv_chance/step_00001.jsonl                  128      0.953      0.234      0.219     28.789      2.235      0.000      0.197      8.648     25.566      0.170      2.104
+rl_pn_iv_chance/step_00011.jsonl                  128      0.922      0.172      0.120     35.215      2.430      0.000      0.188      9.653     31.102      0.205      2.516
+rl_pn_iv_chance/step_00021.jsonl                  128      0.844      0.125      0.132     31.761      2.165      0.000      0.203      9.370     29.046      0.140      2.442
+rl_pn_iv_chance/step_00031.jsonl                  128      0.977      0.086      0.076     42.673      2.543      0.000      0.178      9.944     32.392      0.190      2.658
+rl_pn_iv_chance/step_00041.jsonl                  128      0.953      0.070      0.057     57.627      2.845      0.000      0.146     10.246     34.434      0.165      3.108

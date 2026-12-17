@@ -1,0 +1,8 @@
+job 9684439 node gpu2709.oscar.ccv.brown.edu shard 0/2 n 1 seed 0 model ~/scratch/midi_rl_oscar/sft/merged/sft_v2_s1357_step1357 2026-11-27T13:51:40-05:00
+cd813ec9de5c12cfc41167db3226a4a104471de3481e156afbb64b0bc29d068a  gen_vllm.py
+d6e02b1d993fd721f6c8890b236218b27dc7ad6d3deceb4a08579f02620c798c  main_p148.jsonl
+ee6e16bf7df47c4f23e5b8231b2445ca5ced8af4d0e6e7a8f15b52ce45310e3b  ~/scratch/midi_rl_oscar/sft/ckpt/sft_v2_s1357/checkpoint-1357/adapter_model.safetensors
+job 9684440 node gpu2709.oscar.ccv.brown.edu shard 1/2 n 1 seed 0 model ~/scratch/midi_rl_oscar/sft/merged/sft_v2_s1357_step1357 2026-11-27T14:25:24-05:00
+cd813ec9de5c12cfc41167db3226a4a104471de3481e156afbb64b0bc29d068a  gen_vllm.py
+d6e02b1d993fd721f6c8890b236218b27dc7ad6d3deceb4a08579f02620c798c  main_p148.jsonl
+ee6e16bf7df47c4f23e5b8231b2445ca5ced8af4d0e6e7a8f15b52ce45310e3b  ~/scratch/midi_rl_oscar/sft/ckpt/sft_v2_s1357/checkpoint-1357/adapter_model.safetensors

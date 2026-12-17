@@ -1,0 +1,7 @@
+﻿ssh : xhuan175@127.0.0.1: Permission denied ().
+At line:1 char:302
++ ... tch {} } }; ssh -o BatchMode=yes -o ConnectTimeout=15 -o ForwardX11=n ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (xhuan175@127.0....sion denied ().:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 

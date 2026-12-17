@@ -1,0 +1,15 @@
+v3_rl_v3_pairs_target_w1_step190: 8000 samples cut at 20 s (16 fail the gate and are left out). Rates are over the parts whose instrument plays.
+
+wording   kind      parts   play      met /  other    share /  other    r low  r high
+seen      window     4560  92.3%    17.7% /  14.4%    83.3% /  80.7%    0.135   0.044
+seen      floor      2236  92.0%    26.4% /  24.7%    85.4% /  84.1%    0.110     nan
+seen      ceiling    1515  91.1%    13.0% /  11.7%    84.6% /  83.0%      nan   0.078
+seen      any        8311  92.0%    19.2% /  16.7%    84.1% /  82.0%    0.303   0.224
+held out  window     1497  92.6%    18.3% /  15.9%    83.9% /  82.2%    0.039   0.039
+held out  floor       772  91.7%     9.9% /  11.4%    74.2% /  71.4%    0.231     nan
+held out  ceiling     540  90.7%     2.2% /   2.2%    57.8% /  55.6%      nan   0.139
+held out  any        2809  92.0%    13.0% /  12.1%    76.3% /  74.2%    0.068  -0.047
+all       window     6057  92.4%    17.9% /  14.8%    83.4% /  81.0%    0.114   0.043
+all       floor      3008  91.9%    22.2% /  21.3%    82.5% /  80.8%    0.138     nan
+all       ceiling    2055  91.0%    10.2% /   9.3%    77.6% /  75.8%      nan   0.079
+all       any       11120  92.0%    17.6% /  15.6%    82.1% /  80.0%    0.250   0.156

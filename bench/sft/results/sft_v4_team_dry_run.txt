@@ -1,0 +1,23 @@
+## SLURM PROLOG ###############################################################
+##    Job ID : 9707272
+##  Job Name : sft-dryrun
+##  Nodelist : node1956
+##      CPUs : 
+##  Mem/Node : 98304 MB
+## Directory : /oscar/scratch/xhuan175/midi_rl_oscar/sft/logs
+##   Job Started : Fri Nov 27 11:04:06 PM EST 2026
+###############################################################################
+team code: TomShangguan/Verifiable-music-theory-rewards-for-Text-to-MIDI-Models main 3cd0d0d403f1cd76dcb65f0790d02ca65c621da9 (2026-11-21); files copied unchanged: train/sft_lora.py train/hf_common.py relabel/__init__.py relabel/sftdata.py relabel/sftfmt.py
+[sft] /users/xhuan175/scratch/midi_rl_oscar/sft/data/sft_v4_tokens.jsonl (REPLAY): train 416,328 rows, val 21,465; filters: none
+[sft] train tokens/epoch 323,203,744 (label 289,699,347); length q50 475 / max 2048; label tokens q50 384 / max 2016
+[sft] batch 64 rows per step in passes of <= 10,000 tokens and <= 4,096 label tokens; 6506 steps/epoch; total 6506 steps (1 epochs); warmup 196; batch order shuffled
+[sft] passes (epoch 1): 82,807 for 6506 steps (at most 32 in a step); rows per pass by level REPLAY 5.0; at most 9,840 tokens / 4,032 label tokens; padding 0.6%
+[sft] epoch 1: 6506 steps (partition of the train rows), 82,807 passes, 6505 steps with > 1 pass; budget or width problems 0 -> OK
+[sft] step 1 (REPLAY, 64 rows, longest 2,048): 32 passes of 2/2/2/2/2/2/2/2/2/2/2/2/2/2/2/2/2/2/2/2/2/2/2/2/2/2/2/2/2/2/2/2 rows; label tokens 126,105; slices of the collated step = pad_right of each pass -> OK
+[sft] step 6506 (REPLAY, 8 rows, longest 191): 1 pass of 8 rows; label tokens 768; slices of the collated step = pad_right of each pass -> OK
+[sft] val sftv4tokens (REPLAY): 21465 rows, 14,984,142 label tokens in 4122 passes (longest rows first) -> OK; train_log key eval_token_loss
+[sft] for comparison, the fixed micro-batch (4 rows) would put up to 7,995 label positions through lm_head in one pass (passes: at most 4,032)
+[sft] dry run (passes) -> OK
+exit code 0
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 3:04.26
+	Maximum resident set size (kbytes): 16825448

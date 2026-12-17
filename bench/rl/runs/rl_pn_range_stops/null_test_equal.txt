@@ -1,0 +1,12 @@
+== combos range, credit for all, stops 10/20/30, chance_cap 1.0, range_equal 0: 100 simulated steps of 128 prompt-blind samples
+mean advantage per note, by pitch (MIDI number; 48-53 is inside every range the generator asks for):
+   0-32: -0.0172 (share 2%)  33-47: -0.0277 (share 15%)  48-53: -0.0099 (share 10%)  54-65: +0.0093 (share 39%)  66-83: +0.0066 (share 31%)  84-127: -0.0066 (share 3%)
+push toward higher pitches: mean +0.0092, standard error 0.0071, one step's spread 0.0709, steps above 0: 54%
+== combos range, credit for all, stops 10/20/30, chance_cap 1.0, range_equal 0.5: 100 simulated steps of 128 prompt-blind samples
+mean advantage per note, by pitch (MIDI number; 48-53 is inside every range the generator asks for):
+   0-32: -0.0343 (share 2%)  33-47: -0.1118 (share 15%)  48-53: +0.2162 (share 10%)  54-65: +0.0862 (share 39%)  66-83: -0.1234 (share 31%)  84-127: -0.0195 (share 3%)
+push toward higher pitches: mean -0.0299, standard error 0.0065, one step's spread 0.0649, steps above 0: 28%
+== combos range, credit for all, stops 10/20/30, chance_cap 1.0, range_equal 1: 100 simulated steps of 128 prompt-blind samples
+mean advantage per note, by pitch (MIDI number; 48-53 is inside every range the generator asks for):
+   0-32: -0.0506 (share 2%)  33-47: -0.1965 (share 15%)  48-53: +0.4507 (share 10%)  54-65: +0.1649 (share 39%)  66-83: -0.2582 (share 31%)  84-127: -0.0325 (share 3%)
+push toward higher pitches: mean -0.0710, standard error 0.0054, one step's spread 0.0543, steps above 0: 11%

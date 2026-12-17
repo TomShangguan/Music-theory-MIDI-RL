@@ -1,0 +1,94 @@
+{
+ "model": "Qwen/Qwen3.8-27B-FP8",
+ "revision": "c3a462cc3d38cf351f3b26cbd763469eeb74ef81",
+ "quantization": "fp8 (e4m3)",
+ "vllm": "0.32.0",
+ "no_thinking": true,
+ "language_model_only": true,
+ "gpu_mem": 0.94,
+ "max_num_seqs": 128,
+ "kv_cache_dtype": null,
+ "max_model_len": 4096,
+ "parts": [
+  "stats_qwen38_27b_p0of2.json",
+  "stats_qwen38_27b_p1of2.json"
+ ],
+ "rows": 16838,
+ "startup_s": [
+  108.4,
+  79.7
+ ],
+ "gen_s": 4086.2,
+ "gen_tokens": 696138,
+ "captions_per_s_round0": 4.26,
+ "captions_per_s_total": 4.12,
+ "rounds": [
+  {
+   "round": 0,
+   "n_sent": 16838,
+   "s": 3956.3,
+   "problems": 373,
+   "by_reason": {
+    "tempo": 138,
+    "key": 53,
+    "chord": 183,
+    "added": 7,
+    "meter": 3
+   }
+  },
+  {
+   "round": 1,
+   "n_sent": 373,
+   "s": 108.9,
+   "problems": 16,
+   "by_reason": {
+    "chord": 14,
+    "tempo": 2
+   }
+  },
+  {
+   "round": 2,
+   "n_sent": 16,
+   "s": 14.4,
+   "problems": 8,
+   "by_reason": {
+    "chord": 7,
+    "tempo": 1
+   }
+  },
+  {
+   "round": 3,
+   "n_sent": 8,
+   "s": 6.5,
+   "problems": 3,
+   "by_reason": {
+    "chord": 2,
+    "tempo": 1
+   }
+  }
+ ],
+ "round0_finish": {
+  "stop": 16838
+ },
+ "kept": 16835,
+ "rejected": 3,
+ "rejected_by_reason": {
+  "chord": 2,
+  "tempo": 1
+ },
+ "kept_by_repair_round": {
+  "0": 16465,
+  "1": 357,
+  "2": 8,
+  "3": 5
+ },
+ "rejected_by_rounds_used": {
+  "3": 3
+ },
+ "soft_flags_kept": {
+  "lost_instrument": 4
+ },
+ "soft_flags_all_rows": {
+  "lost_instrument": 4
+ }
+}

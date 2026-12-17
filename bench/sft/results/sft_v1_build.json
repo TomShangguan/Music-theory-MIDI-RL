@@ -1,0 +1,50 @@
+{
+ "captions": "bench/oscar/captions/midicaps_train10k_stripped_qwen38_27b.jsonl",
+ "files": 9995,
+ "files_with_rows": 9745,
+ "unreadable": 3,
+ "rows": 47964,
+ "with_midicaps_key": 9985,
+ "options": {
+  "lengths": [
+   192,
+   384,
+   768,
+   1536,
+   2046
+  ],
+  "seed": 0,
+  "slack": 3,
+  "max_width": 60,
+  "min_pairs": 16,
+  "caption_only": 0.1,
+  "val_share": 0.05
+ },
+ "diag": {
+  "no_gate_clip_1536": 17,
+  "no_gate_clip_192": 481,
+  "no_gate_clip_2046": 11,
+  "no_gate_clip_384": 138,
+  "no_gate_clip_768": 40,
+  "no_gate_top_line_192": 23,
+  "no_gate_top_line_384": 3,
+  "no_gate_top_line_768": 3,
+  "top_line_files": 1872,
+  "top_line_skipped_rest_layout": 23
+ },
+ "first_fail": null,
+ "errors": [
+  {
+   "error": "ValueError: min() arg is an empty sequence",
+   "caption_id": "1dfeec260ee6d3c013291231f35def21"
+  },
+  {
+   "error": "ValueError: min() arg is an empty sequence",
+   "caption_id": "6490f6776c26e28fe446f9746d46883e"
+  },
+  {
+   "error": "ValueError: min() arg is an empty sequence",
+   "caption_id": "dc46f7fb78918d9d12d60c905f7936a8"
+  }
+ ]
+}

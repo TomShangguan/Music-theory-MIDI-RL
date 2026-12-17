@@ -1,0 +1,59 @@
+15000 samples from 3 files, 15000 items
+
+group                                 items   gate  trunc   pass@1  partial   by type (pass rate)
+ALL                                   15000   0.97   1.00    0.045    0.737   intervals 0.14, key 0.06, polyphony 0.26, range 0.02
+k=1 (all combos)                       4000   0.98   1.00    0.115    0.738   intervals 0.12, key 0.09, polyphony 0.23, range 0.01
+k=2 (all combos)                       6000   0.97   1.00    0.029    0.732   intervals 0.13, key 0.06, polyphony 0.26, range 0.02
+k=3 (all combos)                       4000   0.98   1.00    0.010    0.741   intervals 0.16, key 0.06, polyphony 0.27, range 0.02
+k=4 (all combos)                       1000   0.98   1.00    0.002    0.740   intervals 0.14, key 0.03, polyphony 0.28, range 0.02
+key                                    1000   0.97   1.00    0.092    0.733   key 0.09
+range                                  1000   0.98   1.00    0.008    0.600   range 0.01
+polyphony                              1000   0.97   1.00    0.234    0.670   polyphony 0.23
+intervals                              1000   0.98   1.00    0.124    0.950   intervals 0.12
+key+range                              1000   0.98   1.00    0.006    0.646   key 0.06, range 0.02
+key+polyphony                          1000   0.95   1.00    0.024    0.679   key 0.06, polyphony 0.25
+key+intervals                          1000   0.97   1.00    0.027    0.821   intervals 0.12, key 0.06
+range+polyphony                        1000   0.97   1.00    0.019    0.630   polyphony 0.25, range 0.03
+range+intervals                        1000   0.98   1.00    0.016    0.778   intervals 0.14, range 0.02
+polyphony+intervals                    1000   0.97   1.00    0.084    0.838   intervals 0.14, polyphony 0.28
+key+range+polyphony                    1000   0.97   1.00    0.004    0.651   key 0.05, polyphony 0.25, range 0.03
+key+range+intervals                    1000   0.99   1.00    0.002    0.756   intervals 0.15, key 0.06, range 0.01
+key+polyphony+intervals                1000   0.98   1.00    0.023    0.796   intervals 0.16, key 0.06, polyphony 0.27
+range+polyphony+intervals              1000   0.97   1.00    0.010    0.761   intervals 0.17, polyphony 0.30, range 0.02
+key+range+polyphony+intervals          1000   0.98   1.00    0.002    0.740   intervals 0.14, key 0.03, polyphony 0.28, range 0.02
+
+pass@k: share of items where at least one of k samples meets every constraint (unbiased estimator).
+trunc: share of samples that hit max_tokens (finish_reason 'length'). With no time stop that is every sample; with a 15 s stop, capped samples are scored on the time they cover if they reach 12 s, else gated.
+
+== gate ==
+gated 392 / 15000: <16 pitched notes 142, >64 events at one onset 250, last onset < 12.0s (window only) 0; of the gated, hit max_tokens 392
+hit max_tokens 15000: passed gate 14608
+last onset (s): p10 13.8  median 28.5  p90 69.5  max 100.0;  >= 99 s (AMT time tokens end at 99.99 s): 470
+malformed tokens: 403 in 28 samples
+pitched notes scored (gated-in): median 459
+
+== per type, gate-passing samples: real vs shuffled constraint ==
+key        pass real 0.059  shuffled 0.017   (n=7787)
+           partial real    p10 0.34  median 0.78  >=0.95 0.20  >=0.9 0.31
+           partial shuffled p10 0.23  median 0.57  >=0.95 0.07  >=0.9 0.12
+range      pass real 0.020  shuffled 0.020   (n=7813)
+           partial real    p10 0.28  median 0.65  >=0.95 0.06  >=0.9 0.11
+           partial shuffled p10 0.26  median 0.64  >=0.95 0.06  >=0.9 0.11
+polyphony  pass real 0.271  shuffled 0.298   (n=7762)
+           partial real    p10 0.19  median 0.88  >=0.95 0.41  >=0.9 0.48
+           partial shuffled p10 0.13  median 0.90  >=0.95 0.44  >=0.9 0.50
+intervals  pass real 0.144  shuffled 0.145   (n=7809)
+           partial real    p10 0.93  median 0.98  >=0.95 0.81  >=0.9 0.97
+           partial shuffled p10 0.93  median 0.98  >=0.95 0.81  >=0.9 0.97
+
+== pass rate by value (gate-passing, items with that type) ==
+key wording: 0: 0.06, 1: 0.06, 2: 0.06, 3: 0.06
+key mode: major: 0.06, minor: 0.06
+key tonic (mean in-scale share): best F major 0.88, G major 0.86, D major 0.85, A major 0.85 | worst D# minor 0.55, A# minor 0.50, Gb major 0.44, Cb major 0.38
+range wording: 0: 0.02, 1: 0.02, 2: 0.02, 3: 0.02
+range width: 20: 0.01, 25: 0.01, 30: 0.03, 35: 0.05
+range low: 33: 0.02, 36: 0.02, 39: 0.02, 42: 0.02, 45: 0.02, 48: 0.02
+polyphony wording: 0: 0.27, 1: 0.28, 2: 0.26, 3: 0.27
+polyphony max: 1: 0.01, 2: 0.07, 3: 0.12, 4: 0.17, 5: 0.21, 6: 0.34, 7: 0.46, 8: 0.61
+intervals wording: 0: 0.15, 1: 0.14, 2: 0.14, 3: 0.14
+banned interval: 1: 0.16, 2: 0.08, 6: 0.16, 8: 0.08, 10: 0.09, 11: 0.16, 13: 0.18

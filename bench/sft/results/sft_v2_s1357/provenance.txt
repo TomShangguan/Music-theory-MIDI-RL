@@ -1,0 +1,8 @@
+job 9682663 node gpu2709.oscar.ccv.brown.edu 2026-11-27T10:19:53-05:00 run sft_v2_s1357 args '--micro-tokens 10000 --micro-labels 4096 --logging-steps 10 --max-steps 1357 --save-every 340 '
+team code: TomShangguan/Verifiable-music-theory-rewards-for-Text-to-MIDI-Models main 3cd0d0d403f1cd76dcb65f0790d02ca65c621da9 (2026-11-21); files copied unchanged: train/sft_lora.py train/hf_common.py relabel/__init__.py relabel/sftdata.py relabel/sftfmt.py
+465af7b0d3310e6121ac6b665759e35e1968fda2cfbb910991932448772c56c2  /users/xhuan175/midi_rl_oscar/team_sft/train/hf_common.py
+f16c5bc1659a4f11fecee0b942937832c4b3248980518e8f219214a68d8642ac  /users/xhuan175/midi_rl_oscar/team_sft/train/sft_lora.py
+79abb80c62a5f385a270204acc29ed72f3588b19968d501b33602f7a05a8a71c  /users/xhuan175/midi_rl_oscar/team_sft/relabel/__init__.py
+ac16b23208a8dbdda417d5eb412585560981bc2dfcd533ba369a9fb71b8cfecd  /users/xhuan175/midi_rl_oscar/team_sft/relabel/sftdata.py
+fdc46d75693707d144fd0ef09bcf8b540d28fde0a80c6330e386fc25b600fe34  /users/xhuan175/midi_rl_oscar/team_sft/relabel/sftfmt.py
+4f4c079f073789bd16f19e15787666c069a4c4bcbb43404832214fed95b69441  /users/xhuan175/scratch/midi_rl_oscar/sft/data/sft_v2_tokens.jsonl

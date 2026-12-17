@@ -1,0 +1,87 @@
+{
+ "key": {
+  "prompt": "A solo piano melody, a single melodic line with no chords or accompaniment, in 4/4 time at 120 BPM, in the key of C major.",
+  "n": 256,
+  "c": 133,
+  "pass@k": {
+   "1": 0.51953125,
+   "2": 0.7701286764705882,
+   "4": 0.9480605705137242,
+   "8": 0.9974860515002064,
+   "16": 0.999995303837484,
+   "256": 1.0
+  },
+  "binary_zero_var_groups": 0.03125,
+  "graded_mean": 0.51953125,
+  "graded_max": 1.0,
+  "graded_zero_var_groups": 0.03125
+ },
+ "final": {
+  "prompt": "A solo piano melody, a single melodic line with no chords or accompaniment, in 4/4 time at 120 BPM, the melody ends on the note C.",
+  "n": 256,
+  "c": 81,
+  "pass@k": {
+   "1": 0.31640625,
+   "2": 0.5335477941176471,
+   "4": 0.7840130740058621,
+   "8": 0.9547253748217078,
+   "16": 0.9981904217878489,
+   "256": 1.0
+  },
+  "binary_zero_var_groups": 0.0625,
+  "graded_mean": 0.31640625,
+  "graded_max": 1.0,
+  "graded_zero_var_groups": 0.0625
+ },
+ "range": {
+  "prompt": "A solo piano melody, a single melodic line with no chords or accompaniment, in 4/4 time at 120 BPM, every note lies between G3 and A5.",
+  "n": 256,
+  "c": 8,
+  "pass@k": {
+   "1": 0.03125,
+   "2": 0.0616421568627451,
+   "4": 0.11993359674640758,
+   "8": 0.22708749741727752,
+   "16": 0.40770497084605806,
+   "256": 1.0
+  },
+  "binary_zero_var_groups": 0.78125,
+  "graded_mean": 0.672778577828673,
+  "graded_max": 1.0,
+  "graded_zero_var_groups": 0.0
+ },
+ "rhythm": {
+  "prompt": "A solo piano melody, a single melodic line with no chords or accompaniment, in 4/4 time at 120 BPM, it uses only sixteenth notes and eighth notes and quarter notes, with no rests.",
+  "n": 256,
+  "c": 24,
+  "pass@k": {
+   "1": 0.09375,
+   "2": 0.17904411764705885,
+   "4": 0.3271335108846688,
+   "8": 0.5502543794753518,
+   "16": 0.8032250722498703,
+   "256": 1.0
+  },
+  "binary_zero_var_groups": 0.5,
+  "graded_mean": 0.525625,
+  "graded_max": 1.0,
+  "graded_zero_var_groups": 0.0
+ },
+ "leap": {
+  "prompt": "A solo piano melody, a single melodic line with no chords or accompaniment, in 4/4 time at 120 BPM, the melodic motion is smooth, with no leap larger than an octave.",
+  "n": 256,
+  "c": 18,
+  "pass@k": {
+   "1": 0.0703125,
+   "2": 0.13593750000000004,
+   "4": 0.2542885959042669,
+   "8": 0.4466130543511496,
+   "16": 0.6998637603098572,
+   "256": 1.0
+  },
+  "binary_zero_var_groups": 0.46875,
+  "graded_mean": 0.779824955630522,
+  "graded_max": 1.0,
+  "graded_zero_var_groups": 0.0
+ }
+}

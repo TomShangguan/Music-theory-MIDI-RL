@@ -1,0 +1,8 @@
+== bench/rl/runs/rl_pn_all_keyrange: 28 saved steps, samples cut at 30 s, gate passed
+ saved steps     prompt     n pitch cl.   span  p5-p95  notes  parts  guard narrow<0.5
+        1-41      range   622      7.34     40    29.0    290   3.07   0.95       1.9%
+        1-41   no range   525      6.89     39    31.0    258   2.72      -          -
+       46-86      range   643      7.23     38    28.3    259   2.54   0.95       2.5%
+       46-86   no range   493      7.26     41    31.0    302   2.81      -          -
+      91-136      range   655      6.28     29    22.0    238   2.50   0.74      24.1%
+      91-136   no range   624      7.25     39    29.0    278   2.63      -          -

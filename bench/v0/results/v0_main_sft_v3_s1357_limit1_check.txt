@@ -1,0 +1,24 @@
+
+base: 15000 samples; share whose first N tokens have at most 1 note at a time per instrument
+caption        prompt                  samples     192     384     768
+solo caption   limit 1 asked              1309    4.7%    3.4%    2.7%
+solo caption   limit 4 or 8 asked         1371    4.9%    3.8%    3.1%
+solo caption   no polyphony sentence      1419    4.5%    3.5%    2.9%
+other caption  limit 4 or 8 asked         5320    4.5%    4.1%    3.2%
+other caption  no polyphony sentence      5581    4.7%    4.0%    3.3%
+
+sft_v2_s1357: 15000 samples; share whose first N tokens have at most 1 note at a time per instrument
+caption        prompt                  samples     192     384     768
+solo caption   limit 1 asked              1309   52.5%   47.3%   34.9%
+solo caption   limit 4 or 8 asked         1371   11.1%    8.6%    6.8%
+solo caption   no polyphony sentence      1419   11.2%    9.2%    7.2%
+other caption  limit 4 or 8 asked         5320    7.4%    6.3%    4.7%
+other caption  no polyphony sentence      5581    7.0%    6.5%    4.8%
+
+sft_v3_s1357: 15000 samples; share whose first N tokens have at most 1 note at a time per instrument
+caption        prompt                  samples     192     384     768
+solo caption   limit 1 asked              1309   49.8%   42.5%   30.8%
+solo caption   limit 4 or 8 asked         1371   11.6%    9.8%    7.7%
+solo caption   no polyphony sentence      1419   12.0%    9.9%    7.2%
+other caption  limit 4 or 8 asked         5320    7.5%    6.6%    4.7%
+other caption  no polyphony sentence      5581    7.5%    6.9%    5.5%

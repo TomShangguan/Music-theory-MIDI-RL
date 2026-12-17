@@ -1,0 +1,67 @@
+A = key RL whole, B = key RL stops: 15000 items in both runs, whole samples (2,046 tokens). A sample that fails the gate fails.
+gate passed: key RL whole  99.7%, key RL stops  92.4%
+all constraints of the prompt met: key RL whole  18.7%, key RL stops  18.7%
+
+1. By constraint type: requested value / another item's value / mean partial score
+type        items                   key RL whole                   key RL stops
+key          8000         96.5% /  12.7% / 0.997         89.5% /  12.9% / 0.921
+range        8000          2.7% /   2.3% / 0.621          3.2% /   3.0% / 0.583
+polyphony    8000         53.9% /  54.0% / 0.867         54.1% /  49.1% / 0.835
+intervals    8000         24.7% /  24.2% / 0.975         24.4% /  24.3% / 0.937
+
+2. All constraints met, by combination
+combination                             items key RL whole key RL stops
+key                                      1000        95.5%        92.4%
+range                                    1000         2.2%         3.3%
+polyphony                                1000        42.8%        43.1%
+intervals                                1000        24.9%        22.2%
+key + range                              1000         3.0%         3.5%
+key + polyphony                          1000        43.3%        44.0%
+key + intervals                          1000        22.9%        26.8%
+range + polyphony                        1000         0.8%         1.3%
+range + intervals                        1000         1.4%         1.7%
+polyphony + intervals                    1000        20.9%        16.2%
+key + range + polyphony                  1000         1.1%         2.3%
+key + range + intervals                  1000         1.2%         1.5%
+key + polyphony + intervals              1000        19.4%        20.2%
+range + polyphony + intervals            1000         0.6%         1.1%
+key + range + polyphony + intervals      1000         0.8%         1.5%
+
+3. Each type by combination: key RL whole -> key RL stops
+combination                                          key             range         polyphony         intervals
+key                                      95.5% ->  92.4%                                                      
+range                                                       2.2% ->   3.3%                                    
+polyphony                                                                    42.8% ->  43.1%                  
+intervals                                                                                      24.9% ->  22.2%
+key + range                              96.3% ->  92.4%    3.1% ->   3.5%                                    
+key + polyphony                          97.4% ->  82.8%                     44.2% ->  45.1%                  
+key + intervals                          96.1% ->  91.9%                                       23.1% ->  27.1%
+range + polyphony                                           2.1% ->   2.9%   43.3% ->  44.8%                  
+range + intervals                                           3.2% ->   3.2%                     25.1% ->  21.2%
+polyphony + intervals                                                        65.9% ->  65.0%   24.7% ->  20.6%
+key + range + polyphony                  96.8% ->  78.8%    1.8% ->   3.1%   42.1% ->  44.8%                  
+key + range + intervals                  97.6% ->  92.7%    3.6% ->   3.3%                     24.8% ->  27.8%
+key + polyphony + intervals              96.1% ->  93.5%                     64.7% ->  64.2%   25.9% ->  26.7%
+range + polyphony + intervals                               3.0% ->   3.6%   63.7% ->  61.8%   23.3% ->  20.3%
+key + range + polyphony + intervals      96.4% ->  91.1%    2.5% ->   3.1%   64.7% ->  63.7%   26.1% ->  29.2%
+
+4. By wording: the three seen in fine-tuning / the held-out fourth (pass on the requested value)
+type          key RL whole seen  key RL whole held    key RL stops seen  key RL stops held   items seen / held
+key                       96.9%              95.3%                89.6%              89.1%   5990 / 2010
+range                      2.6%               3.0%                 3.0%               4.0%   5902 / 2098
+polyphony                 53.6%              55.0%                54.2%              53.6%   6005 / 1995
+intervals                 24.3%              26.2%                24.7%              23.4%   6036 / 1964
+
+5. Item by item (A = key RL whole, B = key RL stops): passes in both / only in A / only in B / in neither
+key         86.5% /  10.0% /   2.9% /   0.5%
+range        0.3% /   2.4% /   3.0% /  94.3%
+polyphony   41.4% /  12.5% /  12.6% /  33.5%
+intervals   11.2% /  13.5% /  13.2% /  62.1%
+all         12.6% /   6.1% /   6.2% /  75.1%
+
+6. The music (mean over samples that pass the gate; note length: median of the samples' medians)
+prompts                   run    gate  pitch cl.  effective  texture  note s  last s  notes  parts
+with a key       key RL whole   99.7%       6.55       4.91     2.52    0.19    44.0    500   3.05
+with a key       key RL stops   92.2%       6.44       4.78     2.42    0.20    47.6    489   3.08
+without a key    key RL whole   99.6%       7.29       5.20     2.47    0.19    44.1    493   3.04
+without a key    key RL stops   92.5%       7.58       5.53     2.39    0.21    48.4    487   3.06

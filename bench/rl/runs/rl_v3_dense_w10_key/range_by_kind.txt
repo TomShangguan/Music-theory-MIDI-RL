@@ -1,0 +1,75 @@
+== bench\rl\runs\rl_v3_dense_w10_key steps 1-56: 1927 restricted parts with at least 8 notes (30 s cut)
+group                         parts    notes      met / kind ch            push up   mean pitch
+window                          962   153241    25.8% /   27.6%     +0.003 +- 0.013         53.3
+floor                           604    84040    16.6% /   14.7%     +0.005 +- 0.017         52.8
+ceiling                         361    82355    13.9% /   11.7%     +0.046 +- 0.124         61.2
+all                            1927   319636    20.7% /   20.6%     +0.014 +- 0.025         54.6
+  acoustic guitar window        160    35972    46.2% /   46.3%     +0.001 +- 0.022         59.9
+  acoustic guitar floor         138    27187    14.5% /   12.4%     -0.004 +- 0.018         60.4
+  acoustic guitar ceiling        78    19216    17.9% /   10.3%     -0.005 +- 0.008         61.8
+acoustic guitar all             376    82375    28.7% /   26.4%     -0.002 +- 0.011         60.5
+  bass window                   315    19492    11.4% /   11.7%     +0.010 +- 0.015         38.4
+  bass floor                    212    14046    23.1% /   19.8%     -0.003 +- 0.044         38.4
+bass all                        527    33538    16.1% /   15.0%     +0.005 +- 0.020         38.4
+  electric guitar window        136    28448    18.4% /   19.6%     -0.011 +- 0.027         59.5
+  electric guitar floor          58     9593    13.8% /   11.0%     +0.021 +- 0.040         58.6
+  electric guitar ceiling        55    11021    16.4% /   15.9%     +0.010 +- 0.038         59.0
+electric guitar all             249    49062    16.9% /   16.8%     -0.000 +- 0.019         59.2
+  piano window                  351    69329    32.2% /   36.3%     +0.008 +- 0.028         61.2
+  piano floor                   196    33214    11.7% /   11.9%     +0.010 +- 0.011         61.2
+  piano ceiling                 228    52118    11.8% /   11.1%     +0.072 +- 0.195         61.5
+piano all                       775   154661    21.0% /   22.7%     +0.030 +- 0.059         61.3
+  acoustic guitar windows: parts with a high request sit -1.11 +- 1.86 semitones above those with a low request (the requests differ by 4.2)
+  bass windows: parts with a high request sit +1.67 +- 1.68 semitones above those with a low request (the requests differ by 8.5)
+  electric guitar windows: parts with a high request sit -0.20 +- 3.13 semitones above those with a low request (the requests differ by 6.1)
+  piano windows: parts with a high request sit -0.54 +- 1.83 semitones above those with a low request (the requests differ by 7.1)
+== bench\rl\runs\rl_v3_dense_w10_key steps 61-146: 2863 restricted parts with at least 8 notes (30 s cut)
+group                         parts    notes      met / kind ch            push up   mean pitch
+window                         1544   250426    20.6% /   19.5%     +0.005 +- 0.022         49.0
+floor                           830   121167    12.0% /   10.8%     -0.004 +- 0.026         49.5
+ceiling                         489    98787    27.0% /   26.0%     -0.001 +- 0.010         56.3
+all                            2863   470380    19.2% /   18.1%     +0.002 +- 0.014         50.4
+  acoustic guitar window        229    55977    25.3% /   29.0%     -0.001 +- 0.021         59.0
+  acoustic guitar floor          95    20097    26.3% /   22.7%     +0.001 +- 0.020         59.9
+  acoustic guitar ceiling       136    29372    19.1% /   22.0%     +0.004 +- 0.018         57.5
+acoustic guitar all             460   105446    23.7% /   25.6%     +0.001 +- 0.012         58.7
+  bass window                   557    37810    12.4% /   10.0%     -0.004 +- 0.023         37.8
+  bass floor                    306    19943    10.1% /   10.4%     -0.001 +- 0.044         37.8
+bass all                        863    57753    11.6% /   10.1%     -0.003 +- 0.022         37.8
+  electric guitar window        183    38222    23.5% /   16.2%     -0.010 +- 0.021         57.1
+  electric guitar floor         115    20683     7.8% /   10.2%     +0.016 +- 0.035         57.7
+  electric guitar ceiling        81    17278    11.1% /    8.7%     -0.010 +- 0.024         57.1
+electric guitar all             379    76183    16.1% /   12.8%     -0.003 +- 0.016         57.3
+  piano window                  575   118417    25.7% /   25.9%     +0.016 +- 0.052         53.2
+  piano floor                   314    60444    11.1% /    7.9%     -0.013 +- 0.051         54.7
+  piano ceiling                 272    52137    35.7% /   33.1%     -0.000 +- 0.013         55.5
+piano all                      1161   230998    24.1% /   22.7%     +0.005 +- 0.029         54.1
+  acoustic guitar windows: parts with a high request sit -0.86 +- 2.12 semitones above those with a low request (the requests differ by 5.1)
+  bass windows: parts with a high request sit -0.41 +- 1.05 semitones above those with a low request (the requests differ by 8.1)
+  electric guitar windows: parts with a high request sit +0.34 +- 3.17 semitones above those with a low request (the requests differ by 6.9)
+  piano windows: parts with a high request sit -0.98 +- 1.58 semitones above those with a low request (the requests differ by 7.5)
+== bench\rl\runs\rl_v3_dense_w10_key steps 151-206: 1833 restricted parts with at least 8 notes (30 s cut)
+group                         parts    notes      met / kind ch            push up   mean pitch
+window                         1115   183398    24.0% /   24.2%     +0.009 +- 0.023         51.1
+floor                           393    61785    11.5% /    9.1%     -0.008 +- 0.034         48.6
+ceiling                         325    78202    24.3% /   21.2%     +0.002 +- 0.019         55.0
+all                            1833   323385    21.4% /   20.4%     +0.004 +- 0.016         51.2
+  acoustic guitar window        190    47727    32.6% /   36.3%     -0.000 +- 0.016         57.8
+  acoustic guitar floor          60    12850    10.0% /    5.5%     -0.007 +- 0.044         57.4
+  acoustic guitar ceiling        63    12401    33.3% /   20.0%     -0.026 +- 0.061         57.6
+acoustic guitar all             313    72978    28.4% /   27.1%     -0.006 +- 0.018         57.7
+  bass window                   287    18569    17.1% /   13.7%     -0.003 +- 0.013         38.2
+  bass floor                    158    10217    17.1% /   14.7%     -0.005 +- 0.072         37.5
+bass all                        445    28786    17.1% /   14.1%     -0.004 +- 0.027         38.0
+  electric guitar window        145    25429    14.5% /   16.3%     +0.042 +- 0.162         55.9
+  electric guitar floor          39     7229     5.1% /    6.1%     +0.009 +- 0.041         57.9
+  electric guitar ceiling        99    24055     5.1% /   12.5%     +0.016 +- 0.027         56.4
+electric guitar all             283    56713     9.9% /   13.6%     +0.027 +- 0.084         56.3
+  piano window                  493    91673    27.6% /   27.9%     +0.006 +- 0.017         54.5
+  piano floor                   136    31489     7.4% /    5.1%     -0.013 +- 0.049         55.0
+  piano ceiling                 163    41746    32.5% /   27.0%     +0.002 +- 0.025         53.2
+piano all                       792   164908    25.1% /   23.8%     +0.002 +- 0.014         54.4
+  acoustic guitar windows: parts with a high request sit -1.78 +- 1.64 semitones above those with a low request (the requests differ by 5.6)
+  bass windows: parts with a high request sit +0.06 +- 1.44 semitones above those with a low request (the requests differ by 9.1)
+  electric guitar windows: parts with a high request sit +2.56 +- 3.49 semitones above those with a low request (the requests differ by 9.4)
+  piano windows: parts with a high request sit -0.04 +- 1.79 semitones above those with a low request (the requests differ by 7.8)

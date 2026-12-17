@@ -1,0 +1,2412 @@
+{
+ "none": [
+  {
+   "pitched_16th": 0.06110283159463489,
+   "pitched_beat": 0.016393442622950814,
+   "free_grid": 0.9259101554183521,
+   "ioi_simple": 0.7966101694915254,
+   "gen_drums": true,
+   "drum_16th": 0.0330578512396694,
+   "end_s": 18.78,
+   "instruments": 5
+  },
+  {
+   "pitched_16th": -0.04545454545454544,
+   "pitched_beat": 0.0,
+   "free_grid": 0.2686131386861315,
+   "ioi_simple": 0.2840909090909091,
+   "gen_drums": true,
+   "drum_16th": 0.015151515151515173,
+   "end_s": 14.2,
+   "instruments": 3
+  },
+  {
+   "pitched_16th": 0.11764705882352944,
+   "pitched_beat": -0.008403361344537815,
+   "free_grid": 1.0,
+   "ioi_simple": 1.0,
+   "gen_drums": true,
+   "drum_16th": 0.12337662337662338,
+   "end_s": 12.0,
+   "instruments": 4
+  },
+  {
+   "pitched_16th": -0.1818181818181818,
+   "pitched_beat": 0.0,
+   "free_grid": 0.8451612903225807,
+   "ioi_simple": 0.15384615384615385,
+   "gen_drums": true,
+   "drum_16th": -0.09090909090909088,
+   "end_s": 6.84,
+   "instruments": 4
+  },
+  {
+   "pitched_16th": NaN,
+   "pitched_beat": NaN,
+   "free_grid": NaN,
+   "ioi_simple": NaN,
+   "gen_drums": true,
+   "drum_16th": -0.024096385542168686,
+   "end_s": 35.55,
+   "instruments": 4
+  },
+  {
+   "pitched_16th": 0.12337662337662338,
+   "pitched_beat": -0.07142857142857142,
+   "free_grid": 0.8314798973481607,
+   "ioi_simple": 0.08333333333333333,
+   "gen_drums": true,
+   "drum_16th": -0.3636363636363636,
+   "end_s": 6.26,
+   "instruments": 6
+  },
+  {
+   "pitched_16th": 0.04040404040404039,
+   "pitched_beat": -0.011904761904761908,
+   "free_grid": 0.6347381864623244,
+   "ioi_simple": 0.5192307692307693,
+   "gen_drums": true,
+   "drum_16th": 0.006916996047430814,
+   "end_s": 15.0,
+   "instruments": 2
+  },
+  {
+   "pitched_16th": 0.11067193675889327,
+   "pitched_beat": 0.021739130434782608,
+   "free_grid": 1.0,
+   "ioi_simple": 0.9047619047619048,
+   "gen_drums": true,
+   "drum_16th": 0.028925619834710776,
+   "end_s": 13.91,
+   "instruments": 3
+  },
+  {
+   "pitched_16th": 0.1477272727272727,
+   "pitched_beat": -0.07142857142857142,
+   "free_grid": 1.0,
+   "ioi_simple": 0.3333333333333333,
+   "gen_drums": true,
+   "drum_16th": -0.02272727272727272,
+   "end_s": 6.04,
+   "instruments": 4
+  },
+  {
+   "pitched_16th": -0.02272727272727272,
+   "pitched_beat": -0.07142857142857142,
+   "free_grid": 0.4665109034267914,
+   "ioi_simple": 0.0,
+   "gen_drums": true,
+   "drum_16th": -0.00944510035419129,
+   "end_s": 17.97,
+   "instruments": 3
+  },
+  {
+   "pitched_16th": -0.048951048951048924,
+   "pitched_beat": 0.010989010989010995,
+   "free_grid": 1.0,
+   "ioi_simple": 0.2727272727272727,
+   "gen_drums": true,
+   "drum_16th": -0.02272727272727272,
+   "end_s": 7.0,
+   "instruments": 4
+  },
+  {
+   "pitched_16th": 0.08102766798418973,
+   "pitched_beat": -0.04813664596273292,
+   "free_grid": 0.23151053339309738,
+   "ioi_simple": 0.36363636363636365,
+   "gen_drums": true,
+   "drum_16th": 0.01988636363636364,
+   "end_s": 8.61,
+   "instruments": 3
+  },
+  {
+   "pitched_16th": -0.009090909090909073,
+   "pitched_beat": -0.02857142857142857,
+   "free_grid": 1.0,
+   "ioi_simple": 1.0,
+   "gen_drums": true,
+   "drum_16th": -0.0018552875695732555,
+   "end_s": 14.6,
+   "instruments": 4
+  },
+  {
+   "pitched_16th": -0.018299881936245602,
+   "pitched_beat": -0.0018552875695732893,
+   "free_grid": 0.39374262101534835,
+   "ioi_simple": 0.618421052631579,
+   "gen_drums": false,
+   "drum_16th": NaN,
+   "end_s": 31.25,
+   "instruments": 5
+  },
+  {
+   "pitched_16th": 0.04802744425385933,
+   "pitched_beat": -0.020889487870619942,
+   "free_grid": 0.25987896048415815,
+   "ioi_simple": 0.3557692307692308,
+   "gen_drums": true,
+   "drum_16th": 0.0,
+   "end_s": 29.9,
+   "instruments": 3
+  },
+  {
+   "pitched_16th": 0.07272727272727274,
+   "pitched_beat": 0.014285714285714289,
+   "free_grid": 0.8418181818181817,
+   "ioi_simple": 0.2708333333333333,
+   "gen_drums": true,
+   "drum_16th": 0.025974025974025955,
+   "end_s": 14.09,
+   "instruments": 3
+  },
+  {
+   "pitched_16th": 0.09090909090909088,
+   "pitched_beat": 0.10714285714285714,
+   "free_grid": 1.0,
+   "ioi_simple": 0.1,
+   "gen_drums": true,
+   "drum_16th": 0.09090909090909088,
+   "end_s": 6.02,
+   "instruments": 4
+  },
+  {
+   "pitched_16th": -0.07142857142857144,
+   "pitched_beat": 0.005102040816326528,
+   "free_grid": 0.6528795811518324,
+   "ioi_simple": 0.9705882352941176,
+   "gen_drums": true,
+   "drum_16th": 0.03496503496503499,
+   "end_s": 25.14,
+   "instruments": 3
+  },
+  {
+   "pitched_16th": 0.0025252525252525667,
+   "pitched_beat": 0.007936507936507933,
+   "free_grid": 1.0,
+   "ioi_simple": 1.0,
+   "gen_drums": true,
+   "drum_16th": 0.055944055944055965,
+   "end_s": 28.14,
+   "instruments": 3
+  },
+  {
+   "pitched_16th": 0.10199556541019959,
+   "pitched_beat": 0.03310104529616725,
+   "free_grid": 1.0,
+   "ioi_simple": 0.3333333333333333,
+   "gen_drums": true,
+   "drum_16th": 0.07156673114119924,
+   "end_s": 10.15,
+   "instruments": 3
+  },
+  {
+   "pitched_16th": -0.009090909090909073,
+   "pitched_beat": 0.014285714285714289,
+   "free_grid": 1.0,
+   "ioi_simple": 1.0,
+   "gen_drums": true,
+   "drum_16th": -0.010101010101010114,
+   "end_s": 19.37,
+   "instruments": 5
+  },
+  {
+   "pitched_16th": -0.0047846889952153256,
+   "pitched_beat": 0.013157894736842101,
+   "free_grid": 1.0,
+   "ioi_simple": 0.3333333333333333,
+   "gen_drums": true,
+   "drum_16th": 0.0746753246753247,
+   "end_s": 9.09,
+   "instruments": 2
+  },
+  {
+   "pitched_16th": 0.03225806451612906,
+   "pitched_beat": -0.03686635944700461,
+   "free_grid": 0.9625668449197862,
+   "ioi_simple": 0.7931034482758621,
+   "gen_drums": true,
+   "drum_16th": -0.04651162790697674,
+   "end_s": 13.05,
+   "instruments": 4
+  },
+  {
+   "pitched_16th": -0.0018552875695732555,
+   "pitched_beat": -0.027696793002915453,
+   "free_grid": 1.0,
+   "ioi_simple": 0.23404255319148937,
+   "gen_drums": true,
+   "drum_16th": 0.02972027972027969,
+   "end_s": 10.21,
+   "instruments": 4
+  },
+  {
+   "pitched_16th": -0.027397260273972615,
+   "pitched_beat": -0.012720156555772997,
+   "free_grid": 1.0,
+   "ioi_simple": 0.7746478873239436,
+   "gen_drums": true,
+   "drum_16th": -0.007905138339920953,
+   "end_s": 12.89,
+   "instruments": 4
+  },
+  {
+   "pitched_16th": -0.02272727272727272,
+   "pitched_beat": 0.012276785714285716,
+   "free_grid": 1.0,
+   "ioi_simple": 1.0,
+   "gen_drums": true,
+   "drum_16th": 0.005347593582887681,
+   "end_s": 18.61,
+   "instruments": 2
+  },
+  {
+   "pitched_16th": -0.1590909090909091,
+   "pitched_beat": -0.017857142857142853,
+   "free_grid": 1.0,
+   "ioi_simple": 0.3888888888888889,
+   "gen_drums": true,
+   "drum_16th": -0.1590909090909091,
+   "end_s": 6.86,
+   "instruments": 3
+  },
+  {
+   "pitched_16th": 0.034090909090909116,
+   "pitched_beat": -0.011904761904761908,
+   "free_grid": 0.8872549019607843,
+   "ioi_simple": 0.42857142857142855,
+   "gen_drums": true,
+   "drum_16th": 0.1558441558441558,
+   "end_s": 14.65,
+   "instruments": 3
+  },
+  {
+   "pitched_16th": NaN,
+   "pitched_beat": NaN,
+   "free_grid": NaN,
+   "ioi_simple": NaN,
+   "gen_drums": false,
+   "drum_16th": NaN,
+   "end_s": 4.93,
+   "instruments": 6
+  },
+  {
+   "pitched_16th": 0.0,
+   "pitched_beat": -0.023809523809523805,
+   "free_grid": 1.0,
+   "ioi_simple": 0.9534883720930233,
+   "gen_drums": true,
+   "drum_16th": 0.0,
+   "end_s": 12.57,
+   "instruments": 4
+  },
+  {
+   "pitched_16th": 0.09090909090909088,
+   "pitched_beat": 0.0,
+   "free_grid": 1.0,
+   "ioi_simple": 0.2558139534883721,
+   "gen_drums": true,
+   "drum_16th": 0.07156673114119924,
+   "end_s": 10.98,
+   "instruments": 5
+  },
+  {
+   "pitched_16th": -0.1505681818181818,
+   "pitched_beat": -0.03794642857142857,
+   "free_grid": 0.5667098445595855,
+   "ioi_simple": 0.16666666666666666,
+   "gen_drums": true,
+   "drum_16th": -0.28099173553719003,
+   "end_s": 8.51,
+   "instruments": 4
+  },
+  {
+   "pitched_16th": -0.01604278074866312,
+   "pitched_beat": -0.008403361344537815,
+   "free_grid": 1.0,
+   "ioi_simple": 0.9591836734693877,
+   "gen_drums": true,
+   "drum_16th": -0.0440340909090909,
+   "end_s": 19.69,
+   "instruments": 3
+  },
+  {
+   "pitched_16th": 0.24242424242424238,
+   "pitched_beat": 0.16666666666666666,
+   "free_grid": 0.7457264957264957,
+   "ioi_simple": 0.2857142857142857,
+   "gen_drums": true,
+   "drum_16th": 0.09090909090909088,
+   "end_s": 5.87,
+   "instruments": 4
+  },
+  {
+   "pitched_16th": -0.04006163328197225,
+   "pitched_beat": 0.001210653753026635,
+   "free_grid": 0.3818019625334523,
+   "ioi_simple": 0.3508771929824561,
+   "gen_drums": true,
+   "drum_16th": -0.08471074380165286,
+   "end_s": 11.09,
+   "instruments": 4
+  },
+  {
+   "pitched_16th": -0.01604278074866312,
+   "pitched_beat": 0.012605042016806723,
+   "free_grid": 0.4379084967320262,
+   "ioi_simple": 0.1836734693877551,
+   "gen_drums": true,
+   "drum_16th": -0.010101010101010114,
+   "end_s": 11.76,
+   "instruments": 3
+  },
+  {
+   "pitched_16th": -0.007905138339920953,
+   "pitched_beat": -0.009316770186335402,
+   "free_grid": 0.8855835240274599,
+   "ioi_simple": 0.7014925373134329,
+   "gen_drums": true,
+   "drum_16th": 0.09659090909090912,
+   "end_s": 24.75,
+   "instruments": 4
+  },
+  {
+   "pitched_16th": -0.048951048951048924,
+   "pitched_beat": -0.00961538461538461,
+   "free_grid": 0.6286982248520712,
+   "ioi_simple": 0.18,
+   "gen_drums": true,
+   "drum_16th": -0.09970674486803519,
+   "end_s": 13.22,
+   "instruments": 4
+  },
+  {
+   "pitched_16th": -0.04545454545454544,
+   "pitched_beat": 0.0,
+   "free_grid": 1.0,
+   "ioi_simple": 1.0,
+   "gen_drums": true,
+   "drum_16th": -0.05571847507331378,
+   "end_s": 11.36,
+   "instruments": 5
+  },
+  {
+   "pitched_16th": -0.09090909090909088,
+   "pitched_beat": -0.07142857142857142,
+   "free_grid": 0.610891089108911,
+   "ioi_simple": 0.375,
+   "gen_drums": false,
+   "drum_16th": NaN,
+   "end_s": 5.75,
+   "instruments": 2
+  },
+  {
+   "pitched_16th": 0.07810499359795137,
+   "pitched_beat": 0.034205231388329975,
+   "free_grid": 0.38236828377673454,
+   "ioi_simple": 0.30434782608695654,
+   "gen_drums": true,
+   "drum_16th": 0.10839160839160837,
+   "end_s": 11.13,
+   "instruments": 4
+  },
+  {
+   "pitched_16th": 0.04958677685950415,
+   "pitched_beat": 0.05844155844155845,
+   "free_grid": 1.0,
+   "ioi_simple": 0.41935483870967744,
+   "gen_drums": true,
+   "drum_16th": 0.03030303030303027,
+   "end_s": 12.11,
+   "instruments": 3
+  },
+  {
+   "pitched_16th": -0.07142857142857144,
+   "pitched_beat": 0.15816326530612243,
+   "free_grid": 1.0,
+   "ioi_simple": 1.0,
+   "gen_drums": true,
+   "drum_16th": -0.060606060606060615,
+   "end_s": 11.28,
+   "instruments": 5
+  },
+  {
+   "pitched_16th": 0.09090909090909088,
+   "pitched_beat": 0.04761904761904761,
+   "free_grid": 0.3676395289298515,
+   "ioi_simple": 0.64,
+   "gen_drums": true,
+   "drum_16th": -0.09090909090909088,
+   "end_s": 6.53,
+   "instruments": 9
+  },
+  {
+   "pitched_16th": -0.02272727272727272,
+   "pitched_beat": -0.026785714285714288,
+   "free_grid": 0.5146520146520147,
+   "ioi_simple": 0.2391304347826087,
+   "gen_drums": true,
+   "drum_16th": -0.02272727272727272,
+   "end_s": 8.87,
+   "instruments": 4
+  },
+  {
+   "pitched_16th": 0.025974025974025955,
+   "pitched_beat": -0.03316326530612245,
+   "free_grid": 0.6252959747434886,
+   "ioi_simple": 0.15384615384615385,
+   "gen_drums": true,
+   "drum_16th": -0.0427807486631016,
+   "end_s": 7.83,
+   "instruments": 5
+  },
+  {
+   "pitched_16th": 0.11764705882352944,
+   "pitched_beat": -0.008403361344537815,
+   "free_grid": 1.0,
+   "ioi_simple": 0.53125,
+   "gen_drums": true,
+   "drum_16th": 0.041769041769041795,
+   "end_s": 12.0,
+   "instruments": 4
+  },
+  {
+   "pitched_16th": 0.04958677685950415,
+   "pitched_beat": -0.0064935064935064905,
+   "free_grid": 0.9601275917065392,
+   "ioi_simple": 0.203125,
+   "gen_drums": true,
+   "drum_16th": 0.03547671840354765,
+   "end_s": 14.25,
+   "instruments": 4
+  }
+ ],
+ "prefix_4q": [
+  {
+   "pitched_16th": 0.5139513951395139,
+   "pitched_beat": 0.3422913719943423,
+   "free_grid": 0.702970297029703,
+   "ioi_simple": 0.6363636363636364,
+   "gen_drums": false,
+   "drum_16th": NaN,
+   "end_s": 46.5,
+   "instruments": 3
+  },
+  {
+   "pitched_16th": 0.935064935064935,
+   "pitched_beat": 0.336734693877551,
+   "free_grid": 0.9404761904761905,
+   "ioi_simple": 0.9016393442622951,
+   "gen_drums": true,
+   "drum_16th": 0.8441558441558441,
+   "end_s": 33.3,
+   "instruments": 3
+  },
+  {
+   "pitched_16th": 1.0,
+   "pitched_beat": 0.4725274725274725,
+   "free_grid": 1.0,
+   "ioi_simple": 1.0,
+   "gen_drums": true,
+   "drum_16th": 1.0,
+   "end_s": 25.2,
+   "instruments": 3
+  },
+  {
+   "pitched_16th": 1.0,
+   "pitched_beat": 0.10421545667447306,
+   "free_grid": 1.0,
+   "ioi_simple": 1.0,
+   "gen_drums": true,
+   "drum_16th": 1.0,
+   "end_s": 29.25,
+   "instruments": 3
+  },
+  {
+   "pitched_16th": 1.0,
+   "pitched_beat": 0.2857142857142857,
+   "free_grid": 1.0,
+   "ioi_simple": 1.0,
+   "gen_drums": true,
+   "drum_16th": 0.9197860962566845,
+   "end_s": 12.9,
+   "instruments": 5
+  },
+  {
+   "pitched_16th": 1.0,
+   "pitched_beat": 0.4642857142857143,
+   "free_grid": 1.0,
+   "ioi_simple": 1.0,
+   "gen_drums": true,
+   "drum_16th": 1.0,
+   "end_s": 30.3,
+   "instruments": 4
+  },
+  {
+   "pitched_16th": 0.9727272727272727,
+   "pitched_beat": 0.29285714285714287,
+   "free_grid": 0.975,
+   "ioi_simple": 0.9375,
+   "gen_drums": true,
+   "drum_16th": 0.8760330578512395,
+   "end_s": 22.35,
+   "instruments": 4
+  },
+  {
+   "pitched_16th": 1.0,
+   "pitched_beat": 0.20059215396002963,
+   "free_grid": 1.0,
+   "ioi_simple": 1.0,
+   "gen_drums": true,
+   "drum_16th": 1.0,
+   "end_s": 36.0,
+   "instruments": 2
+  },
+  {
+   "pitched_16th": 1.0,
+   "pitched_beat": 0.20238095238095238,
+   "free_grid": 1.0,
+   "ioi_simple": 1.0,
+   "gen_drums": true,
+   "drum_16th": 1.0,
+   "end_s": 22.95,
+   "instruments": 4
+  },
+  {
+   "pitched_16th": 1.0,
+   "pitched_beat": 0.3823529411764706,
+   "free_grid": 1.0,
+   "ioi_simple": 1.0,
+   "gen_drums": true,
+   "drum_16th": 1.0,
+   "end_s": 26.1,
+   "instruments": 4
+  },
+  {
+   "pitched_16th": 0.09090909090909088,
+   "pitched_beat": 0.2857142857142857,
+   "free_grid": 1.0,
+   "ioi_simple": 1.0,
+   "gen_drums": true,
+   "drum_16th": 0.09090909090909088,
+   "end_s": 22.0,
+   "instruments": 3
+  },
+  {
+   "pitched_16th": 0.6969696969696969,
+   "pitched_beat": 0.761904761904762,
+   "free_grid": 1.0,
+   "ioi_simple": 0.9767441860465116,
+   "gen_drums": true,
+   "drum_16th": 0.32778489116517284,
+   "end_s": 25.8,
+   "instruments": 3
+  },
+  {
+   "pitched_16th": 1.0,
+   "pitched_beat": 0.24369747899159666,
+   "free_grid": 1.0,
+   "ioi_simple": 1.0,
+   "gen_drums": true,
+   "drum_16th": 1.0,
+   "end_s": 18.0,
+   "instruments": 6
+  },
+  {
+   "pitched_16th": 0.0625,
+   "pitched_beat": 0.03571428571428572,
+   "free_grid": 0.4756920415224914,
+   "ioi_simple": 0.1282051282051282,
+   "gen_drums": true,
+   "drum_16th": -0.06643356643356642,
+   "end_s": 22.64,
+   "instruments": 4
+  },
+  {
+   "pitched_16th": 1.0,
+   "pitched_beat": 0.4725274725274725,
+   "free_grid": 1.0,
+   "ioi_simple": 1.0,
+   "gen_drums": true,
+   "drum_16th": 1.0,
+   "end_s": 24.0,
+   "instruments": 3
+  },
+  {
+   "pitched_16th": 1.0,
+   "pitched_beat": 0.33458646616541354,
+   "free_grid": 1.0,
+   "ioi_simple": 1.0,
+   "gen_drums": true,
+   "drum_16th": 1.0,
+   "end_s": 30.3,
+   "instruments": 3
+  },
+  {
+   "pitched_16th": 1.0,
+   "pitched_beat": 0.29035250463821893,
+   "free_grid": 1.0,
+   "ioi_simple": 1.0,
+   "gen_drums": true,
+   "drum_16th": 1.0,
+   "end_s": 20.1,
+   "instruments": 3
+  },
+  {
+   "pitched_16th": 1.0,
+   "pitched_beat": 0.20995670995671,
+   "free_grid": 1.0,
+   "ioi_simple": 1.0,
+   "gen_drums": true,
+   "drum_16th": 1.0,
+   "end_s": 25.05,
+   "instruments": 3
+  },
+  {
+   "pitched_16th": NaN,
+   "pitched_beat": NaN,
+   "free_grid": NaN,
+   "ioi_simple": NaN,
+   "gen_drums": true,
+   "drum_16th": 0.9914772727272726,
+   "end_s": 99.9,
+   "instruments": 1
+  },
+  {
+   "pitched_16th": 1.0,
+   "pitched_beat": -0.07142857142857142,
+   "free_grid": 1.0,
+   "ioi_simple": 1.0,
+   "gen_drums": true,
+   "drum_16th": 1.0,
+   "end_s": 37.95,
+   "instruments": 2
+  },
+  {
+   "pitched_16th": 1.0,
+   "pitched_beat": 0.24216027874564458,
+   "free_grid": 1.0,
+   "ioi_simple": 0.7435897435897436,
+   "gen_drums": true,
+   "drum_16th": 1.0,
+   "end_s": 46.95,
+   "instruments": 2
+  },
+  {
+   "pitched_16th": 1.0,
+   "pitched_beat": 0.19811320754716982,
+   "free_grid": 1.0,
+   "ioi_simple": 1.0,
+   "gen_drums": true,
+   "drum_16th": 1.0,
+   "end_s": 28.5,
+   "instruments": 2
+  },
+  {
+   "pitched_16th": 1.0,
+   "pitched_beat": 0.2857142857142857,
+   "free_grid": 1.0,
+   "ioi_simple": 1.0,
+   "gen_drums": true,
+   "drum_16th": 1.0,
+   "end_s": 23.1,
+   "instruments": 3
+  },
+  {
+   "pitched_16th": 1.0,
+   "pitched_beat": 0.19973544973544977,
+   "free_grid": 1.0,
+   "ioi_simple": 1.0,
+   "gen_drums": true,
+   "drum_16th": 1.0,
+   "end_s": 28.95,
+   "instruments": 3
+  },
+  {
+   "pitched_16th": 0.24923391215526045,
+   "pitched_beat": 0.13322632423756017,
+   "free_grid": 0.8234349919743179,
+   "ioi_simple": 0.42528735632183906,
+   "gen_drums": true,
+   "drum_16th": 0.5522388059701493,
+   "end_s": 18.0,
+   "instruments": 3
+  },
+  {
+   "pitched_16th": 1.0,
+   "pitched_beat": 0.4642857142857143,
+   "free_grid": 1.0,
+   "ioi_simple": 1.0,
+   "gen_drums": true,
+   "drum_16th": 1.0,
+   "end_s": 39.3,
+   "instruments": 4
+  },
+  {
+   "pitched_16th": 1.0,
+   "pitched_beat": 0.2857142857142857,
+   "free_grid": 1.0,
+   "ioi_simple": 0.8823529411764706,
+   "gen_drums": true,
+   "drum_16th": 1.0,
+   "end_s": 43.2,
+   "instruments": 2
+  },
+  {
+   "pitched_16th": 1.0,
+   "pitched_beat": 0.3928571428571429,
+   "free_grid": 1.0,
+   "ioi_simple": 1.0,
+   "gen_drums": true,
+   "drum_16th": 1.0,
+   "end_s": 27.9,
+   "instruments": 3
+  },
+  {
+   "pitched_16th": NaN,
+   "pitched_beat": NaN,
+   "free_grid": NaN,
+   "ioi_simple": NaN,
+   "gen_drums": true,
+   "drum_16th": 1.0,
+   "end_s": 61.5,
+   "instruments": 1
+  },
+  {
+   "pitched_16th": 1.0,
+   "pitched_beat": -0.07142857142857142,
+   "free_grid": 1.0,
+   "ioi_simple": 1.0,
+   "gen_drums": true,
+   "drum_16th": 1.0,
+   "end_s": 55.8,
+   "instruments": 3
+  },
+  {
+   "pitched_16th": 1.0,
+   "pitched_beat": 0.41558441558441556,
+   "free_grid": 1.0,
+   "ioi_simple": 1.0,
+   "gen_drums": true,
+   "drum_16th": 1.0,
+   "end_s": 40.2,
+   "instruments": 5
+  },
+  {
+   "pitched_16th": 0.06698564593301433,
+   "pitched_beat": 0.24436090225563908,
+   "free_grid": 0.8761609907120743,
+   "ioi_simple": 0.27956989247311825,
+   "gen_drums": true,
+   "drum_16th": 0.09759358288770056,
+   "end_s": 18.23,
+   "instruments": 4
+  },
+  {
+   "pitched_16th": 1.0,
+   "pitched_beat": 0.42508710801393734,
+   "free_grid": 1.0,
+   "ioi_simple": 1.0,
+   "gen_drums": true,
+   "drum_16th": 1.0,
+   "end_s": 15.9,
+   "instruments": 4
+  },
+  {
+   "pitched_16th": 1.0,
+   "pitched_beat": 0.4012605042016807,
+   "free_grid": 1.0,
+   "ioi_simple": 1.0,
+   "gen_drums": true,
+   "drum_16th": 1.0,
+   "end_s": 13.2,
+   "instruments": 4
+  },
+  {
+   "pitched_16th": 0.6694214876033058,
+   "pitched_beat": 0.3668831168831169,
+   "free_grid": 0.7348484848484849,
+   "ioi_simple": 0.796875,
+   "gen_drums": true,
+   "drum_16th": 0.5668449197860962,
+   "end_s": 23.35,
+   "instruments": 4
+  },
+  {
+   "pitched_16th": 0.7688751926040062,
+   "pitched_beat": 0.2009685230024213,
+   "free_grid": 0.8305084745762712,
+   "ioi_simple": 0.17543859649122806,
+   "gen_drums": true,
+   "drum_16th": 1.0,
+   "end_s": 39.0,
+   "instruments": 2
+  },
+  {
+   "pitched_16th": 0.9845041322314049,
+   "pitched_beat": 0.476461038961039,
+   "free_grid": 0.9857954545454547,
+   "ioi_simple": 0.9767441860465116,
+   "gen_drums": true,
+   "drum_16th": 1.0,
+   "end_s": 31.8,
+   "instruments": 3
+  },
+  {
+   "pitched_16th": 0.05956112852664578,
+   "pitched_beat": 0.07635467980295567,
+   "free_grid": 0.5238095238095238,
+   "ioi_simple": 0.2823529411764706,
+   "gen_drums": true,
+   "drum_16th": 0.9025974025974026,
+   "end_s": 12.35,
+   "instruments": 6
+  },
+  {
+   "pitched_16th": 0.0486257928118393,
+   "pitched_beat": 0.25249169435215946,
+   "free_grid": 1.0,
+   "ioi_simple": 1.0,
+   "gen_drums": true,
+   "drum_16th": 0.10447761194029849,
+   "end_s": 18.2,
+   "instruments": 3
+  },
+  {
+   "pitched_16th": 0.7954545454545453,
+   "pitched_beat": 0.41071428571428575,
+   "free_grid": 1.0,
+   "ioi_simple": 0.7777777777777778,
+   "gen_drums": true,
+   "drum_16th": 1.0,
+   "end_s": 11.7,
+   "instruments": 4
+  },
+  {
+   "pitched_16th": 1.0,
+   "pitched_beat": 0.5269016697588126,
+   "free_grid": 1.0,
+   "ioi_simple": 1.0,
+   "gen_drums": true,
+   "drum_16th": 1.0,
+   "end_s": 32.1,
+   "instruments": 5
+  },
+  {
+   "pitched_16th": 0.14545454545454548,
+   "pitched_beat": 0.27142857142857146,
+   "free_grid": 1.0,
+   "ioi_simple": 0.9863013698630136,
+   "gen_drums": true,
+   "drum_16th": 0.10241657077100114,
+   "end_s": 20.4,
+   "instruments": 2
+  },
+  {
+   "pitched_16th": NaN,
+   "pitched_beat": NaN,
+   "free_grid": NaN,
+   "ioi_simple": NaN,
+   "gen_drums": true,
+   "drum_16th": -0.03808353808353807,
+   "end_s": 41.05,
+   "instruments": 1
+  },
+  {
+   "pitched_16th": 1.0,
+   "pitched_beat": 0.30357142857142855,
+   "free_grid": 1.0,
+   "ioi_simple": 0.41379310344827586,
+   "gen_drums": true,
+   "drum_16th": 1.0,
+   "end_s": 32.4,
+   "instruments": 3
+  },
+  {
+   "pitched_16th": 0.1357234314980794,
+   "pitched_beat": 0.04175050301810865,
+   "free_grid": 0.40845070422535223,
+   "ioi_simple": 0.5428571428571428,
+   "gen_drums": true,
+   "drum_16th": 1.0,
+   "end_s": 21.0,
+   "instruments": 3
+  },
+  {
+   "pitched_16th": 0.30346631785480704,
+   "pitched_beat": 0.07502569373072972,
+   "free_grid": 0.3615107913669066,
+   "ioi_simple": 0.32116788321167883,
+   "gen_drums": true,
+   "drum_16th": 1.0,
+   "end_s": 18.97,
+   "instruments": 4
+  },
+  {
+   "pitched_16th": 0.3939393939393939,
+   "pitched_beat": 0.36507936507936506,
+   "free_grid": 0.8677248677248678,
+   "ioi_simple": 0.6153846153846154,
+   "gen_drums": true,
+   "drum_16th": 0.9213286713286714,
+   "end_s": 18.6,
+   "instruments": 4
+  },
+  {
+   "pitched_16th": 0.04040404040404039,
+   "pitched_beat": 0.0873015873015873,
+   "free_grid": 1.0,
+   "ioi_simple": 0.28,
+   "gen_drums": true,
+   "drum_16th": 0.05956112852664578,
+   "end_s": 8.66,
+   "instruments": 5
+  }
+ ],
+ "prefix_beat": [
+  {
+   "pitched_16th": 1.0,
+   "pitched_beat": 0.7651663405088063,
+   "free_grid": 1.0,
+   "ioi_simple": 1.0,
+   "gen_drums": true,
+   "drum_16th": 1.0,
+   "end_s": 38.4,
+   "instruments": 3
+  },
+  {
+   "pitched_16th": 1.0,
+   "pitched_beat": 0.5039682539682541,
+   "free_grid": 1.0,
+   "ioi_simple": 1.0,
+   "gen_drums": true,
+   "drum_16th": 1.0,
+   "end_s": 26.4,
+   "instruments": 3
+  },
+  {
+   "pitched_16th": 0.1028708133971292,
+   "pitched_beat": 0.2951127819548872,
+   "free_grid": 1.0,
+   "ioi_simple": 1.0,
+   "gen_drums": true,
+   "drum_16th": 0.1154791154791155,
+   "end_s": 19.6,
+   "instruments": 3
+  },
+  {
+   "pitched_16th": 0.3818181818181817,
+   "pitched_beat": 0.22857142857142862,
+   "free_grid": 0.4814814814814815,
+   "ioi_simple": 0.2054794520547945,
+   "gen_drums": true,
+   "drum_16th": 1.0,
+   "end_s": 28.15,
+   "instruments": 3
+  },
+  {
+   "pitched_16th": 1.0,
+   "pitched_beat": 0.4836488812392427,
+   "free_grid": 1.0,
+   "ioi_simple": 1.0,
+   "gen_drums": true,
+   "drum_16th": 1.0,
+   "end_s": 34.8,
+   "instruments": 2
+  },
+  {
+   "pitched_16th": 1.0,
+   "pitched_beat": -0.07142857142857142,
+   "free_grid": 1.0,
+   "ioi_simple": 1.0,
+   "gen_drums": true,
+   "drum_16th": 1.0,
+   "end_s": 27.9,
+   "instruments": 3
+  },
+  {
+   "pitched_16th": 0.6022727272727273,
+   "pitched_beat": 0.2857142857142857,
+   "free_grid": 0.6450617283950618,
+   "ioi_simple": 0.24285714285714285,
+   "gen_drums": true,
+   "drum_16th": 1.0,
+   "end_s": 30.0,
+   "instruments": 4
+  },
+  {
+   "pitched_16th": 1.0,
+   "pitched_beat": 1.0,
+   "free_grid": 1.0,
+   "ioi_simple": 1.0,
+   "gen_drums": true,
+   "drum_16th": 1.0,
+   "end_s": 31.2,
+   "instruments": 4
+  },
+  {
+   "pitched_16th": 1.0,
+   "pitched_beat": 0.4642857142857143,
+   "free_grid": 1.0,
+   "ioi_simple": 1.0,
+   "gen_drums": true,
+   "drum_16th": 1.0,
+   "end_s": 32.7,
+   "instruments": 3
+  },
+  {
+   "pitched_16th": 0.5454545454545454,
+   "pitched_beat": 0.2346938775510204,
+   "free_grid": 0.8639455782312926,
+   "ioi_simple": 1.0,
+   "gen_drums": true,
+   "drum_16th": 0.8119122257053291,
+   "end_s": 25.8,
+   "instruments": 3
+  },
+  {
+   "pitched_16th": 1.0,
+   "pitched_beat": 0.2009685230024213,
+   "free_grid": 1.0,
+   "ioi_simple": 1.0,
+   "gen_drums": true,
+   "drum_16th": 1.0,
+   "end_s": 27.15,
+   "instruments": 3
+  },
+  {
+   "pitched_16th": 1.0,
+   "pitched_beat": 0.2801339285714286,
+   "free_grid": 1.0,
+   "ioi_simple": 1.0,
+   "gen_drums": true,
+   "drum_16th": 1.0,
+   "end_s": 40.95,
+   "instruments": 3
+  },
+  {
+   "pitched_16th": 1.0,
+   "pitched_beat": 0.5408163265306122,
+   "free_grid": 1.0,
+   "ioi_simple": 0.9775280898876404,
+   "gen_drums": true,
+   "drum_16th": 1.0,
+   "end_s": 47.4,
+   "instruments": 3
+  },
+  {
+   "pitched_16th": NaN,
+   "pitched_beat": NaN,
+   "free_grid": NaN,
+   "ioi_simple": NaN,
+   "gen_drums": true,
+   "drum_16th": 1.0,
+   "end_s": 67.8,
+   "instruments": 1
+  },
+  {
+   "pitched_16th": 1.0,
+   "pitched_beat": 0.7857142857142858,
+   "free_grid": 1.0,
+   "ioi_simple": 0.23076923076923078,
+   "gen_drums": true,
+   "drum_16th": 1.0,
+   "end_s": 45.9,
+   "instruments": 2
+  },
+  {
+   "pitched_16th": 1.0,
+   "pitched_beat": 0.47674418604651164,
+   "free_grid": 1.0,
+   "ioi_simple": 1.0,
+   "gen_drums": true,
+   "drum_16th": 1.0,
+   "end_s": 31.8,
+   "instruments": 3
+  },
+  {
+   "pitched_16th": NaN,
+   "pitched_beat": NaN,
+   "free_grid": NaN,
+   "ioi_simple": NaN,
+   "gen_drums": true,
+   "drum_16th": 1.0,
+   "end_s": 67.8,
+   "instruments": 1
+  },
+  {
+   "pitched_16th": 1.0,
+   "pitched_beat": 0.21159029649595687,
+   "free_grid": 1.0,
+   "ioi_simple": 1.0,
+   "gen_drums": true,
+   "drum_16th": 1.0,
+   "end_s": 27.0,
+   "instruments": 2
+  },
+  {
+   "pitched_16th": 1.0,
+   "pitched_beat": 0.47876447876447875,
+   "free_grid": 1.0,
+   "ioi_simple": 0.8,
+   "gen_drums": true,
+   "drum_16th": 1.0,
+   "end_s": 30.45,
+   "instruments": 3
+  },
+  {
+   "pitched_16th": 1.0,
+   "pitched_beat": 0.4642857142857143,
+   "free_grid": 1.0,
+   "ioi_simple": 0.9117647058823529,
+   "gen_drums": true,
+   "drum_16th": 1.0,
+   "end_s": 32.4,
+   "instruments": 3
+  },
+  {
+   "pitched_16th": 1.0,
+   "pitched_beat": 0.1986062717770035,
+   "free_grid": 1.0,
+   "ioi_simple": 1.0,
+   "gen_drums": true,
+   "drum_16th": 1.0,
+   "end_s": 27.9,
+   "instruments": 3
+  },
+  {
+   "pitched_16th": 1.0,
+   "pitched_beat": 0.2003105590062112,
+   "free_grid": 1.0,
+   "ioi_simple": 1.0,
+   "gen_drums": true,
+   "drum_16th": 1.0,
+   "end_s": 39.75,
+   "instruments": 3
+  },
+  {
+   "pitched_16th": NaN,
+   "pitched_beat": NaN,
+   "free_grid": NaN,
+   "ioi_simple": NaN,
+   "gen_drums": true,
+   "drum_16th": 1.0,
+   "end_s": 67.8,
+   "instruments": 1
+  },
+  {
+   "pitched_16th": NaN,
+   "pitched_beat": NaN,
+   "free_grid": NaN,
+   "ioi_simple": NaN,
+   "gen_drums": true,
+   "drum_16th": 1.0,
+   "end_s": 67.8,
+   "instruments": 1
+  },
+  {
+   "pitched_16th": 1.0,
+   "pitched_beat": 0.4716242661448141,
+   "free_grid": 1.0,
+   "ioi_simple": 1.0,
+   "gen_drums": true,
+   "drum_16th": 1.0,
+   "end_s": 38.7,
+   "instruments": 3
+  },
+  {
+   "pitched_16th": NaN,
+   "pitched_beat": NaN,
+   "free_grid": NaN,
+   "ioi_simple": NaN,
+   "gen_drums": true,
+   "drum_16th": 1.0,
+   "end_s": 67.8,
+   "instruments": 1
+  },
+  {
+   "pitched_16th": 0.8376623376623377,
+   "pitched_beat": 0.19642857142857145,
+   "free_grid": 0.7916666666666669,
+   "ioi_simple": 0.32926829268292684,
+   "gen_drums": true,
+   "drum_16th": 1.0,
+   "end_s": 43.8,
+   "instruments": 4
+  },
+  {
+   "pitched_16th": NaN,
+   "pitched_beat": NaN,
+   "free_grid": NaN,
+   "ioi_simple": NaN,
+   "gen_drums": true,
+   "drum_16th": 1.0,
+   "end_s": 67.8,
+   "instruments": 1
+  },
+  {
+   "pitched_16th": 1.0,
+   "pitched_beat": 0.3233082706766917,
+   "free_grid": 1.0,
+   "ioi_simple": 0.9722222222222222,
+   "gen_drums": true,
+   "drum_16th": 1.0,
+   "end_s": 53.1,
+   "instruments": 4
+  },
+  {
+   "pitched_16th": 1.0,
+   "pitched_beat": 0.4597839135654262,
+   "free_grid": 1.0,
+   "ioi_simple": 0.8974358974358975,
+   "gen_drums": true,
+   "drum_16th": 1.0,
+   "end_s": 44.4,
+   "instruments": 2
+  },
+  {
+   "pitched_16th": 1.0,
+   "pitched_beat": 0.4246031746031746,
+   "free_grid": 1.0,
+   "ioi_simple": 1.0,
+   "gen_drums": true,
+   "drum_16th": 1.0,
+   "end_s": 37.2,
+   "instruments": 5
+  },
+  {
+   "pitched_16th": NaN,
+   "pitched_beat": NaN,
+   "free_grid": NaN,
+   "ioi_simple": NaN,
+   "gen_drums": true,
+   "drum_16th": 1.0,
+   "end_s": 67.8,
+   "instruments": 1
+  },
+  {
+   "pitched_16th": 1.0,
+   "pitched_beat": 0.48863636363636365,
+   "free_grid": 1.0,
+   "ioi_simple": 1.0,
+   "gen_drums": true,
+   "drum_16th": 1.0,
+   "end_s": 24.9,
+   "instruments": 3
+  },
+  {
+   "pitched_16th": NaN,
+   "pitched_beat": NaN,
+   "free_grid": NaN,
+   "ioi_simple": NaN,
+   "gen_drums": true,
+   "drum_16th": 1.0,
+   "end_s": 67.8,
+   "instruments": 1
+  },
+  {
+   "pitched_16th": 1.0,
+   "pitched_beat": 0.3149882903981265,
+   "free_grid": 1.0,
+   "ioi_simple": 1.0,
+   "gen_drums": true,
+   "drum_16th": 1.0,
+   "end_s": 27.0,
+   "instruments": 3
+  },
+  {
+   "pitched_16th": 1.0,
+   "pitched_beat": 0.2303822937625755,
+   "free_grid": 1.0,
+   "ioi_simple": 1.0,
+   "gen_drums": true,
+   "drum_16th": 1.0,
+   "end_s": 33.0,
+   "instruments": 3
+  },
+  {
+   "pitched_16th": NaN,
+   "pitched_beat": NaN,
+   "free_grid": NaN,
+   "ioi_simple": NaN,
+   "gen_drums": true,
+   "drum_16th": 1.0,
+   "end_s": 38.4,
+   "instruments": 1
+  },
+  {
+   "pitched_16th": 0.5454545454545454,
+   "pitched_beat": 0.37500000000000006,
+   "free_grid": 0.568452380952381,
+   "ioi_simple": 0.32926829268292684,
+   "gen_drums": true,
+   "drum_16th": 0.9358288770053476,
+   "end_s": 28.8,
+   "instruments": 2
+  },
+  {
+   "pitched_16th": NaN,
+   "pitched_beat": NaN,
+   "free_grid": NaN,
+   "ioi_simple": NaN,
+   "gen_drums": true,
+   "drum_16th": 1.0,
+   "end_s": 67.5,
+   "instruments": 1
+  },
+  {
+   "pitched_16th": 1.0,
+   "pitched_beat": 0.6556122448979592,
+   "free_grid": 1.0,
+   "ioi_simple": 0.8518518518518519,
+   "gen_drums": true,
+   "drum_16th": 1.0,
+   "end_s": 36.9,
+   "instruments": 2
+  },
+  {
+   "pitched_16th": 1.0,
+   "pitched_beat": 0.5347744360902256,
+   "free_grid": 1.0,
+   "ioi_simple": 0.9459459459459459,
+   "gen_drums": true,
+   "drum_16th": 1.0,
+   "end_s": 36.6,
+   "instruments": 4
+  },
+  {
+   "pitched_16th": 0.4307149161518093,
+   "pitched_beat": 0.3446601941747573,
+   "free_grid": 0.5577130528586839,
+   "ioi_simple": 0.12871287128712872,
+   "gen_drums": true,
+   "drum_16th": 1.0,
+   "end_s": 29.69,
+   "instruments": 3
+  },
+  {
+   "pitched_16th": 1.0,
+   "pitched_beat": 0.4444444444444444,
+   "free_grid": 1.0,
+   "ioi_simple": 0.96,
+   "gen_drums": true,
+   "drum_16th": 1.0,
+   "end_s": 17.4,
+   "instruments": 7
+  },
+  {
+   "pitched_16th": 1.0,
+   "pitched_beat": 0.4642857142857143,
+   "free_grid": 1.0,
+   "ioi_simple": 1.0,
+   "gen_drums": true,
+   "drum_16th": 1.0,
+   "end_s": 28.5,
+   "instruments": 3
+  },
+  {
+   "pitched_16th": 0.46590909090909083,
+   "pitched_beat": 0.18749999999999997,
+   "free_grid": 0.5416666666666667,
+   "ioi_simple": 0.4067796610169492,
+   "gen_drums": true,
+   "drum_16th": 1.0,
+   "end_s": 33.32,
+   "instruments": 4
+  },
+  {
+   "pitched_16th": 0.9025974025974026,
+   "pitched_beat": 0.5408163265306122,
+   "free_grid": 0.8750000000000002,
+   "ioi_simple": 0.6470588235294118,
+   "gen_drums": true,
+   "drum_16th": 0.9610389610389609,
+   "end_s": 26.4,
+   "instruments": 4
+  },
+  {
+   "pitched_16th": 1.0,
+   "pitched_beat": 0.47204968944099385,
+   "free_grid": 1.0,
+   "ioi_simple": 1.0,
+   "gen_drums": true,
+   "drum_16th": 1.0,
+   "end_s": 54.0,
+   "instruments": 2
+  },
+  {
+   "pitched_16th": 0.7425301970756514,
+   "pitched_beat": 0.24325674325674326,
+   "free_grid": 0.8601398601398602,
+   "ioi_simple": 0.12056737588652482,
+   "gen_drums": true,
+   "drum_16th": 1.0,
+   "end_s": 23.07,
+   "instruments": 3
+  }
+ ],
+ "ctrl_click": [
+  {
+   "pitched_16th": 0.932241671372106,
+   "pitched_beat": 0.32786157941437444,
+   "free_grid": 0.9378881987577642,
+   "ioi_simple": 0.8427672955974843,
+   "gen_drums": false,
+   "drum_16th": NaN,
+   "end_s": 40.2,
+   "instruments": 2
+  },
+  {
+   "pitched_16th": -0.0929144385026738,
+   "pitched_beat": -0.008403361344537815,
+   "free_grid": 0.17251131221719465,
+   "ioi_simple": 0.2835820895522388,
+   "gen_drums": false,
+   "drum_16th": NaN,
+   "end_s": 26.4,
+   "instruments": 4
+  },
+  {
+   "pitched_16th": -0.14935064935064934,
+   "pitched_beat": 0.09693877551020408,
+   "free_grid": 0.6310679611650486,
+   "ioi_simple": 0.7941176470588235,
+   "gen_drums": false,
+   "drum_16th": NaN,
+   "end_s": 25.2,
+   "instruments": 2
+  },
+  {
+   "pitched_16th": 0.04780564263322883,
+   "pitched_beat": 0.011699507389162565,
+   "free_grid": 0.2857142857142858,
+   "ioi_simple": 0.9912280701754386,
+   "gen_drums": false,
+   "drum_16th": NaN,
+   "end_s": 16.2,
+   "instruments": 2
+  },
+  {
+   "pitched_16th": 0.12337662337662338,
+   "pitched_beat": 0.005102040816326528,
+   "free_grid": 0.42462311557788945,
+   "ioi_simple": 0.4166666666666667,
+   "gen_drums": false,
+   "drum_16th": NaN,
+   "end_s": 10.2,
+   "instruments": 3
+  },
+  {
+   "pitched_16th": 0.10606060606060605,
+   "pitched_beat": 0.27380952380952384,
+   "free_grid": 1.0,
+   "ioi_simple": 1.0,
+   "gen_drums": false,
+   "drum_16th": NaN,
+   "end_s": 27.6,
+   "instruments": 5
+  },
+  {
+   "pitched_16th": 0.1477272727272727,
+   "pitched_beat": 0.33035714285714285,
+   "free_grid": 1.0,
+   "ioi_simple": 1.0,
+   "gen_drums": false,
+   "drum_16th": NaN,
+   "end_s": 15.0,
+   "instruments": 6
+  },
+  {
+   "pitched_16th": 0.08264462809917356,
+   "pitched_beat": 0.2792207792207792,
+   "free_grid": 1.0,
+   "ioi_simple": 0.8867924528301887,
+   "gen_drums": false,
+   "drum_16th": NaN,
+   "end_s": 31.2,
+   "instruments": 4
+  },
+  {
+   "pitched_16th": 0.09090909090909088,
+   "pitched_beat": 0.2857142857142857,
+   "free_grid": 1.0,
+   "ioi_simple": 1.0,
+   "gen_drums": false,
+   "drum_16th": NaN,
+   "end_s": 19.2,
+   "instruments": 14
+  },
+  {
+   "pitched_16th": 0.008264462809917333,
+   "pitched_beat": 0.025974025974025976,
+   "free_grid": 0.3073593073593074,
+   "ioi_simple": 0.265625,
+   "gen_drums": false,
+   "drum_16th": NaN,
+   "end_s": 12.6,
+   "instruments": 5
+  },
+  {
+   "pitched_16th": 0.8531468531468531,
+   "pitched_beat": 0.39010989010989017,
+   "free_grid": 0.9340659340659342,
+   "ioi_simple": 0.921875,
+   "gen_drums": false,
+   "drum_16th": NaN,
+   "end_s": 39.3,
+   "instruments": 3
+  },
+  {
+   "pitched_16th": -0.1818181818181818,
+   "pitched_beat": 0.0,
+   "free_grid": 1.0,
+   "ioi_simple": 0.6153846153846154,
+   "gen_drums": true,
+   "drum_16th": -0.16883116883116883,
+   "end_s": 12.6,
+   "instruments": 4
+  },
+  {
+   "pitched_16th": 0.34090909090909094,
+   "pitched_beat": 0.11607142857142856,
+   "free_grid": 0.511904761904762,
+   "ioi_simple": 0.7796610169491526,
+   "gen_drums": false,
+   "drum_16th": NaN,
+   "end_s": 24.0,
+   "instruments": 3
+  },
+  {
+   "pitched_16th": 1.0,
+   "pitched_beat": 0.19875776397515527,
+   "free_grid": 1.0,
+   "ioi_simple": 1.0,
+   "gen_drums": false,
+   "drum_16th": NaN,
+   "end_s": 26.4,
+   "instruments": 3
+  },
+  {
+   "pitched_16th": 0.6803977272727272,
+   "pitched_beat": 0.14620535714285715,
+   "free_grid": 0.70703125,
+   "ioi_simple": 1.0,
+   "gen_drums": true,
+   "drum_16th": 1.0,
+   "end_s": 16.8,
+   "instruments": 3
+  },
+  {
+   "pitched_16th": 0.29245283018867924,
+   "pitched_beat": 0.04986522911051213,
+   "free_grid": 0.42048517520215634,
+   "ioi_simple": 0.7596153846153846,
+   "gen_drums": false,
+   "drum_16th": NaN,
+   "end_s": 25.8,
+   "instruments": 3
+  },
+  {
+   "pitched_16th": 0.015151515151515173,
+   "pitched_beat": 0.04761904761904761,
+   "free_grid": 0.48412698412698413,
+   "ioi_simple": 0.4117647058823529,
+   "gen_drums": false,
+   "drum_16th": NaN,
+   "end_s": 12.0,
+   "instruments": 13
+  },
+  {
+   "pitched_16th": 0.09090909090909088,
+   "pitched_beat": -0.07142857142857142,
+   "free_grid": 1.0,
+   "ioi_simple": 1.0,
+   "gen_drums": false,
+   "drum_16th": NaN,
+   "end_s": 21.6,
+   "instruments": 3
+  },
+  {
+   "pitched_16th": -0.05405405405405403,
+   "pitched_beat": -0.0019305019305019256,
+   "free_grid": 0.2733013387218996,
+   "ioi_simple": 0.21311475409836064,
+   "gen_drums": false,
+   "drum_16th": NaN,
+   "end_s": 26.4,
+   "instruments": 3
+  },
+  {
+   "pitched_16th": 0.09318181818181821,
+   "pitched_beat": 0.28750000000000003,
+   "free_grid": 1.0,
+   "ioi_simple": 1.0,
+   "gen_drums": false,
+   "drum_16th": NaN,
+   "end_s": 44.6,
+   "instruments": 2
+  },
+  {
+   "pitched_16th": 1.0,
+   "pitched_beat": 0.2722371967654986,
+   "free_grid": 1.0,
+   "ioi_simple": 1.0,
+   "gen_drums": false,
+   "drum_16th": NaN,
+   "end_s": 31.2,
+   "instruments": 3
+  },
+  {
+   "pitched_16th": -0.10471806674338317,
+   "pitched_beat": -0.017179023508137433,
+   "free_grid": 0.953709692321907,
+   "ioi_simple": 0.33766233766233766,
+   "gen_drums": true,
+   "drum_16th": -0.10471806674338317,
+   "end_s": 22.8,
+   "instruments": 3
+  },
+  {
+   "pitched_16th": 0.41031941031941027,
+   "pitched_beat": 0.1747104247104247,
+   "free_grid": 0.7683397683397684,
+   "ioi_simple": 0.8055555555555556,
+   "gen_drums": true,
+   "drum_16th": 0.4642857142857142,
+   "end_s": 22.2,
+   "instruments": 3
+  },
+  {
+   "pitched_16th": 0.10199556541019959,
+   "pitched_beat": 0.15505226480836237,
+   "free_grid": 1.0,
+   "ioi_simple": 1.0,
+   "gen_drums": false,
+   "drum_16th": NaN,
+   "end_s": 25.2,
+   "instruments": 3
+  },
+  {
+   "pitched_16th": -0.04569006123410268,
+   "pitched_beat": 0.011843079200592153,
+   "free_grid": 0.14988321834143206,
+   "ioi_simple": 0.2670157068062827,
+   "gen_drums": false,
+   "drum_16th": NaN,
+   "end_s": 33.6,
+   "instruments": 2
+  },
+  {
+   "pitched_16th": 0.09601634320735443,
+   "pitched_beat": 0.2897271268057785,
+   "free_grid": 1.0,
+   "ioi_simple": 1.0,
+   "gen_drums": false,
+   "drum_16th": NaN,
+   "end_s": 28.2,
+   "instruments": 3
+  },
+  {
+   "pitched_16th": 0.033539276257722836,
+   "pitched_beat": 0.08460471567267683,
+   "free_grid": 0.986130374479889,
+   "ioi_simple": 0.9801980198019802,
+   "gen_drums": true,
+   "drum_16th": 0.07692307692307694,
+   "end_s": 35.4,
+   "instruments": 2
+  },
+  {
+   "pitched_16th": 0.09547738693467338,
+   "pitched_beat": 0.2893036611629577,
+   "free_grid": 1.0,
+   "ioi_simple": 1.0,
+   "gen_drums": false,
+   "drum_16th": NaN,
+   "end_s": 44.4,
+   "instruments": 1
+  },
+  {
+   "pitched_16th": 0.008264462809917333,
+   "pitched_beat": -0.022727272727272724,
+   "free_grid": 0.9438081603435935,
+   "ioi_simple": 0.4,
+   "gen_drums": true,
+   "drum_16th": -0.02272727272727272,
+   "end_s": 13.2,
+   "instruments": 3
+  },
+  {
+   "pitched_16th": 0.874125874125874,
+   "pitched_beat": 0.42307692307692313,
+   "free_grid": 1.0,
+   "ioi_simple": 1.0,
+   "gen_drums": false,
+   "drum_16th": NaN,
+   "end_s": 27.0,
+   "instruments": 2
+  },
+  {
+   "pitched_16th": 1.0,
+   "pitched_beat": 0.19642857142857145,
+   "free_grid": 1.0,
+   "ioi_simple": 1.0,
+   "gen_drums": false,
+   "drum_16th": NaN,
+   "end_s": 10.8,
+   "instruments": 7
+  },
+  {
+   "pitched_16th": 0.08607350096711795,
+   "pitched_beat": 0.019756838905775075,
+   "free_grid": 1.0,
+   "ioi_simple": 1.0,
+   "gen_drums": false,
+   "drum_16th": NaN,
+   "end_s": 35.4,
+   "instruments": 1
+  },
+  {
+   "pitched_16th": 0.051383399209486195,
+   "pitched_beat": 0.04503105590062111,
+   "free_grid": 0.15217391304347833,
+   "ioi_simple": 0.27205882352941174,
+   "gen_drums": false,
+   "drum_16th": NaN,
+   "end_s": 35.4,
+   "instruments": 4
+  },
+  {
+   "pitched_16th": 0.10241657077100114,
+   "pitched_beat": 0.29475587703435807,
+   "free_grid": 0.945750452079566,
+   "ioi_simple": 0.922077922077922,
+   "gen_drums": false,
+   "drum_16th": NaN,
+   "end_s": 29.4,
+   "instruments": 5
+  },
+  {
+   "pitched_16th": -0.0047846889952153256,
+   "pitched_beat": 0.018796992481203006,
+   "free_grid": 0.12372025955299217,
+   "ioi_simple": 0.25,
+   "gen_drums": false,
+   "drum_16th": NaN,
+   "end_s": 36.41,
+   "instruments": 2
+  },
+  {
+   "pitched_16th": 0.022526146419951727,
+   "pitched_beat": -0.03350189633375474,
+   "free_grid": 0.16460176991150446,
+   "ioi_simple": 0.40540540540540543,
+   "gen_drums": false,
+   "drum_16th": NaN,
+   "end_s": 19.2,
+   "instruments": 3
+  },
+  {
+   "pitched_16th": -0.031941031941031914,
+   "pitched_beat": -0.02799227799227799,
+   "free_grid": 0.22098569157392695,
+   "ioi_simple": 0.20833333333333334,
+   "gen_drums": false,
+   "drum_16th": NaN,
+   "end_s": 18.6,
+   "instruments": 2
+  },
+  {
+   "pitched_16th": 0.09547738693467338,
+   "pitched_beat": 0.11162957645369705,
+   "free_grid": 1.0,
+   "ioi_simple": 1.0,
+   "gen_drums": false,
+   "drum_16th": NaN,
+   "end_s": 44.4,
+   "instruments": 1
+  },
+  {
+   "pitched_16th": NaN,
+   "pitched_beat": NaN,
+   "free_grid": NaN,
+   "ioi_simple": NaN,
+   "gen_drums": false,
+   "drum_16th": NaN,
+   "end_s": 7.2,
+   "instruments": 1
+  },
+  {
+   "pitched_16th": 0.058441558441558454,
+   "pitched_beat": 0.005102040816326528,
+   "free_grid": 0.5937090432503278,
+   "ioi_simple": 0.2,
+   "gen_drums": true,
+   "drum_16th": 0.1477272727272727,
+   "end_s": 14.4,
+   "instruments": 4
+  },
+  {
+   "pitched_16th": 0.051383399209486195,
+   "pitched_beat": 0.25465838509316774,
+   "free_grid": 0.948849104859335,
+   "ioi_simple": 0.0,
+   "gen_drums": true,
+   "drum_16th": 0.09090909090909088,
+   "end_s": 12.0,
+   "instruments": 5
+  },
+  {
+   "pitched_16th": 0.05692438402718774,
+   "pitched_beat": -0.001335113484646201,
+   "free_grid": 0.2077641984184041,
+   "ioi_simple": 0.5333333333333333,
+   "gen_drums": false,
+   "drum_16th": NaN,
+   "end_s": 15.0,
+   "instruments": 4
+  },
+  {
+   "pitched_16th": 0.10058027079303673,
+   "pitched_beat": 0.2933130699088146,
+   "free_grid": 1.0,
+   "ioi_simple": 1.0,
+   "gen_drums": false,
+   "drum_16th": NaN,
+   "end_s": 19.2,
+   "instruments": 4
+  },
+  {
+   "pitched_16th": -0.005509641873278196,
+   "pitched_beat": 0.05844155844155845,
+   "free_grid": 0.5043640286358734,
+   "ioi_simple": 0.26804123711340205,
+   "gen_drums": false,
+   "drum_16th": NaN,
+   "end_s": 24.6,
+   "instruments": 2
+  },
+  {
+   "pitched_16th": -0.2695924764890282,
+   "pitched_beat": -0.046798029556650245,
+   "free_grid": 0.5114942528735633,
+   "ioi_simple": 0.27058823529411763,
+   "gen_drums": false,
+   "drum_16th": NaN,
+   "end_s": 21.6,
+   "instruments": 3
+  },
+  {
+   "pitched_16th": -0.23966942148760328,
+   "pitched_beat": -0.0349025974025974,
+   "free_grid": 0.34549274255156626,
+   "ioi_simple": 0.22093023255813954,
+   "gen_drums": false,
+   "drum_16th": NaN,
+   "end_s": 17.4,
+   "instruments": 3
+  },
+  {
+   "pitched_16th": 0.09090909090909088,
+   "pitched_beat": 0.2857142857142857,
+   "free_grid": 1.0,
+   "ioi_simple": 1.0,
+   "gen_drums": true,
+   "drum_16th": 0.18181818181818185,
+   "end_s": 10.8,
+   "instruments": 6
+  },
+  {
+   "pitched_16th": 0.018181818181818223,
+   "pitched_beat": 0.05714285714285714,
+   "free_grid": 0.5361538461538462,
+   "ioi_simple": 0.13043478260869565,
+   "gen_drums": false,
+   "drum_16th": NaN,
+   "end_s": 13.8,
+   "instruments": 5
+  }
+ ],
+ "ctrl_beat": [
+  {
+   "pitched_16th": -0.3636363636363636,
+   "pitched_beat": -0.07142857142857142,
+   "free_grid": 1.0,
+   "ioi_simple": 1.0,
+   "gen_drums": false,
+   "drum_16th": NaN,
+   "end_s": 15.0,
+   "instruments": 2
+  },
+  {
+   "pitched_16th": NaN,
+   "pitched_beat": NaN,
+   "free_grid": NaN,
+   "ioi_simple": NaN,
+   "gen_drums": true,
+   "drum_16th": 0.1186252771618625,
+   "end_s": 83.1,
+   "instruments": 1
+  },
+  {
+   "pitched_16th": 1.0,
+   "pitched_beat": 0.4642857142857143,
+   "free_grid": 1.0,
+   "ioi_simple": 1.0,
+   "gen_drums": false,
+   "drum_16th": NaN,
+   "end_s": 18.9,
+   "instruments": 3
+  },
+  {
+   "pitched_16th": 1.0,
+   "pitched_beat": 0.489795918367347,
+   "free_grid": 1.0,
+   "ioi_simple": 1.0,
+   "gen_drums": false,
+   "drum_16th": NaN,
+   "end_s": 15.9,
+   "instruments": 3
+  },
+  {
+   "pitched_16th": 0.14141414141414138,
+   "pitched_beat": 0.05555555555555556,
+   "free_grid": 0.28042328042328046,
+   "ioi_simple": 0.6766917293233082,
+   "gen_drums": false,
+   "drum_16th": NaN,
+   "end_s": 22.2,
+   "instruments": 3
+  },
+  {
+   "pitched_16th": 0.001057082452431261,
+   "pitched_beat": 0.0033222591362126247,
+   "free_grid": 0.2225679659351458,
+   "ioi_simple": 0.32142857142857145,
+   "gen_drums": false,
+   "drum_16th": NaN,
+   "end_s": 15.0,
+   "instruments": 2
+  },
+  {
+   "pitched_16th": 0.8917748917748916,
+   "pitched_beat": 0.4387755102040816,
+   "free_grid": 0.9206349206349207,
+   "ioi_simple": 0.8032786885245902,
+   "gen_drums": false,
+   "drum_16th": NaN,
+   "end_s": 27.0,
+   "instruments": 3
+  },
+  {
+   "pitched_16th": 0.33403805496828753,
+   "pitched_beat": -0.07142857142857142,
+   "free_grid": 0.45756457564575653,
+   "ioi_simple": 0.0,
+   "gen_drums": false,
+   "drum_16th": NaN,
+   "end_s": 16.2,
+   "instruments": 2
+  },
+  {
+   "pitched_16th": 0.9645808736717828,
+   "pitched_beat": 0.5408163265306122,
+   "free_grid": 0.9675324675324676,
+   "ioi_simple": 0.9066666666666666,
+   "gen_drums": false,
+   "drum_16th": NaN,
+   "end_s": 35.7,
+   "instruments": 2
+  },
+  {
+   "pitched_16th": 0.12924424972617743,
+   "pitched_beat": 0.03184165232358004,
+   "free_grid": 0.34677841801990583,
+   "ioi_simple": 0.25925925925925924,
+   "gen_drums": false,
+   "drum_16th": NaN,
+   "end_s": 18.6,
+   "instruments": 3
+  },
+  {
+   "pitched_16th": 0.11205073995771671,
+   "pitched_beat": 0.17774086378737539,
+   "free_grid": 0.5348837209302325,
+   "ioi_simple": 0.7073170731707317,
+   "gen_drums": false,
+   "drum_16th": NaN,
+   "end_s": 15.3,
+   "instruments": 4
+  },
+  {
+   "pitched_16th": 0.4909090909090909,
+   "pitched_beat": 0.24285714285714288,
+   "free_grid": 0.9555555555555555,
+   "ioi_simple": 0.0547945205479452,
+   "gen_drums": false,
+   "drum_16th": NaN,
+   "end_s": 21.9,
+   "instruments": 2
+  },
+  {
+   "pitched_16th": 1.0,
+   "pitched_beat": 0.3253968253968254,
+   "free_grid": 1.0,
+   "ioi_simple": 0.88,
+   "gen_drums": true,
+   "drum_16th": 1.0,
+   "end_s": 16.2,
+   "instruments": 4
+  },
+  {
+   "pitched_16th": 0.3181818181818182,
+   "pitched_beat": 0.1847826086956522,
+   "free_grid": 0.3961352657004831,
+   "ioi_simple": 0.36363636363636365,
+   "gen_drums": false,
+   "drum_16th": NaN,
+   "end_s": 13.5,
+   "instruments": 4
+  },
+  {
+   "pitched_16th": 1.0,
+   "pitched_beat": 0.27419354838709675,
+   "free_grid": 1.0,
+   "ioi_simple": 1.0,
+   "gen_drums": false,
+   "drum_16th": NaN,
+   "end_s": 14.7,
+   "instruments": 3
+  },
+  {
+   "pitched_16th": -0.0505050505050505,
+   "pitched_beat": -0.031746031746031744,
+   "free_grid": 0.17313245448838674,
+   "ioi_simple": 0.3383458646616541,
+   "gen_drums": false,
+   "drum_16th": NaN,
+   "end_s": 19.2,
+   "instruments": 4
+  },
+  {
+   "pitched_16th": -0.009781357882623706,
+   "pitched_beat": 0.037070524412296565,
+   "free_grid": 0.2,
+   "ioi_simple": 0.27564102564102566,
+   "gen_drums": false,
+   "drum_16th": NaN,
+   "end_s": 29.7,
+   "instruments": 11
+  },
+  {
+   "pitched_16th": 0.04458598726114648,
+   "pitched_beat": 0.01728844404003639,
+   "free_grid": 0.2902638762511375,
+   "ioi_simple": 0.9548387096774194,
+   "gen_drums": false,
+   "drum_16th": NaN,
+   "end_s": 18.0,
+   "instruments": 1
+  },
+  {
+   "pitched_16th": 1.0,
+   "pitched_beat": 0.19642857142857145,
+   "free_grid": 1.0,
+   "ioi_simple": 1.0,
+   "gen_drums": false,
+   "drum_16th": NaN,
+   "end_s": 19.2,
+   "instruments": 2
+  },
+  {
+   "pitched_16th": 1.0,
+   "pitched_beat": 0.19642857142857145,
+   "free_grid": 1.0,
+   "ioi_simple": 1.0,
+   "gen_drums": false,
+   "drum_16th": NaN,
+   "end_s": 20.1,
+   "instruments": 2
+  },
+  {
+   "pitched_16th": 0.32282003710575136,
+   "pitched_beat": 0.08163265306122448,
+   "free_grid": 0.39747327502429547,
+   "ioi_simple": 0.5517241379310345,
+   "gen_drums": false,
+   "drum_16th": NaN,
+   "end_s": 34.2,
+   "instruments": 10
+  },
+  {
+   "pitched_16th": 0.11931818181818184,
+   "pitched_beat": 0.12946428571428573,
+   "free_grid": 1.0,
+   "ioi_simple": 1.0,
+   "gen_drums": true,
+   "drum_16th": 0.09090909090909088,
+   "end_s": 14.4,
+   "instruments": 3
+  },
+  {
+   "pitched_16th": 0.05705996131528047,
+   "pitched_beat": 0.00835866261398176,
+   "free_grid": 0.1943907156673115,
+   "ioi_simple": 0.5543478260869565,
+   "gen_drums": false,
+   "drum_16th": NaN,
+   "end_s": 13.2,
+   "instruments": 3
+  },
+  {
+   "pitched_16th": 0.18514412416851445,
+   "pitched_beat": 0.13763066202090593,
+   "free_grid": 0.843205574912892,
+   "ioi_simple": 0.9,
+   "gen_drums": false,
+   "drum_16th": NaN,
+   "end_s": 19.8,
+   "instruments": 1
+  },
+  {
+   "pitched_16th": 0.15052160953800295,
+   "pitched_beat": 0.16569086651053863,
+   "free_grid": 1.0,
+   "ioi_simple": 0.9833333333333333,
+   "gen_drums": false,
+   "drum_16th": NaN,
+   "end_s": 26.7,
+   "instruments": 3
+  },
+  {
+   "pitched_16th": 0.09731113956466068,
+   "pitched_beat": 0.29074446680080485,
+   "free_grid": 1.0,
+   "ioi_simple": 1.0,
+   "gen_drums": false,
+   "drum_16th": NaN,
+   "end_s": 33.3,
+   "instruments": 1
+  },
+  {
+   "pitched_16th": 0.003868471953578342,
+   "pitched_beat": 0.03495440729483283,
+   "free_grid": 0.28064842958459985,
+   "ioi_simple": 0.3237410071942446,
+   "gen_drums": false,
+   "drum_16th": NaN,
+   "end_s": 23.7,
+   "instruments": 3
+  },
+  {
+   "pitched_16th": 0.22759059122695482,
+   "pitched_beat": 0.18331668331668333,
+   "free_grid": 1.0,
+   "ioi_simple": 0.9858156028368794,
+   "gen_drums": false,
+   "drum_16th": NaN,
+   "end_s": 40.6,
+   "instruments": 2
+  },
+  {
+   "pitched_16th": 0.15360501567398116,
+   "pitched_beat": 0.0855911330049261,
+   "free_grid": 0.7044334975369458,
+   "ioi_simple": 0.5350877192982456,
+   "gen_drums": false,
+   "drum_16th": NaN,
+   "end_s": 33.0,
+   "instruments": 4
+  },
+  {
+   "pitched_16th": 1.0,
+   "pitched_beat": 0.45704633204633205,
+   "free_grid": 1.0,
+   "ioi_simple": 1.0,
+   "gen_drums": false,
+   "drum_16th": NaN,
+   "end_s": 50.7,
+   "instruments": 2
+  },
+  {
+   "pitched_16th": 0.6683046683046683,
+   "pitched_beat": 0.1312741312741313,
+   "free_grid": 0.695945945945946,
+   "ioi_simple": 0.25,
+   "gen_drums": false,
+   "drum_16th": NaN,
+   "end_s": 18.0,
+   "instruments": 4
+  },
+  {
+   "pitched_16th": 0.09090909090909088,
+   "pitched_beat": 0.2857142857142857,
+   "free_grid": 1.0,
+   "ioi_simple": 1.0,
+   "gen_drums": false,
+   "drum_16th": NaN,
+   "end_s": 30.0,
+   "instruments": 2
+  },
+  {
+   "pitched_16th": 1.0,
+   "pitched_beat": 0.3181818181818182,
+   "free_grid": 1.0,
+   "ioi_simple": 1.0,
+   "gen_drums": false,
+   "drum_16th": NaN,
+   "end_s": 16.2,
+   "instruments": 3
+  },
+  {
+   "pitched_16th": 0.7520661157024793,
+   "pitched_beat": 0.29383116883116883,
+   "free_grid": 0.8579545454545456,
+   "ioi_simple": 0.5952380952380952,
+   "gen_drums": false,
+   "drum_16th": NaN,
+   "end_s": 17.4,
+   "instruments": 2
+  },
+  {
+   "pitched_16th": 0.374331550802139,
+   "pitched_beat": 0.23109243697478993,
+   "free_grid": 0.41176470588235303,
+   "ioi_simple": 0.3132530120481928,
+   "gen_drums": false,
+   "drum_16th": NaN,
+   "end_s": 21.6,
+   "instruments": 3
+  },
+  {
+   "pitched_16th": 0.23994038748137106,
+   "pitched_beat": 0.12177985948477753,
+   "free_grid": 0.33250850603154963,
+   "ioi_simple": 0.2542372881355932,
+   "gen_drums": false,
+   "drum_16th": NaN,
+   "end_s": 20.1,
+   "instruments": 1
+  },
+  {
+   "pitched_16th": 0.025974025974025955,
+   "pitched_beat": 0.08163265306122448,
+   "free_grid": 0.35351089588377727,
+   "ioi_simple": 1.0,
+   "gen_drums": false,
+   "drum_16th": NaN,
+   "end_s": 9.9,
+   "instruments": 4
+  },
+  {
+   "pitched_16th": 0.012059369202226312,
+   "pitched_beat": 0.016034985422740518,
+   "free_grid": 0.2128279883381925,
+   "ioi_simple": 0.3229166666666667,
+   "gen_drums": false,
+   "drum_16th": NaN,
+   "end_s": 18.6,
+   "instruments": 2
+  },
+  {
+   "pitched_16th": 0.025974025974025955,
+   "pitched_beat": 0.2346938775510204,
+   "free_grid": 0.9077669902912622,
+   "ioi_simple": 0.9230769230769231,
+   "gen_drums": false,
+   "drum_16th": NaN,
+   "end_s": 18.0,
+   "instruments": 4
+  },
+  {
+   "pitched_16th": 0.628099173553719,
+   "pitched_beat": 0.2857142857142857,
+   "free_grid": 0.8484848484848486,
+   "ioi_simple": 0.12903225806451613,
+   "gen_drums": false,
+   "drum_16th": NaN,
+   "end_s": 13.8,
+   "instruments": 3
+  },
+  {
+   "pitched_16th": 0.04958677685950415,
+   "pitched_beat": 0.025974025974025976,
+   "free_grid": 0.331833183318332,
+   "ioi_simple": 0.41935483870967744,
+   "gen_drums": false,
+   "drum_16th": NaN,
+   "end_s": 12.0,
+   "instruments": 3
+  },
+  {
+   "pitched_16th": 0.6103896103896104,
+   "pitched_beat": 0.14965986394557823,
+   "free_grid": 0.5932539682539684,
+   "ioi_simple": 0.3790322580645161,
+   "gen_drums": false,
+   "drum_16th": NaN,
+   "end_s": 31.5,
+   "instruments": 3
+  },
+  {
+   "pitched_16th": 1.0,
+   "pitched_beat": 0.48571428571428577,
+   "free_grid": 1.0,
+   "ioi_simple": 1.0,
+   "gen_drums": false,
+   "drum_16th": NaN,
+   "end_s": 24.6,
+   "instruments": 4
+  },
+  {
+   "pitched_16th": 0.08069458631256386,
+   "pitched_beat": 0.048956661316211875,
+   "free_grid": 0.23370786516853942,
+   "ioi_simple": 0.27586206896551724,
+   "gen_drums": false,
+   "drum_16th": NaN,
+   "end_s": 22.2,
+   "instruments": 1
+  },
+  {
+   "pitched_16th": 0.07550077041602461,
+   "pitched_beat": 0.27360774818401934,
+   "free_grid": 1.0,
+   "ioi_simple": 1.0,
+   "gen_drums": false,
+   "drum_16th": NaN,
+   "end_s": 24.6,
+   "instruments": 2
+  },
+  {
+   "pitched_16th": 0.5041322314049587,
+   "pitched_beat": 0.07467532467532466,
+   "free_grid": 0.6590909090909092,
+   "ioi_simple": 0.3,
+   "gen_drums": false,
+   "drum_16th": NaN,
+   "end_s": 11.7,
+   "instruments": 5
+  },
+  {
+   "pitched_16th": 0.04140414041404139,
+   "pitched_beat": 0.0028288543140028363,
+   "free_grid": 0.1737794469102083,
+   "ioi_simple": 0.3333333333333333,
+   "gen_drums": false,
+   "drum_16th": NaN,
+   "end_s": 21.3,
+   "instruments": 3
+  },
+  {
+   "pitched_16th": 0.2638777152051488,
+   "pitched_beat": 0.1276864728192162,
+   "free_grid": 0.2920353982300886,
+   "ioi_simple": 0.21621621621621623,
+   "gen_drums": false,
+   "drum_16th": NaN,
+   "end_s": 28.8,
+   "instruments": 3
+  }
+ ]
+}

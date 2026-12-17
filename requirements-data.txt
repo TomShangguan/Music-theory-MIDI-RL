@@ -1,0 +1,29 @@
+# CPU-only environment for the MIDI re-annotation data pipeline.
+#
+#   conda create -n midi-data --override-channels -c conda-forge python=3.11
+#   conda activate midi-data
+#   pip install -r requirements-data.txt
+#
+# mido / numpy / huggingface-hub / tqdm / anticipation are pinned to the same
+# versions as MIDI-LLM's requirements.txt, so our MIDI -> token conversion
+# matches what MIDI-LLM was trained on.
+mido==1.3.3
+numpy==2.2.6
+huggingface-hub==0.36.0
+tqdm==4.67.1
+anticipation @ git+https://github.com/jthickstun/anticipation.git@af37397922665a0fb8d474d7988b0f3755a38d45
+
+# MIDI parsing and analysis (not part of MIDI-LLM; versions unpinned for now)
+symusic
+pretty_midi
+miditoolkit
+music21
+pandas
+pyarrow
+
+# tests (python -m pytest tests/)
+pytest
+
+# text-token budget (Llama 3.2 tokenizer.json, downloaded by hand from meta-llama/Llama-3.2-1B;
+# scripts/04_make_windows.py finds it in the HF cache). Installed: 0.23.3
+tokenizers

@@ -1,0 +1,9 @@
+== combos all, credit for key, chance_cap 0.5: 400 simulated steps of 128 prompt-blind samples
+mean advantage per note (its three tokens), by notes sounding when it starts:
+   1: +0.0017 (share 12%)  2: -0.0005 (share 15%)  3-4: -0.0025 (share 32%)  5-8: +0.0014 (share 33%)  9+: +0.0025 (share 8%)
+mean advantage per note, by note length in seconds:
+   0-0.15: +0.0005 (share 38%)  0.15-0.3: -0.0024 (share 34%)  0.3-0.6: -0.0004 (share 18%)  0.6-1.2: +0.0037 (share 6%)  1.2-: +0.0054 (share 3%)
+push toward more notes sounding: mean +0.0023, standard error 0.0014, one step's spread 0.0282, steps above 0: 54%
+push toward longer notes: mean +0.0013, standard error 0.0013, one step's spread 0.0266, steps above 0: 51%
+push sample's summed advantage vs its texture (correlation): mean +0.0052, standard error 0.0050, one step's spread 0.1000, steps above 0: 54%
+running scales at the end: {'seq': 0.1869, 'tok_key': 0.4948}

@@ -1,0 +1,4 @@
+4e2aa454d96ca4aad42605bfc02da8dc6b413a3dd6a61e15d621ac44177782ad  ~/scratch/midi_rl_oscar/sft/ckpt/sft_v5_e1/checkpoint-2409/adapter_model.safetensors
+job 9991041 node gpu3005.oscar.ccv.brown.edu shard 0/1 n 1 seed 0 model ~/scratch/midi_rl_oscar/sft/merged/sft_v5_e1_step2409 2026-12-03T07:45:23-05:00
+cd813ec9de5c12cfc41167db3226a4a104471de3481e156afbb64b0bc29d068a  gen_vllm.py
+580379b6fb620562220779802a7a5e5dbe935d0cd292739a41452b06d5b89c9e  ~/midi_rl_oscar/rl_code/bench/v3/main.jsonl

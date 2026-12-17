@@ -1,0 +1,17 @@
+real clips: 40000 full-length rows of /users/xhuan175/scratch/midi_rl_oscar/sft/data/sft_v2.jsonl; model: 15000 samples of bench/oscar/outputs/v0_main_sft_v4_e1_step6506/out_0of2.jsonl ...
+benchmark items whose caption names at least one of the groups: 84.2% of 15000
+   ... names piano, acoustic guitar, electric guitar or bass: 79.3%
+window width from the 0.5 quantile of a real part's full span
+group             playable  real 2-98%      home  real span q25/med/q90   width  windows  real fits any  real fit  chance  floor values  real/chance  ceiling values  real/chance  named  played  real parts  model parts
+piano                A0-C8      C2-C#6    C2-C#6       21 / 32 / 52      32-39       116          57.3%     29.6%   30.4%        D#3-E4  16.0/16.8%          D#4-B4  16.8/17.3%  51.4%   82.6%       22616         7865
+acoustic guitar      E2-C6      F#2-E5    F#2-E5       14 / 22 / 33      22-29        76          60.8%     31.7%   29.5%         E3-D4  16.9/12.9%           C4-G4  17.1/14.9%  25.7%   79.6%       12988         3423
+electric guitar      E2-E6       D2-E5     E2-E5       12 / 19 / 33      19-26       116          63.0%     21.8%   22.4%        F#3-E4  16.8/12.4%           F3-F4  15.1/19.4%  26.1%   70.5%       14085         3227
+bass                 E1-G4      D1-C#4    E1-C#4       10 / 12 / 22      12-19       148          71.8%     12.1%   13.4%         A1-E2  16.2/19.1%           E2-F2  31.1/30.1%  39.6%   77.8%       24844         6119
+violin               G3-E7      G2-C#6    G3-C#6       12 / 16 / 27      16-23        92          65.0%     26.3%   22.7%         E4-C5  18.7/ 7.7%           G4-D5  18.3/17.3%   3.5%   41.8%         982          237
+cello                C2-A5       G1-G5     C2-G5       10 / 14 / 25      14-21       212          71.9%     12.6%    9.9%        D#3-G4  16.7/ 9.4%           C3-A3  20.8/13.2%   2.0%   44.4%         672          161
+trumpet              E3-C6      D3-A#5    E3-A#5       11 / 15 / 24      15-22       100          74.7%     27.7%   22.0%        E4-A#4  19.7/13.4%           G4-D5  16.4/20.6%   5.3%   55.1%        2740          596
+trombone             E2-F5      D2-F#5     E2-F5       10 / 14 / 29      14-21       164          68.0%     16.7%   12.9%         A3-F4  17.1/ 9.1%          E3-D#4  14.2/11.6%   4.1%   52.3%        2349          471
+alto sax            C#3-A5       C3-F5    C#3-F5        9 / 12 / 20      12-19       108          79.3%     25.6%   21.4%         D4-F4  22.4/13.0%         C#4-G#4  17.8/19.7%   4.1%   52.3%        2929          527
+tenor sax           G#2-E5       G2-E5    G#2-E5        8 / 12 / 21      12-19       140          80.6%     23.7%   18.5%         A3-E4  19.8/13.6%          A3-D#4  16.4/16.5%   3.0%   52.1%        2170          381
+clarinet            D3-A#6      A#2-B5     D3-B5       10 / 13 / 24      13-20       140          75.4%     21.4%   18.3%       D#4-A#4  18.1/14.0%           D4-B4  17.5/10.5%   3.8%   62.7%        1752          416
+flute                C4-C7       G3-G6     C4-G6        9 / 12 / 22      12-19       132          67.1%     17.2%   12.7%        A4-F#5  18.3/14.4%           C5-D5  27.0/23.2%   5.7%   50.2%        3290          585

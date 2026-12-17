@@ -1,0 +1,93 @@
+{
+ "model": "Qwen/Qwen3.8-27B-FP8",
+ "revision": "c3a462cc3d38cf351f3b26cbd763469eeb74ef81",
+ "quantization": "fp8 (e4m3)",
+ "vllm": "0.32.0",
+ "no_thinking": true,
+ "language_model_only": true,
+ "gpu_mem": 0.94,
+ "max_num_seqs": 128,
+ "kv_cache_dtype": null,
+ "max_model_len": 4096,
+ "parts": [
+  "stats_midicaps_train10k_qwen38_27b_p0of2.json",
+  "stats_midicaps_train10k_qwen38_27b_p1of2.json"
+ ],
+ "rows": 10000,
+ "startup_s": [
+  118.2,
+  77.7
+ ],
+ "gen_s": 2430.8,
+ "gen_tokens": 414157,
+ "captions_per_s_round0": 4.26,
+ "captions_per_s_total": 4.11,
+ "rounds": [
+  {
+   "round": 0,
+   "n_sent": 10000,
+   "s": 2348.8,
+   "problems": 228,
+   "by_reason": {
+    "chord": 108,
+    "tempo": 92,
+    "key": 31,
+    "added": 5,
+    "meter": 2
+   }
+  },
+  {
+   "round": 1,
+   "n_sent": 228,
+   "s": 68.1,
+   "problems": 12,
+   "by_reason": {
+    "chord": 9,
+    "key": 1,
+    "tempo": 2
+   }
+  },
+  {
+   "round": 2,
+   "n_sent": 12,
+   "s": 8.1,
+   "problems": 8,
+   "by_reason": {
+    "chord": 7,
+    "tempo": 1
+   }
+  },
+  {
+   "round": 3,
+   "n_sent": 8,
+   "s": 5.7,
+   "problems": 5,
+   "by_reason": {
+    "chord": 5
+   }
+  }
+ ],
+ "round0_finish": {
+  "stop": 10000
+ },
+ "kept": 9995,
+ "rejected": 5,
+ "rejected_by_reason": {
+  "chord": 5
+ },
+ "kept_by_repair_round": {
+  "0": 9772,
+  "1": 216,
+  "2": 4,
+  "3": 3
+ },
+ "rejected_by_rounds_used": {
+  "3": 5
+ },
+ "soft_flags_kept": {
+  "lost_instrument": 3
+ },
+ "soft_flags_all_rows": {
+  "lost_instrument": 3
+ }
+}

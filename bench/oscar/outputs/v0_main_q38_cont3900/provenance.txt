@@ -1,0 +1,3 @@
+job 9198060 node gpu3003.oscar.ccv.brown.edu shard 0/1 n 1 seed 0 extra '--max_tokens 1854 --max_model_len 4224' 2026-11-16T17:08:32-05:00
+cd813ec9de5c12cfc41167db3226a4a104471de3481e156afbb64b0bc29d068a  gen_vllm.py
+f483f8017c7f483dc0cae30b27dff61d1cb05f46cbfde55ce02fc696aff8f97b  cont_q38_capped.jsonl

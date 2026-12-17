@@ -1,0 +1,4 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+merged 112 layers from ~/scratch/midi_rl_oscar/rl/rl_pn_all_keycred_stops/adapters/step_00040 into ~/scratch/midi_rl_oscar/rl/merged/rl_pn_all_keycred_stops_step40
+mean log-prob per token on 8 rollouts of ~/scratch/midi_rl_oscar/rl/rl_pn_all_keycred_stops/rollouts/step_00041.jsonl: starting model -0.5735, adapter on top (112 layers) -0.5613, merged model -0.5609
+CHECK OK

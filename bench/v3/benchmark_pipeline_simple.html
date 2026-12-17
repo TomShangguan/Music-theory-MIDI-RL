@@ -1,0 +1,34 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><title>Benchmark v3 pipeline (simple)</title><style>
+body{margin:0;background:#fcfcfb;font-family:Helvetica,Arial,sans-serif;color:#0b0b0b}
+#p{width:1600px;height:560px;padding:36px 40px;box-sizing:border-box}
+h1{font-size:30px;margin:0 0 6px}
+.sub{font-size:18px;color:#52514e;margin-bottom:34px}
+.row{display:flex;align-items:stretch}
+.b{flex:1;border-radius:14px;padding:22px 20px;background:#e9f1fb;border:2px solid #2a78d6}
+.b.g{background:#e6f6ee;border-color:#1baf7a}
+.n{font-size:17px;font-weight:bold;color:#2a78d6}
+.g .n{color:#12805a}
+.t{font-size:27px;font-weight:bold;margin:6px 0 10px}
+.d{font-size:18px;line-height:1.35}
+.e{font-size:15px;line-height:1.35;color:#52514e;margin-top:14px;padding-top:12px;border-top:1px solid #b9c6d6}
+.g .e{border-top-color:#a9d6c2}
+.a{width:54px;display:flex;align-items:center;justify-content:center;font-size:40px;color:#52514e}
+</style></head><body><div id="p">
+<h1>How the benchmark works</h1>
+<div class="sub">Does the model write music that follows the rules in the request?</div>
+<div class="row">
+<div class="b"><div class="n">1</div><div class="t">Ask</div><div class="d">15,000 text requests, each with rules.</div>
+<div class="e">"A piano piece in D major. Piano stays between C4 and C6."</div></div>
+<div class="a">&#10140;</div>
+<div class="b"><div class="n">2</div><div class="t">Generate</div><div class="d">The model writes music for each request.</div>
+<div class="e">Base, SFT or RL model, on the Oscar GPU.</div></div>
+<div class="a">&#10140;</div>
+<div class="b"><div class="n">3</div><div class="t">Cut</div><div class="d">Keep only the first few seconds.</div>
+<div class="e">5 s, 10 s, 20 s, 30 s ... up to the whole piece.</div></div>
+<div class="a">&#10140;</div>
+<div class="b"><div class="n">4</div><div class="t">Check</div><div class="d">Test each rule on the notes: pass or fail.</div>
+<div class="e">Key, range per instrument, notes at once, intervals.</div></div>
+<div class="a">&#10140;</div>
+<div class="b g"><div class="n">5</div><div class="t">Score</div><div class="d">Share of requests where every rule passed.</div>
+<div class="e">At 10 s: base 11%, SFT 23%, RL 30%.</div></div>
+</div></div></body></html>

@@ -1,0 +1,87 @@
+{
+ "model": "Qwen/Qwen3.8-27B-FP8",
+ "revision_arg": "c3a462cc3d38cf351f3b26cbd763469eeb74ef81",
+ "vllm": "0.32.0",
+ "no_thinking": true,
+ "language_model_only": true,
+ "gpu_mem": 0.94,
+ "max_num_seqs": 128,
+ "kv_cache_dtype": null,
+ "max_model_len": 4096,
+ "rows": 5000,
+ "offset": 0,
+ "startup_s": 118.2,
+ "rounds": [
+  {
+   "round": 0,
+   "n_sent": 5000,
+   "s": 1174.7,
+   "problems": 125,
+   "by_reason": {
+    "chord": 57,
+    "tempo": 52,
+    "key": 15,
+    "added": 5,
+    "meter": 1
+   }
+  },
+  {
+   "round": 1,
+   "n_sent": 125,
+   "s": 37.6,
+   "problems": 6,
+   "by_reason": {
+    "chord": 5,
+    "key": 1
+   }
+  },
+  {
+   "round": 2,
+   "n_sent": 6,
+   "s": 4.9,
+   "problems": 4,
+   "by_reason": {
+    "chord": 4
+   }
+  },
+  {
+   "round": 3,
+   "n_sent": 4,
+   "s": 3.0,
+   "problems": 2,
+   "by_reason": {
+    "chord": 2
+   }
+  }
+ ],
+ "round0_finish": {
+  "stop": 5000
+ },
+ "example_raw_output": "A lively electronic song featuring a vibrant blend of Hammond organ, synth bass, vibraphone, clean electric guitar, and drums. It exudes an upbeat and melodic energy, evoking a sense of happiness and summer vibes.",
+ "gen_s": 1220.2,
+ "gen_tokens": 207687,
+ "captions_per_s_round0": 4.26,
+ "captions_per_s_total": 4.1,
+ "revision": "c3a462cc3d38cf351f3b26cbd763469eeb74ef81",
+ "quantization": "fp8 (e4m3)",
+ "kept": 4998,
+ "rejected": 2,
+ "rejected_by_reason": {
+  "chord": 2
+ },
+ "kept_by_repair_round": {
+  "0": 4875,
+  "1": 119,
+  "2": 2,
+  "3": 2
+ },
+ "rejected_by_rounds_used": {
+  "3": 2
+ },
+ "soft_flags_all_rows": {
+  "lost_instrument": 2
+ },
+ "soft_flags_kept": {
+  "lost_instrument": 2
+ }
+}

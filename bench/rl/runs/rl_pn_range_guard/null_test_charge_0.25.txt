@@ -1,0 +1,17 @@
+== combos range, credit for all, stops 10/20/30, chance_cap 1.0, range_equal 0, guard_credit True, narrow_charge 0.25: 100 simulated steps of 128 prompt-blind samples
+mean advantage per note (its three tokens), by notes sounding when it starts:
+   1: -0.0415 (share 12%)  2: -0.0154 (share 14%)  3-4: +0.0057 (share 31%)  5-8: +0.0163 (share 34%)  9+: +0.0174 (share 9%)
+mean advantage per note, by note length in seconds:
+   0-0.15: -0.0104 (share 40%)  0.15-0.3: +0.0018 (share 34%)  0.3-0.6: +0.0122 (share 18%)  0.6-1.2: +0.0272 (share 6%)  1.2-: +0.0173 (share 3%)
+mean advantage per note, by pitch (MIDI number; 48-53 is inside every range the generator asks for):
+   0-32: -0.0129 (share 2%)  33-47: -0.0677 (share 15%)  48-53: +0.0047 (share 10%)  54-65: +0.0129 (share 39%)  66-83: +0.0181 (share 31%)  84-127: -0.0009 (share 2%)
+push toward more notes sounding: mean +0.0146, standard error 0.0026, one step's spread 0.0259, steps above 0: 74%
+push toward longer notes: mean +0.0117, standard error 0.0025, one step's spread 0.0245, steps above 0: 75%
+push toward higher pitches: mean +0.0205, standard error 0.0080, one step's spread 0.0797, steps above 0: 59%
+push sample's summed advantage vs its texture (correlation): mean +0.0602, standard error 0.0098, one step's spread 0.0983, steps above 0: 74%
+running scales at the end: {'seq': 0.0978, 'tok_range': 0.3189}
+whole-sample reward against density (12800 samples on rewarded prompts; pitched notes per second of the scored part):
+   sparsest third    0.0-  6.7 notes/s: reward minus group mean -0.0319 (standard error 0.0022), gated at the first stop 19.4%; not gated: +0.0194
+   middle third      6.7- 12.4 notes/s: reward minus group mean +0.0145 (standard error 0.0011), gated at the first stop 5.3%; not gated: +0.0234
+   densest third    12.4-131.2 notes/s: reward minus group mean +0.0175 (standard error 0.0009), gated at the first stop 1.0%; not gated: +0.0193
+   correlation of reward minus group mean with log density: +0.411; among samples not gated: +0.008

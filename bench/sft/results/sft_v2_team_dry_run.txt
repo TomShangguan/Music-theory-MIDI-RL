@@ -1,0 +1,10 @@
+[sft] /users/xhuan175/scratch/midi_rl_oscar/sft/data/sft_v2_tokens.jsonl (REPLAY): train 694,614 rows, val 36,107; filters: none
+[sft] train tokens/epoch 671,433,280 (label 617,838,123); length q50 835 / max 2048; label tokens q50 768 / max 2019
+[sft] batch 64 rows per step in passes of <= 10,000 tokens and <= 4,096 label tokens; 10854 steps/epoch; total 10854 steps (1 epochs); warmup 326; batch order shuffled
+[sft] passes (epoch 1): 175,736 for 10854 steps (at most 32 in a step); rows per pass by level REPLAY 4.0; at most 8,640 tokens / 4,032 label tokens; padding 0.5%
+[sft] epoch 1: 10854 steps (partition of the train rows), 175,736 passes, 10854 steps with > 1 pass; budget or width problems 0 -> OK
+[sft] step 1 (REPLAY, 64 rows, longest 2,048): 32 passes of 2/2/2/2/2/2/2/2/2/2/2/2/2/2/2/2/2/2/2/2/2/2/2/2/2/2/2/2/2/2/2/2 rows; label tokens 126,231; slices of the collated step = pad_right of each pass -> OK
+[sft] step 10854 (REPLAY, 22 rows, longest 267): 2 passes of 21/1 rows; label tokens 4,224; slices of the collated step = pad_right of each pass -> OK
+[sft] val sftv2tokens (REPLAY): 36107 rows, 32,165,493 label tokens in 8930 passes (longest rows first) -> OK; train_log key eval_token_loss
+[sft] for comparison, the fixed micro-batch (4 rows) would put up to 7,989 label positions through lm_head in one pass (passes: at most 4,032)
+[sft] dry run (passes) -> OK

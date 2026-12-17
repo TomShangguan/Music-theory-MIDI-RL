@@ -1,0 +1,56 @@
+shared7k_sft_v5_e1_step2409: 7000 samples, each cut at the first event starting at or after the stop time (or at its last token). Shares are of all samples; a sample that fails the gate fails.
+
+Samples
+  stop    gate     cut  pitched  last_s    lost
+    10  92.7%  99.1%       76     9.9    0.01
+    20  97.8%  88.6%      179    19.9    0.06
+    30  98.8%  68.0%      280    29.8    0.19
+  full  92.4%   0.0%      454    40.2    0.00
+cut: share ended by the stop (the rest ran out of tokens first). pitched: median pitched notes scored. last_s: median last onset. lost: mean events per sample that start before the stop but come after it in the tokens.
+
+All constraints of the prompt met, by number of constraints; 'other' = checked against another item's values
+  stop     all   other   1 con.  other   2 con.  other   3 con.  other   4 con.  other
+    10  38.9%  23.3%    50.9%  38.8%    33.0%  14.0%    20.9%   4.4%        -      -
+    20  31.8%  19.1%    44.4%  34.5%    24.6%   9.4%    15.4%   2.0%        -      -
+    30  27.3%  17.4%    39.6%  32.1%    20.2%   8.0%    11.3%   1.6%        -      -
+  full  17.2%  11.8%    27.4%  22.3%    10.7%   5.0%     6.1%   1.0%        -      -
+
+By constraint type: requested value / another item's value
+  stop         key              range           polyphony         intervals   
+    10    47.4% /   9.7%        - /      -    72.4% /  66.5%    37.1% /  38.2%
+    20    39.0% /   6.6%        - /      -    70.1% /  65.5%    27.9% /  27.9%
+    30    33.5% /   5.7%        - /      -    67.7% /  63.7%    22.7% /  23.0%
+  full    22.4% /   4.0%        - /      -    53.1% /  49.2%    15.5% /  15.7%
+
+Polyphony by requested limit
+  stop    limit 1    limit 4    limit 8   4 on 8
+    10      55.7%      59.2%      91.0%    57.8%
+    20      54.1%      52.6%      92.8%    50.6%
+    30      51.7%      48.3%      92.1%    46.4%
+  full       9.5%      36.5%      85.1%    36.5%
+4 on 8: samples asked for limit 8, checked against limit 4.
+
+Single line (at most 1 note at a time per instrument), whatever the prompt asked
+caption        prompt                  samples      10      20      30    full
+solo caption   limit 1 asked               630   55.7%   54.1%   51.7%    9.5%
+solo caption   limit 4 or 8 asked          687   10.3%    7.7%    6.6%    1.6%
+solo caption   no polyphony sentence       607   11.5%   10.7%   10.0%    1.6%
+other caption  limit 4 or 8 asked         2683    6.1%    4.4%    3.6%    1.9%
+other caption  no polyphony sentence      2393    6.5%    4.8%    4.3%    2.1%
+
+Mean partial score by type (gate failures count 0)
+  stop        key      range  polyphony  intervals
+    10      0.868          -      0.882      0.904
+    20      0.912          -      0.927      0.954
+    30      0.918          -      0.932      0.962
+  full      0.850          -      0.842      0.929
+
+All constraints met, by combination
+combination                             10      20      30    full
+intervals                            36.4%   29.4%   23.8%   16.1%
+key                                  48.0%   37.7%   31.6%   21.4%
+key+intervals                        23.9%   15.5%   12.1%    7.9%
+key+polyphony                        44.2%   37.0%   31.5%   13.0%
+key+polyphony+intervals              20.9%   15.4%   11.3%    6.1%
+polyphony                            68.2%   66.1%   63.4%   44.8%
+polyphony+intervals                  30.8%   21.2%   17.1%   11.3%

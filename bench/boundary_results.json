@@ -1,0 +1,532 @@
+{
+ "key-loose": {
+  "params": {
+   "key": [
+    "C",
+    "major"
+   ]
+  },
+  "prompt": "A solo piano melody, a single melodic line with no chords or accompaniment, in 4/4 time at 120 BPM, in the key of C major.",
+  "n": 256,
+  "c": 133,
+  "control_n": 256,
+  "control_c": 54,
+  "pass@k": {
+   "1": 0.51953125,
+   "2": 0.7701286764705882,
+   "4": 0.9480605705137242,
+   "8": 0.9974860515002064,
+   "16": 0.999995303837484,
+   "256": 1.0
+  },
+  "control_pass@k": {
+   "1": 0.2109375,
+   "2": 0.37803308823529413,
+   "4": 0.6147912749644379,
+   "8": 0.854150616904262,
+   "16": 0.9801968280575488,
+   "256": 1.0
+  },
+  "zero_var_binary": 0.03125,
+  "zero_var_graded": 0.03125,
+  "grade_mean": 0.51953125,
+  "control_grade_mean": 0.2109375,
+  "monophonic_frac": 0.01171875
+ },
+ "final-loose": {
+  "params": {
+   "final": "C"
+  },
+  "prompt": "A solo piano melody, a single melodic line with no chords or accompaniment, in 4/4 time at 120 BPM, the melody ends on the note C.",
+  "n": 256,
+  "c": 81,
+  "control_n": 256,
+  "control_c": 55,
+  "pass@k": {
+   "1": 0.31640625,
+   "2": 0.5335477941176471,
+   "4": 0.7840130740058621,
+   "8": 0.9547253748217078,
+   "16": 0.9981904217878489,
+   "256": 1.0
+  },
+  "control_pass@k": {
+   "1": 0.21484375,
+   "2": 0.3841911764705882,
+   "4": 0.6224191705096965,
+   "8": 0.8599268300961724,
+   "16": 0.9817653961321985,
+   "256": 1.0
+  },
+  "zero_var_binary": 0.0625,
+  "zero_var_graded": 0.0625,
+  "grade_mean": 0.31640625,
+  "control_grade_mean": 0.21484375,
+  "monophonic_frac": 0.0078125
+ },
+ "range-loose": {
+  "params": {
+   "range": [
+    "G3",
+    "A5"
+   ]
+  },
+  "prompt": "A solo piano melody, a single melodic line with no chords or accompaniment, in 4/4 time at 120 BPM, every note lies between G3 and A5.",
+  "n": 256,
+  "c": 8,
+  "control_n": 256,
+  "control_c": 6,
+  "pass@k": {
+   "1": 0.03125,
+   "2": 0.0616421568627451,
+   "4": 0.11993359674640758,
+   "8": 0.22708749741727752,
+   "16": 0.40770497084605806,
+   "256": 1.0
+  },
+  "control_pass@k": {
+   "1": 0.0234375,
+   "2": 0.04641544117647056,
+   "4": 0.09102150983016222,
+   "8": 0.175031664110036,
+   "16": 0.32375251155803375,
+   "256": 1.0
+  },
+  "zero_var_binary": 0.78125,
+  "zero_var_graded": 0.0,
+  "grade_mean": 0.672778577828673,
+  "control_grade_mean": 0.6721610683563557,
+  "monophonic_frac": 0.01953125
+ },
+ "rhythm-loose": {
+  "params": {
+   "rhythm": [
+    0.25,
+    0.5,
+    1.0
+   ]
+  },
+  "prompt": "A solo piano melody, a single melodic line with no chords or accompaniment, in 4/4 time at 120 BPM, it uses only sixteenth notes and eighth notes and quarter notes, with no rests.",
+  "n": 256,
+  "c": 24,
+  "control_n": 256,
+  "control_c": 10,
+  "pass@k": {
+   "1": 0.09375,
+   "2": 0.17904411764705885,
+   "4": 0.3271335108846688,
+   "8": 0.5502543794753518,
+   "16": 0.8032250722498703,
+   "256": 1.0
+  },
+  "control_pass@k": {
+   "1": 0.0390625,
+   "2": 0.0767463235294118,
+   "4": 0.1481504312767402,
+   "8": 0.27624622652238207,
+   "16": 0.48180953372048363,
+   "256": 1.0
+  },
+  "zero_var_binary": 0.5,
+  "zero_var_graded": 0.0,
+  "grade_mean": 0.525625,
+  "control_grade_mean": 0.49105468750000003,
+  "monophonic_frac": 0.0234375
+ },
+ "leap-loose": {
+  "params": {
+   "leap": 12
+  },
+  "prompt": "A solo piano melody, a single melodic line with no chords or accompaniment, in 4/4 time at 120 BPM, the melodic motion is smooth, with no leap larger than an octave.",
+  "n": 256,
+  "c": 18,
+  "control_n": 256,
+  "control_c": 24,
+  "pass@k": {
+   "1": 0.0703125,
+   "2": 0.13593750000000004,
+   "4": 0.2542885959042669,
+   "8": 0.4466130543511496,
+   "16": 0.6998637603098572,
+   "256": 1.0
+  },
+  "control_pass@k": {
+   "1": 0.09375,
+   "2": 0.17904411764705885,
+   "4": 0.3271335108846688,
+   "8": 0.5502543794753518,
+   "16": 0.8032250722498703,
+   "256": 1.0
+  },
+  "zero_var_binary": 0.46875,
+  "zero_var_graded": 0.0,
+  "grade_mean": 0.779824955630522,
+  "control_grade_mean": 0.8064316208480403,
+  "monophonic_frac": 0.015625
+ },
+ "key+final": {
+  "params": {
+   "key": [
+    "C",
+    "major"
+   ],
+   "final": "E"
+  },
+  "prompt": "A solo piano melody, a single melodic line with no chords or accompaniment, in 4/4 time at 120 BPM, in the key of C major; the melody ends on the note E.",
+  "n": 256,
+  "c": 43,
+  "control_n": 256,
+  "control_c": 9,
+  "pass@k": {
+   "1": 0.16796875,
+   "2": 0.30827205882352937,
+   "4": 0.5230390421473123,
+   "8": 0.7754482728916807,
+   "16": 0.9522235560887712,
+   "256": 1.0
+  },
+  "control_pass@k": {
+   "1": 0.03515625,
+   "2": 0.06920955882352942,
+   "4": 0.1341282161537236,
+   "8": 0.25202015879091366,
+   "16": 0.4459175533721188,
+   "256": 1.0
+  },
+  "zero_var_binary": 0.1875,
+  "zero_var_graded": 0.0,
+  "grade_mean": 0.36328125,
+  "control_grade_mean": 0.185546875,
+  "monophonic_frac": 0.02734375
+ },
+ "key+rhythm": {
+  "params": {
+   "key": [
+    "C",
+    "major"
+   ],
+   "rhythm": [
+    0.25,
+    0.5,
+    1.0
+   ]
+  },
+  "prompt": "A solo piano melody, a single melodic line with no chords or accompaniment, in 4/4 time at 120 BPM, in the key of C major; it uses only sixteenth notes and eighth notes and quarter notes, with no rests.",
+  "n": 256,
+  "c": 17,
+  "control_n": 256,
+  "control_c": 1,
+  "pass@k": {
+   "1": 0.06640625,
+   "2": 0.12864583333333335,
+   "4": 0.24159563583455235,
+   "8": 0.4274481384845228,
+   "16": 0.6783293215876944,
+   "256": 1.0
+  },
+  "control_pass@k": {
+   "1": 0.00390625,
+   "2": 0.0078125,
+   "4": 0.015625,
+   "8": 0.03125,
+   "16": 0.0625,
+   "256": 1.0
+  },
+  "zero_var_binary": 0.5625,
+  "zero_var_graded": 0.0,
+  "grade_mean": 0.5482617187500001,
+  "control_grade_mean": 0.35099609375,
+  "monophonic_frac": 0.015625
+ },
+ "range+leap": {
+  "params": {
+   "range": [
+    "G3",
+    "A5"
+   ],
+   "leap": 12
+  },
+  "prompt": "A solo piano melody, a single melodic line with no chords or accompaniment, in 4/4 time at 120 BPM, every note lies between G3 and A5; the melodic motion is smooth, with no leap larger than an octave.",
+  "n": 256,
+  "c": 6,
+  "control_n": 256,
+  "control_c": 5,
+  "pass@k": {
+   "1": 0.0234375,
+   "2": 0.04641544117647056,
+   "4": 0.09102150983016222,
+   "8": 0.175031664110036,
+   "16": 0.32375251155803375,
+   "256": 1.0
+  },
+  "control_pass@k": {
+   "1": 0.01953125,
+   "2": 0.03875612745098034,
+   "4": 0.07630121039421345,
+   "8": 0.14787221272271212,
+   "16": 0.2777101293662403,
+   "256": 1.0
+  },
+  "zero_var_binary": 0.8125,
+  "zero_var_graded": 0.0,
+  "grade_mean": 0.7438959638569328,
+  "control_grade_mean": 0.7392963446021981,
+  "monophonic_frac": 0.0234375
+ },
+ "key+range+leap": {
+  "params": {
+   "key": [
+    "C",
+    "major"
+   ],
+   "range": [
+    "G3",
+    "A5"
+   ],
+   "leap": 12
+  },
+  "prompt": "A solo piano melody, a single melodic line with no chords or accompaniment, in 4/4 time at 120 BPM, in the key of C major; every note lies between G3 and A5; the melodic motion is smooth, with no leap larger than an octave.",
+  "n": 256,
+  "c": 2,
+  "control_n": 256,
+  "control_c": 2,
+  "pass@k": {
+   "1": 0.0078125,
+   "2": 0.015594362745098067,
+   "4": 0.03106617647058818,
+   "8": 0.0616421568627451,
+   "16": 0.12132352941176472,
+   "256": 1.0
+  },
+  "control_pass@k": {
+   "1": 0.0078125,
+   "2": 0.015594362745098067,
+   "4": 0.03106617647058818,
+   "8": 0.0616421568627451,
+   "16": 0.12132352941176472,
+   "256": 1.0
+  },
+  "zero_var_binary": 0.9375,
+  "zero_var_graded": 0.0,
+  "grade_mean": 0.63142968215898,
+  "control_grade_mean": 0.5631767297347987,
+  "monophonic_frac": 0.01171875
+ },
+ "key+final+range+leap": {
+  "params": {
+   "key": [
+    "C",
+    "major"
+   ],
+   "final": "C",
+   "range": [
+    "G3",
+    "A5"
+   ],
+   "leap": 12
+  },
+  "prompt": "A solo piano melody, a single melodic line with no chords or accompaniment, in 4/4 time at 120 BPM, in the key of C major; the melody ends on the note C; every note lies between G3 and A5; the melodic motion is smooth, with no leap larger than an octave.",
+  "n": 256,
+  "c": 0,
+  "control_n": 256,
+  "control_c": 0,
+  "pass@k": {
+   "1": 0.0,
+   "2": 0.0,
+   "4": 0.0,
+   "8": 0.0,
+   "16": 0.0,
+   "256": 0.0
+  },
+  "control_pass@k": {
+   "1": 0.0,
+   "2": 0.0,
+   "4": 0.0,
+   "8": 0.0,
+   "16": 0.0,
+   "256": 0.0
+  },
+  "zero_var_binary": 1.0,
+  "zero_var_graded": 0.0,
+  "grade_mean": 0.5347004617421975,
+  "control_grade_mean": 0.4760934848010991,
+  "monophonic_frac": 0.02734375
+ },
+ "all5": {
+  "params": {
+   "key": [
+    "C",
+    "major"
+   ],
+   "range": [
+    "G3",
+    "A5"
+   ],
+   "rhythm": [
+    0.25,
+    0.5,
+    1.0
+   ],
+   "leap": 12,
+   "final": "C"
+  },
+  "prompt": "A solo piano melody, a single melodic line with no chords or accompaniment, in 4/4 time at 120 BPM, in the key of C major; every note lies between G3 and A5; it uses only sixteenth notes and eighth notes and quarter notes, with no rests; the melodic motion is smooth, with no leap larger than an octave; the melody ends on the note C.",
+  "n": 256,
+  "c": 0,
+  "control_n": 256,
+  "control_c": 0,
+  "pass@k": {
+   "1": 0.0,
+   "2": 0.0,
+   "4": 0.0,
+   "8": 0.0,
+   "16": 0.0,
+   "256": 0.0
+  },
+  "control_pass@k": {
+   "1": 0.0,
+   "2": 0.0,
+   "4": 0.0,
+   "8": 0.0,
+   "16": 0.0,
+   "256": 0.0
+  },
+  "zero_var_binary": 1.0,
+  "zero_var_graded": 0.0,
+  "grade_mean": 0.5588401341609868,
+  "control_grade_mean": 0.47908572534087923,
+  "monophonic_frac": 0.0234375
+ },
+ "range-tight": {
+  "params": {
+   "range": [
+    "C4",
+    "C5"
+   ]
+  },
+  "prompt": "A solo piano melody, a single melodic line with no chords or accompaniment, in 4/4 time at 120 BPM, every note lies between C4 and C5.",
+  "n": 256,
+  "c": 0,
+  "control_n": 256,
+  "control_c": 1,
+  "pass@k": {
+   "1": 0.0,
+   "2": 0.0,
+   "4": 0.0,
+   "8": 0.0,
+   "16": 0.0,
+   "256": 0.0
+  },
+  "control_pass@k": {
+   "1": 0.00390625,
+   "2": 0.0078125,
+   "4": 0.015625,
+   "8": 0.03125,
+   "16": 0.0625,
+   "256": 1.0
+  },
+  "zero_var_binary": 1.0,
+  "zero_var_graded": 0.0,
+  "grade_mean": 0.36385175127435265,
+  "control_grade_mean": 0.3871563370995881,
+  "monophonic_frac": 0.0078125
+ },
+ "leap-tight": {
+  "params": {
+   "leap": 2
+  },
+  "prompt": "A solo piano melody, a single melodic line with no chords or accompaniment, in 4/4 time at 120 BPM, the melodic motion is smooth, with no leap larger than a major second.",
+  "n": 256,
+  "c": 3,
+  "control_n": 256,
+  "control_c": 2,
+  "pass@k": {
+   "1": 0.01171875,
+   "2": 0.02334558823529409,
+   "4": 0.04632497684113013,
+   "8": 0.09119673459935151,
+   "16": 0.1766732283464567,
+   "256": 1.0
+  },
+  "control_pass@k": {
+   "1": 0.0078125,
+   "2": 0.015594362745098067,
+   "4": 0.03106617647058818,
+   "8": 0.0616421568627451,
+   "16": 0.12132352941176472,
+   "256": 1.0
+  },
+  "zero_var_binary": 0.90625,
+  "zero_var_graded": 0.0,
+  "grade_mean": 0.40901964543401725,
+  "control_grade_mean": 0.422964024130995,
+  "monophonic_frac": 0.0078125
+ },
+ "rhythm-tight": {
+  "params": {
+   "rhythm": [
+    1.0
+   ]
+  },
+  "prompt": "A solo piano melody, a single melodic line with no chords or accompaniment, in 4/4 time at 120 BPM, it uses only quarter notes, with no rests.",
+  "n": 256,
+  "c": 0,
+  "control_n": 256,
+  "control_c": 0,
+  "pass@k": {
+   "1": 0.0,
+   "2": 0.0,
+   "4": 0.0,
+   "8": 0.0,
+   "16": 0.0,
+   "256": 0.0
+  },
+  "control_pass@k": {
+   "1": 0.0,
+   "2": 0.0,
+   "4": 0.0,
+   "8": 0.0,
+   "16": 0.0,
+   "256": 0.0
+  },
+  "zero_var_binary": 1.0,
+  "zero_var_graded": 0.125,
+  "grade_mean": 0.01890625,
+  "control_grade_mean": 0.018750000000000003,
+  "monophonic_frac": 0.015625
+ },
+ "key-rare": {
+  "params": {
+   "key": [
+    "F#",
+    "major"
+   ]
+  },
+  "prompt": "A solo piano melody, a single melodic line with no chords or accompaniment, in 4/4 time at 120 BPM, in the key of F# major.",
+  "n": 256,
+  "c": 89,
+  "control_n": 256,
+  "control_c": 10,
+  "pass@k": {
+   "1": 0.34765625,
+   "2": 0.5753370098039216,
+   "4": 0.8211792269972008,
+   "8": 0.9691075162065955,
+   "16": 0.999173504690399,
+   "256": 1.0
+  },
+  "control_pass@k": {
+   "1": 0.0390625,
+   "2": 0.0767463235294118,
+   "4": 0.1481504312767402,
+   "8": 0.27624622652238207,
+   "16": 0.48180953372048363,
+   "256": 1.0
+  },
+  "zero_var_binary": 0.03125,
+  "zero_var_graded": 0.03125,
+  "grade_mean": 0.34765625,
+  "control_grade_mean": 0.0390625,
+  "monophonic_frac": 0.02734375
+ }
+}

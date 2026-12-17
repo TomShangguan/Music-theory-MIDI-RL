@@ -1,0 +1,73 @@
+9995 files, 3 unreadable. Shares are of all clips with at least that many events; a clip that fails the gate carries no label.
+
+Clips
+ events  tokens   clips      gate   pitched    last_s      solo
+     32      96    9905     0.771      23.0       4.5     0.282
+     64     192    9770     0.951      47.0       7.4     0.247
+    128     384    9567     0.986      91.0      12.3     0.193
+    192     576    9399     0.993     133.0      16.4     0.169
+    256     768    9241     0.996     175.0      20.3     0.155
+    384    1152    8906     0.997     257.0      27.3     0.133
+    512    1536    8471     0.998     334.0      33.4     0.110
+    682    2046    7814     0.999     430.0      40.4     0.080
+pitched: median pitched notes. last_s: median last onset. solo: share of clips with one pitched instrument.
+
+Key: every note inside one diatonic scale
+ events  tokens   clips     label one scale     >=99%     >=95%     >=90%  best med    random
+     32      96    9905     0.583     0.217     0.583     0.635     0.701     1.000     0.115
+     64     192    9770     0.605     0.304     0.605     0.741     0.848     1.000     0.085
+    128     384    9567     0.487     0.310     0.514     0.724     0.857     0.992     0.057
+    192     576    9399     0.415     0.298     0.460     0.703     0.848     0.986     0.043
+    256     768    9241     0.365     0.281     0.433     0.682     0.840     0.982     0.036
+    384    1152    8906     0.295     0.241     0.386     0.655     0.827     0.977     0.027
+    512    1536    8471     0.252     0.212     0.361     0.641     0.819     0.973     0.023
+    682    2046    7814     0.219     0.192     0.338     0.632     0.816     0.971     0.019
+label: some key holds every note. one scale: exactly one does. >=99% etc: best scale holds that share of notes. random: a random benchmark key passes.
+
+Range: low A1-C3, width 20-35 semitones
+ events  tokens   clips     label  if moved  span med    random
+     32      96    9905     0.396     0.443      32.0     0.108
+     64     192    9770     0.358     0.406      36.0     0.064
+    128     384    9567     0.246     0.283      41.0     0.035
+    192     576    9399     0.182     0.211      44.0     0.022
+    256     768    9241     0.141     0.162      46.0     0.015
+    384    1152    8906     0.092     0.106      48.0     0.009
+    512    1536    8471     0.067     0.078      50.0     0.006
+    682    2046    7814     0.046     0.057      52.0     0.005
+label: some benchmark range holds every note as is. if moved: after transposing the whole clip (span <= 35). random: a random benchmark range passes.
+
+Polyphony per instrument
+ events  tokens   clips       <=1       <=4       <=8  <=1 solo worst med
+     32      96    9905     0.073     0.573     0.768     0.111       3.5
+     64     192    9770     0.070     0.650     0.943     0.085       4.0
+    128     384    9567     0.050     0.599     0.973     0.056       4.0
+    192     576    9399     0.037     0.557     0.976     0.034       4.0
+    256     768    9241     0.027     0.521     0.975     0.024       4.0
+    384    1152    8906     0.017     0.469     0.971     0.010       5.0
+    512    1536    8471     0.013     0.439     0.966     0.006       5.0
+    682    2046    7814     0.010     0.414     0.964     0.008       5.0
+<=1 solo: among clips with one pitched instrument. worst med: median of the most notes sounding on one instrument.
+
+Intervals: candidate distances 1, 2, 6, 8, 10, 11, 13
+ events  tokens   clips  >=1 free  >=2 free  no pairs      no 1      no 2      no 6      no 8     no 10     no 11     no 13    random
+     32      96    9905     0.761     0.736     0.035     0.627     0.476     0.623     0.317     0.475     0.625     0.677     0.624
+     64     192    9770     0.906     0.827     0.026     0.672     0.435     0.654     0.278     0.411     0.657     0.750     0.487
+    128     384    9567     0.858     0.697     0.014     0.552     0.291     0.523     0.185     0.258     0.526     0.634     0.341
+    192     576    9399     0.778     0.576     0.008     0.458     0.212     0.437     0.139     0.184     0.426     0.534     0.264
+    256     768    9241     0.705     0.489     0.005     0.387     0.160     0.376     0.108     0.140     0.352     0.464     0.213
+    384    1152    8906     0.594     0.372     0.002     0.297     0.109     0.299     0.076     0.092     0.264     0.367     0.156
+    512    1536    8471     0.514     0.296     0.001     0.233     0.076     0.252     0.057     0.068     0.207     0.304     0.121
+    682    2046    7814     0.431     0.231     0.001     0.183     0.054     0.207     0.043     0.052     0.164     0.246     0.094
+>=1 free: at least one candidate distance never sounds. no pairs: no two notes sound together at all. random: a random benchmark ban passes.
+
+Combined
+ events  tokens   clips     all 4 all 4 moved moved, <=4       any
+     32      96    9905     0.301       0.335      0.272     0.771
+     64     192    9770     0.233       0.268      0.211     0.949
+    128     384    9567     0.130       0.153      0.118     0.981
+    192     576    9399     0.084       0.100      0.077     0.985
+    256     768    9241     0.060       0.071      0.056     0.984
+    384    1152    8906     0.032       0.038      0.028     0.980
+    512    1536    8471     0.022       0.025      0.019     0.975
+    682    2046    7814     0.014       0.017      0.012     0.971
+all 4: key + range + polyphony <= 8 + one free distance, as is. moved: range after transposing. moved, <=4: the same with polyphony <= 4. any: at least one type.

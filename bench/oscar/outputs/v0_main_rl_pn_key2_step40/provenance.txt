@@ -1,0 +1,8 @@
+job 9756518 node gpu3106.oscar.ccv.brown.edu shard 0/2 n 1 seed 0 model ~/scratch/midi_rl_oscar/rl/merged/rl_pn_key2_step40 2026-11-29T03:00:10-05:00
+cd813ec9de5c12cfc41167db3226a4a104471de3481e156afbb64b0bc29d068a  gen_vllm.py
+d6e02b1d993fd721f6c8890b236218b27dc7ad6d3deceb4a08579f02620c798c  main_p148.jsonl
+164cfb2983ea65fe3f175051c3e09792a413b4e366fa060091bbd4ed0ff2a24c  ~/scratch/midi_rl_oscar/rl/rl_pn_key2/adapters/step_00040/adapter_model.safetensors
+job 9756566 node gpu3103.oscar.ccv.brown.edu shard 1/2 n 1 seed 0 model ~/scratch/midi_rl_oscar/rl/merged/rl_pn_key2_step40 2026-11-29T03:33:53-05:00
+cd813ec9de5c12cfc41167db3226a4a104471de3481e156afbb64b0bc29d068a  gen_vllm.py
+d6e02b1d993fd721f6c8890b236218b27dc7ad6d3deceb4a08579f02620c798c  main_p148.jsonl
+164cfb2983ea65fe3f175051c3e09792a413b4e366fa060091bbd4ed0ff2a24c  ~/scratch/midi_rl_oscar/rl/rl_pn_key2/adapters/step_00040/adapter_model.safetensors

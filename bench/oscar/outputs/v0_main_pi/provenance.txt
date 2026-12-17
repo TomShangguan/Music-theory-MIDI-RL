@@ -1,0 +1,3 @@
+job 9230578 node gpu2708.oscar.ccv.brown.edu shard 0/1 n 1 seed 0 extra '--stop_s 0' 2026-11-17T10:12:07-05:00
+cd813ec9de5c12cfc41167db3226a4a104471de3481e156afbb64b0bc29d068a  gen_vllm.py
+f41e8f0861e2648f6bbf4f6db900436cf03396fa209deb54078c7bb3cf98d365  main_poly_items.jsonl

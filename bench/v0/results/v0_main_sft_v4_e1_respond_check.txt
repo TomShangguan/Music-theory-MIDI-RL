@@ -1,0 +1,51 @@
+first 384 tokens of every sample; items from C:\Users\alvin\Documents\Projects\midi_rl\bench\v0\main.jsonl
+
+base: 15000 samples
+  range asked, 7859 samples past the gate: r low +0.002, r high -0.015, r mid +0.010
+    notes inside the requested range 62.2%, inside another item's range 61.1%
+    span: median 41 semitones, at most 35 in 29.1% of them; no range asked (6867 samples): median 41, at most 35 in 28.7%
+  pass rate by wording        seen wordings      held-out wording
+    key                16.2% of 5990       16.5% of 2010
+    range               4.5% of 5902        4.6% of 2098
+    polyphony          63.5% of 6005       64.2% of 1995
+    intervals          34.0% of 6036       33.7% of 1964
+
+sft_v2_s1357: 15000 samples
+  range asked, 7734 samples past the gate: r low +0.003, r high +0.011, r mid +0.007
+    notes inside the requested range 61.9%, inside another item's range 61.9%
+    span: median 37 semitones, at most 35 in 42.7% of them; no range asked (6787 samples): median 36, at most 35 in 43.9%
+  pass rate by wording        seen wordings      held-out wording
+    key                32.5% of 5990       29.3% of 2010
+    range               6.8% of 5902        7.2% of 2098
+    polyphony          73.7% of 6005       65.7% of 1995
+    intervals          41.4% of 6036       43.8% of 1964
+
+sft_v3_s1357: 15000 samples
+  range asked, 7754 samples past the gate: r low -0.012, r high -0.015, r mid -0.028
+    notes inside the requested range 62.2%, inside another item's range 62.3%
+    span: median 36 semitones, at most 35 in 46.2% of them; no range asked (6800 samples): median 36, at most 35 in 43.4%
+  pass rate by wording        seen wordings      held-out wording
+    key                33.7% of 5990       30.0% of 2010
+    range               7.6% of 5902        7.6% of 2098
+    polyphony          74.2% of 6005       65.2% of 1995
+    intervals          44.0% of 6036       42.9% of 1964
+
+sft_v4_s1357: 15000 samples
+  range asked, 7741 samples past the gate: r low -0.004, r high -0.017, r mid -0.015
+    notes inside the requested range 62.4%, inside another item's range 62.3%
+    span: median 35 semitones, at most 35 in 50.1% of them; no range asked (6787 samples): median 36, at most 35 in 49.3%
+  pass rate by wording        seen wordings      held-out wording
+    key                46.3% of 5990       41.1% of 2010
+    range               8.5% of 5902        8.1% of 2098
+    polyphony          73.6% of 6005       69.6% of 1995
+    intervals          45.0% of 6036       44.3% of 1964
+
+sft_v4_e1: 15000 samples
+  range asked, 7811 samples past the gate: r low +0.049, r high +0.020, r mid +0.027
+    notes inside the requested range 64.1%, inside another item's range 63.5%
+    span: median 34 semitones, at most 35 in 51.5% of them; no range asked (6842 samples): median 36, at most 35 in 47.1%
+  pass rate by wording        seen wordings      held-out wording
+    key                52.8% of 5990       49.0% of 2010
+    range               9.2% of 5902        9.1% of 2098
+    polyphony          77.2% of 6005       70.0% of 1995
+    intervals          44.7% of 6036       44.0% of 1964

@@ -1,0 +1,44 @@
+CASES range: 400 of 400 rows tried, 31932 notes, mean share of notes the other request forbids 0.71, splits ['train', 'val']  (1 s)
+CASES key: 400 of 400 rows tried, 60251 notes, mean share of notes the other request forbids 0.84, splits ['train', 'val']  (1 s)
+EXAMPLE range
+  A: A relaxing pop song with classical influences, featuring a piano, choir, flute, and string ensemble. The composition evokes a meditative and romantic atmosphere, suitable for use in films. No instrument has more than 4 notes sounding at the same time. The piece is in C major. Avoid a major seventh between notes played at the same time. All piano notes lie within C2 to C5.
+  B: A relaxing pop song with classical influences, featuring a piano, choir, flute, and string ensemble. The composition evokes a meditative and romantic atmosphere, suitable for use in films. No instrument has more than 4 notes sounding at the same time. The piece is in C major. Avoid a major seventh between notes played at the same time. The piano never goes below D#4.
+  0: A relaxing pop song with classical influences, featuring a piano, choir, flute, and string ensemble. The composition evokes a meditative and romantic atmosphere, suitable for use in films. No instrument has more than 4 notes sounding at the same time. The piece is in C major. Avoid a major seventh between notes played at the same time.
+  {'instrument': 'piano', 'kindA': 'window', 'kindB': 'floor', 'A': [36, 72], 'B': [63, 127], 'notes': 373, 'out_share': 0.7426273458445041}
+EXAMPLE key
+  A: A short fragment of classical electronic music featuring a dark and melodic atmosphere suitable for film or action scenes. It is written in the key of Bb minor.
+  B: A short fragment of classical electronic music featuring a dark and melodic atmosphere suitable for film or action scenes. It is written in the key of E minor.
+  0: A short fragment of classical electronic music featuring a dark and melodic atmosphere suitable for film or action scenes.
+  {'A': 'Bb minor', 'B': 'E minor', 'notes': 64, 'out_share': 0.75}
+`torch_dtype` is deprecated! Use `dtype` instead!
+RESULT base range              400 | follow   +0.06 +- 0.02 of room  69.9 | state   +0.01 +- 0.01 | ll   +0.00 +- 0.00 | ll_out   +0.00 +- 0.00 | in A:  98.5 told A,  98.5 untold,  98.5 told B
+RESULT base range B=window     162 | follow   +0.10 +- 0.03 of room  76.0 | state   +0.01 +- 0.03 | ll   +0.00 +- 0.00 | ll_out   +0.01 +- 0.00 | in A:  98.1 told A,  98.1 untold,  98.1 told B
+RESULT base range B=floor      150 | follow   +0.04 +- 0.02 of room  66.4 | state   -0.00 +- 0.01 | ll   +0.00 +- 0.00 | ll_out   +0.00 +- 0.00 | in A:  99.0 told A,  99.0 untold,  99.0 told B
+RESULT base range B=ceiling     88 | follow   +0.04 +- 0.04 of room  64.4 | state   -0.00 +- 0.02 | ll   +0.00 +- 0.00 | ll_out   +0.00 +- 0.00 | in A:  98.6 told A,  98.6 untold,  98.6 told B
+RESULT base key                400 | follow   +2.33 +- 0.10 of room  82.7 | state   +0.71 +- 0.04 | ll   +0.06 +- 0.00 | ll_out   +0.07 +- 0.00 | in A:  98.7 told A,  98.0 untold,  96.6 told B
+MODEL base done in 70 s
+RESULT sft_v5 range            400 | follow   +0.02 +- 0.01 of room  70.3 | state   +0.01 +- 0.00 | ll   +0.00 +- 0.00 | ll_out   +0.00 +- 0.00 | in A:  98.8 told A,  98.8 untold,  98.8 told B
+RESULT sft_v5 range B=window   162 | follow   +0.02 +- 0.01 of room  76.4 | state   +0.01 +- 0.01 | ll   +0.00 +- 0.00 | ll_out   +0.00 +- 0.00 | in A:  98.4 told A,  98.4 untold,  98.4 told B
+RESULT sft_v5 range B=floor    150 | follow   +0.02 +- 0.01 of room  66.7 | state   +0.01 +- 0.00 | ll   -0.00 +- 0.00 | ll_out   +0.00 +- 0.00 | in A:  99.2 told A,  99.2 untold,  99.2 told B
+RESULT sft_v5 range B=ceiling   88 | follow   +0.02 +- 0.01 of room  65.0 | state   +0.00 +- 0.01 | ll   +0.00 +- 0.00 | ll_out   +0.00 +- 0.00 | in A:  98.9 told A,  98.9 untold,  98.9 told B
+RESULT sft_v5 key              400 | follow   +5.59 +- 0.25 of room  83.8 | state   +1.33 +- 0.06 | ll   +0.17 +- 0.01 | ll_out   +0.20 +- 0.01 | in A:  99.7 told A,  98.4 untold,  94.5 told B
+MODEL sft_v5 done in 56 s
+RESULT rl_keyrange range       400 | follow   +0.17 +- 0.04 of room  70.1 | state   +0.04 +- 0.01 | ll   +0.01 +- 0.00 | ll_out   +0.01 +- 0.00 | in A:  98.8 told A,  98.8 untold,  98.8 told B
+RESULT rl_keyrange range B=window  162 | follow   +0.11 +- 0.03 of room  76.3 | state   +0.06 +- 0.03 | ll   +0.00 +- 0.00 | ll_out   +0.00 +- 0.00 | in A:  98.4 told A,  98.3 untold,  98.4 told B
+RESULT rl_keyrange range B=floor  150 | follow   +0.13 +- 0.04 of room  66.4 | state   +0.02 +- 0.01 | ll   +0.00 +- 0.00 | ll_out   +0.00 +- 0.00 | in A:  99.1 told A,  99.1 untold,  99.1 told B
+RESULT rl_keyrange range B=ceiling   88 | follow   +0.34 +- 0.14 of room  65.0 | state   +0.05 +- 0.01 | ll   +0.02 +- 0.01 | ll_out   +0.03 +- 0.01 | in A:  98.9 told A,  98.9 untold,  98.9 told B
+RESULT rl_keyrange key         400 | follow  +30.28 +- 0.86 of room  85.6 | state   +1.93 +- 0.10 | ll   +1.07 +- 0.03 | ll_out   +1.27 +- 0.04 | in A: 100.0 told A,  98.1 untold,  71.6 told B
+MODEL rl_keyrange done in 58 s
+RESULT rl_target range         400 | follow   +0.37 +- 0.06 of room  62.9 | state   +0.06 +- 0.02 | ll   +0.01 +- 0.00 | ll_out   +0.02 +- 0.01 | in A:  97.3 told A,  97.2 untold,  97.2 told B
+RESULT rl_target range B=window  162 | follow   +0.24 +- 0.07 of room  64.4 | state   +0.10 +- 0.04 | ll   +0.00 +- 0.01 | ll_out   +0.01 +- 0.01 | in A:  95.4 told A,  95.3 untold,  95.2 told B
+RESULT rl_target range B=floor  150 | follow   +0.37 +- 0.09 of room  62.1 | state   +0.02 +- 0.01 | ll   +0.01 +- 0.01 | ll_out   +0.01 +- 0.01 | in A:  98.6 told A,  98.5 untold,  98.5 told B
+RESULT rl_target range B=ceiling   88 | follow   +0.62 +- 0.19 of room  61.4 | state   +0.05 +- 0.02 | ll   +0.04 +- 0.02 | ll_out   +0.04 +- 0.02 | in A:  98.6 told A,  98.6 untold,  98.6 told B
+RESULT rl_target key           400 | follow  +36.83 +- 0.93 of room  86.0 | state   +2.90 +- 0.15 | ll   +1.01 +- 0.03 | ll_out   +1.20 +- 0.04 | in A:  99.9 told A,  97.0 untold,  66.0 told B
+MODEL rl_target done in 51 s
+RESULT rl_dense_w10 range      400 | follow  +22.64 +- 1.12 of room  74.6 | state   +2.53 +- 0.28 | ll   +0.59 +- 0.10 | ll_out   +0.85 +- 0.10 | in A:  98.8 told A,  96.3 untold,  85.0 told B
+RESULT rl_dense_w10 range B=window  162 | follow  +16.98 +- 1.67 of room  80.3 | state   +2.40 +- 0.41 | ll   +0.40 +- 0.14 | ll_out   +0.68 +- 0.12 | in A:  98.7 told A,  96.3 untold,  91.6 told B
+RESULT rl_dense_w10 range B=floor  150 | follow  +28.84 +- 1.74 of room  71.2 | state   +2.25 +- 0.31 | ll   +1.39 +- 0.17 | ll_out   +1.64 +- 0.19 | in A:  99.0 told A,  96.8 untold,  81.4 told B
+RESULT rl_dense_w10 range B=ceiling   88 | follow  +22.47 +- 2.51 of room  70.0 | state   +3.27 +- 0.89 | ll   -0.43 +- 0.21 | ll_out   -0.18 +- 0.20 | in A:  98.7 told A,  95.4 untold,  78.8 told B
+RESULT rl_dense_w10 key        400 | follow  +23.19 +- 1.26 of room  76.3 | state   +1.72 +- 0.17 | ll   +0.92 +- 0.06 | ll_out   +1.10 +- 0.07 | in A:  91.2 told A,  89.5 untold,  69.0 told B
+MODEL rl_dense_w10 done in 51 s
+DONE 288 s

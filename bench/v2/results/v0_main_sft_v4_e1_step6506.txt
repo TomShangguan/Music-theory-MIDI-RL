@@ -1,0 +1,89 @@
+v0_main_sft_v4_e1_step6506: 15000 samples, each cut at the first event starting at or after the stop time (or at its last token). Shares are of all samples; a sample that fails the gate fails.
+
+Samples
+  stop    gate     cut  pitched  last_s    lost
+     5  67.1%  99.9%       25     4.8    0.01
+    10  92.1%  99.4%       67     9.9    0.01
+    15  96.9%  96.8%      115    14.9    0.04
+    20  98.1%  90.8%      166    19.9    0.05
+    30  98.8%  72.1%      263    29.8    0.08
+    45  99.1%  48.4%      354    43.5    0.23
+    60  99.1%  33.7%      397    43.8    0.36
+    90  99.1%  17.9%      439    43.8    6.58
+  full  92.2%   0.0%      460    43.8    0.00
+cut: share ended by the stop (the rest ran out of tokens first). pitched: median pitched notes scored. last_s: median last onset. lost: mean events per sample that start before the stop but come after it in the tokens.
+
+All constraints of the prompt met, by number of constraints; 'other' = checked against another item's values
+  stop     all   other   1 con.  other   2 con.  other   3 con.  other   4 con.  other
+     5  21.5%  13.0%    35.6%  27.3%    21.1%  11.2%    11.8%   4.2%     5.6%   1.9%
+    10  23.7%  14.1%    41.1%  31.8%    23.3%  11.5%    11.5%   3.5%     4.8%   1.6%
+    15  21.2%  12.8%    39.0%  30.8%    20.1%   9.6%     9.2%   2.7%     4.1%   1.0%
+    20  18.5%  11.5%    35.9%  28.7%    16.9%   8.1%     7.2%   2.0%     3.0%   1.0%
+    30  15.7%  10.0%    32.4%  26.1%    13.6%   6.4%     5.7%   1.7%     2.0%   0.8%
+    45  13.9%   9.2%    29.7%  24.6%    11.5%   5.4%     4.7%   1.4%     1.7%   0.7%
+    60  13.1%   8.8%    28.4%  23.9%    10.7%   5.0%     4.2%   1.3%     1.4%   0.6%
+    90  12.2%   8.5%    26.7%  23.2%    10.0%   4.8%     3.9%   1.3%     1.4%   0.6%
+  full   9.7%   6.6%    22.9%  18.4%     7.1%   3.5%     2.8%   0.9%     0.9%   0.6%
+
+By constraint type: requested value / another item's value
+  stop         key              range           polyphony         intervals   
+     5    42.8% /  10.7%    10.3% /  10.5%    56.4% /  51.4%    41.3% /  40.7%
+    10    50.0% /  11.0%    10.8% /  10.3%    73.4% /  67.4%    44.2% /  43.6%
+    15    46.4% /   9.5%     9.3% /   8.5%    74.3% /  68.5%    38.4% /  38.1%
+    20    42.7% /   8.3%     7.8% /   7.1%    72.5% /  67.3%    33.4% /  33.4%
+    30    37.2% /   6.7%     6.2% /   5.6%    69.7% /  65.4%    27.6% /  27.6%
+    45    33.5% /   5.9%     5.1% /   4.6%    67.0% /  63.6%    24.0% /  24.1%
+    60    31.8% /   5.5%     4.5% /   4.2%    65.4% /  62.6%    22.9% /  23.1%
+    90    30.6% /   5.2%     4.2% /   4.0%    63.2% /  61.5%    21.8% /  21.9%
+  full    25.4% /   4.4%     3.0% /   3.0%    53.5% /  49.3%    18.9% /  18.9%
+
+Polyphony by requested limit
+  stop    limit 1    limit 4    limit 8   4 on 8
+     5      42.7%      50.0%      68.0%    48.1%
+    10      62.3%      60.3%      90.5%    58.0%
+    15      62.0%      58.5%      94.5%    55.7%
+    20      58.8%      55.3%      94.6%    52.0%
+    30      55.8%      50.5%      93.9%    47.5%
+    45      51.3%      46.9%      92.9%    44.0%
+    60      47.7%      45.2%      92.1%    42.4%
+    90      39.4%      44.0%      91.2%    41.2%
+  full       9.4%      38.5%      85.2%    36.3%
+4 on 8: samples asked for limit 8, checked against limit 4.
+
+Single line (at most 1 note at a time per instrument), whatever the prompt asked
+caption        prompt                  samples       5      10      15      20      30      45      60      90    full
+solo caption   limit 1 asked              1309   42.7%   62.3%   62.0%   58.8%   55.8%   51.3%   47.7%   39.4%    9.4%
+solo caption   limit 4 or 8 asked         1371   10.4%   11.7%   11.6%   10.7%    9.6%    8.4%    7.7%    6.2%    1.9%
+solo caption   no polyphony sentence      1419   14.4%   15.6%   14.1%   12.6%   11.1%   10.3%    9.9%    9.1%    3.0%
+other caption  limit 4 or 8 asked         5320    6.4%    7.8%    7.0%    5.9%    4.8%    4.1%    3.8%    3.5%    2.5%
+other caption  no polyphony sentence      5581    6.1%    8.0%    7.1%    6.3%    5.1%    4.3%    4.0%    3.7%    2.9%
+
+Mean partial score by type (gate failures count 0)
+  stop        key      range  polyphony  intervals
+     5      0.632      0.433      0.638      0.663
+    10      0.866      0.595      0.872      0.899
+    15      0.909      0.623      0.916      0.943
+    20      0.921      0.630      0.928      0.955
+    30      0.926      0.632      0.933      0.962
+    45      0.929      0.631      0.933      0.964
+    60      0.929      0.630      0.933      0.964
+    90      0.929      0.628      0.931      0.964
+  full      0.858      0.584      0.833      0.931
+
+All constraints met, by combination
+combination                              5      10      15      20      30      45      60      90    full
+intervals                            41.3%   41.6%   36.7%   31.0%   24.7%   22.1%   21.0%   19.3%   16.9%
+key                                  39.8%   45.7%   42.2%   38.8%   34.9%   31.0%   29.2%   28.1%   26.0%
+key+intervals                        27.2%   30.3%   25.2%   20.0%   15.6%   13.7%   13.1%   12.1%   10.3%
+key+polyphony                        38.9%   46.5%   42.8%   38.4%   32.4%   28.7%   26.6%   24.5%   14.9%
+key+polyphony+intervals              27.7%   27.4%   21.2%   16.8%   14.0%   11.6%   10.4%    9.9%    8.1%
+key+range                             6.9%    8.4%    7.2%    5.7%    4.2%    3.4%    3.1%    2.8%    1.8%
+key+range+intervals                   5.4%    4.3%    3.8%    3.0%    1.9%    1.5%    1.2%    1.2%    0.8%
+key+range+polyphony                   7.7%    8.5%    7.5%    6.2%    4.7%    3.9%    3.5%    2.7%    1.2%
+key+range+polyphony+intervals         5.6%    4.8%    4.1%    3.0%    2.0%    1.7%    1.4%    1.4%    0.9%
+polyphony                            51.4%   68.4%   69.6%   68.0%   64.5%   61.3%   59.1%   55.4%   45.5%
+polyphony+intervals                  35.2%   34.6%   30.2%   25.1%   20.4%   16.4%   15.6%   14.8%   12.7%
+range                                10.0%    8.8%    7.5%    6.0%    5.4%    4.5%    4.2%    3.9%    3.1%
+range+intervals                       8.2%    7.3%    4.8%    3.7%    2.4%    1.8%    1.6%    1.6%    1.3%
+range+polyphony                      10.4%   12.7%   10.4%    8.6%    6.6%    4.8%    4.3%    3.9%    1.6%
+range+polyphony+intervals             6.2%    5.7%    4.1%    3.0%    2.2%    1.9%    1.7%    1.7%    1.0%

@@ -1,0 +1,13 @@
+wrote 154121 train and 7775 val rows to /users/xhuan175/scratch/midi_rl_oscar/sft/data/sft_v5_tokens.jsonl; dropped 719
+prompt length (ids): median 78, max 172
+rows cut to fit 2048 ids: 31496, by a median of 81 tokens (max 159)
+  dropped sft_000f11ebf4445a71_2046: fails after the cut
+  dropped sft_00953c53906cb9a1_2046: fails after the cut
+  dropped sft_013097324b2b47c7_2046: fails after the cut
+  dropped sft_0156d771ba426ea8_2046: fails after the cut
+  dropped sft_0186bfae48fe81b3_2046: fails after the cut
+  dropped sft_0205173566571243_2046: fails after the cut
+  dropped sft_0212c03ceefb85ba_2046: fails after the cut
+  dropped sft_0219fc8c1954c77e_2046: fails after the cut
+  dropped sft_024b016e6e976452_2046: fails after the cut
+  dropped sft_026d12355865ec18_2046: fails after the cut

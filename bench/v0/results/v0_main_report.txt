@@ -1,0 +1,62 @@
+15000 samples from 4 files, 15000 items
+
+group                                 items   gate  trunc   pass@1  partial   by type (pass rate)
+ALL                                   15000   0.92   0.13    0.070    0.704   intervals 0.22, key 0.09, polyphony 0.34, range 0.03
+k=1 (all combos)                       4000   0.93   0.13    0.174    0.709   intervals 0.21, key 0.12, polyphony 0.33, range 0.03
+k=2 (all combos)                       6000   0.92   0.13    0.047    0.703   intervals 0.21, key 0.09, polyphony 0.34, range 0.03
+k=3 (all combos)                       4000   0.92   0.14    0.015    0.701   intervals 0.23, key 0.07, polyphony 0.34, range 0.03
+k=4 (all combos)                       1000   0.92   0.13    0.009    0.704   intervals 0.23, key 0.07, polyphony 0.35, range 0.04
+key                                    1000   0.92   0.14    0.124    0.694   key 0.12
+range                                  1000   0.93   0.13    0.031    0.576   range 0.03
+polyphony                              1000   0.94   0.11    0.334    0.661   polyphony 0.33
+intervals                              1000   0.93   0.14    0.206    0.903   intervals 0.21
+key+range                              1000   0.92   0.14    0.001    0.608   key 0.06, range 0.03
+key+polyphony                          1000   0.93   0.11    0.053    0.675   key 0.10, polyphony 0.34
+key+intervals                          1000   0.92   0.14    0.041    0.785   intervals 0.22, key 0.10
+range+polyphony                        1000   0.93   0.12    0.024    0.617   polyphony 0.32, range 0.04
+range+intervals                        1000   0.89   0.17    0.017    0.712   intervals 0.20, range 0.03
+polyphony+intervals                    1000   0.94   0.12    0.148    0.818   intervals 0.23, polyphony 0.36
+key+range+polyphony                    1000   0.92   0.12    0.003    0.623   key 0.06, polyphony 0.31, range 0.04
+key+range+intervals                    1000   0.90   0.16    0.004    0.695   intervals 0.23, key 0.07, range 0.03
+key+polyphony+intervals                1000   0.92   0.12    0.040    0.757   intervals 0.25, key 0.09, polyphony 0.39
+range+polyphony+intervals              1000   0.93   0.14    0.013    0.730   intervals 0.21, polyphony 0.34, range 0.03
+key+range+polyphony+intervals          1000   0.92   0.13    0.009    0.704   intervals 0.23, key 0.07, polyphony 0.35, range 0.04
+
+pass@k: share of items where at least one of k samples meets every constraint (unbiased estimator).
+trunc: share of samples that hit max_tokens before the 15 s stop (finish_reason 'length'); they are scored on the time they cover if they reach 12 s, else gated.
+
+== gate ==
+gated 1173 / 15000: <16 pitched notes 237, enough notes but last onset < 12.0s 936; of the gated, hit max_tokens 958
+hit max_tokens 1994: passed gate 1036
+malformed tokens: 19 in 8 samples
+pitched notes in window (gated-in): median 207
+
+== per type, gate-passing samples: real vs shuffled constraint ==
+key        pass real 0.092  shuffled 0.032   (n=7352)
+           partial real    p10 0.33  median 0.79  >=0.95 0.22  >=0.9 0.33
+           partial shuffled p10 0.23  median 0.57  >=0.95 0.08  >=0.9 0.13
+           pass if hit max_tokens 0.051 (n=545)   else 0.096 (n=6807)
+range      pass real 0.037  shuffled 0.037   (n=7338)
+           partial real    p10 0.27  median 0.65  >=0.95 0.08  >=0.9 0.14
+           partial shuffled p10 0.25  median 0.64  >=0.95 0.08  >=0.9 0.13
+           pass if hit max_tokens 0.007 (n=573)   else 0.040 (n=6765)
+polyphony  pass real 0.368  shuffled 0.403   (n=7416)
+           partial real    p10 0.18  median 0.92  >=0.95 0.47  >=0.9 0.52
+           partial shuffled p10 0.14  median 0.94  >=0.95 0.49  >=0.9 0.54
+           pass if hit max_tokens 0.152 (n=499)   else 0.384 (n=6917)
+intervals  pass real 0.241  shuffled 0.245   (n=7348)
+           partial real    p10 0.93  median 0.98  >=0.95 0.81  >=0.9 0.96
+           partial shuffled p10 0.93  median 0.98  >=0.95 0.82  >=0.9 0.96
+           pass if hit max_tokens 0.093 (n=579)   else 0.254 (n=6769)
+
+== pass rate by value (gate-passing, items with that type) ==
+key wording: 0: 0.09, 1: 0.10, 2: 0.09, 3: 0.09
+key mode: major: 0.09, minor: 0.09
+key tonic (mean in-scale share): best F major 0.87, G major 0.87, D minor 0.85, E minor 0.85 | worst D# minor 0.53, A# minor 0.47, Gb major 0.45, Cb major 0.36
+range wording: 0: 0.04, 1: 0.03, 2: 0.04, 3: 0.04
+range width: 20: 0.01, 25: 0.03, 30: 0.06, 35: 0.08
+range low: 33: 0.03, 36: 0.03, 39: 0.04, 42: 0.04, 45: 0.04, 48: 0.04
+polyphony wording: 0: 0.36, 1: 0.37, 2: 0.38, 3: 0.37
+polyphony max: 1: 0.04, 2: 0.10, 3: 0.21, 4: 0.26, 5: 0.35, 6: 0.47, 7: 0.59, 8: 0.72
+intervals wording: 0: 0.24, 1: 0.23, 2: 0.25, 3: 0.23
+banned interval: 1: 0.26, 2: 0.17, 6: 0.23, 8: 0.14, 10: 0.17, 11: 0.28, 13: 0.30

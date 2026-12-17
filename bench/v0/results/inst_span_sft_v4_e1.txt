@@ -1,0 +1,31 @@
+15000 samples; whole sample (14848): median p5 42, p95 73, span p5-p95 median 31, full span median 41
+program name                      parts    p5   p95  span  span q10  span q90  full  full<=12  full<=24  full<=36
+   0 acoustic grand piano       5943    48    74    24        10        39    33       10%       32%       61%
+  33 finger bass                2553    31    41    10         5        16    12       58%       97%      100%
+  25 steel guitar               2189    50    67    17         9        24    21       18%       68%       98%
+  32 acoustic bass              1747    34    45    12         6        17    14       43%       95%      100%
+  24 nylon guitar               1613    50    68    17         9        27    24       15%       57%       95%
+  48 string ensemble 1          1521    55    75    19         9        36    24       18%       52%       79%
+  35 fretless bass              1348    32    43    11         5        17    13       49%       95%      100%
+  27 clean electric guitar      1136    53    67    13         7        24    17       31%       81%       99%
+   1 bright piano                865    51    71    20         9        35    26       16%       48%       76%
+  26 jazz guitar                 786    54    68    13         7        22    17       29%       79%       97%
+  28 muted guitar                786    48    60    12         5        20    14       47%       90%       99%
+  30 distortion guitar           746    45    62    15         7        25    19       27%       77%       96%
+  29 overdriven guitar           656    48    65    15         7        24    19       27%       74%       96%
+   4 electric piano 1            596    54    69    15         7        28    19       27%       62%       89%
+  56 trumpet                     596    61    76    12         7        22    17       29%       81%       97%
+  73 flute                       585    66    78    11         6        19    14       41%       89%       98%
+  49 string ensemble 2           564    55    71    16         8        29    20       24%       65%       90%
+   5 electric piano 2            531    50    68    14         8        29    19       22%       66%       90%
+  65 alto sax                    527    58    69    10         5        18    14       47%       91%       99%
+  50 synth strings 1             507    55    69    13         8        28    17       33%       73%       93%
+  61 brass section               475    59    76    17         8        28    22       21%       63%       90%
+  57 trombone                    471    51    65    14         7        24    19       27%       78%       95%
+  71 clarinet                    416    62    74    12         7        19    14       38%       88%       99%
+  34 pick bass                   387    31    41     9         3        15    12       65%       97%       99%
+  66 tenor sax                   381    54    65    11         5        19    14       44%       89%       98%
+  52 choir aahs                  368    57    71    12         7        23    17       35%       83%       98%
+  11 vibraphone                  347    62    74    12         5        22    15       37%       85%       98%
+  38 synth bass 1                346    34    46    12         3        22    12       53%       89%       98%
+all 38906 parts: span p5-p95 median 14, full span median 17; full span <= 12: 31%, <= 24: 71%, <= 36: 89%

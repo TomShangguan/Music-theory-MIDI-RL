@@ -1,0 +1,23 @@
+job 9629166 node node1922.oscar.ccv.brown.edu 2026-11-25T18:41:12-05:00 tag train10k extra ''
+7fb2d73057df69946cb3d83c9612453d13ce2717b5153d9dd6dd3614756d691e  bench/sft/label_yield.py
+f270d52ea0d1c5e6ae8e7f3ababd5dc121ede9709a421813636555a7de05156f  bench/v0/reward.py
+f8c445dae52d5bf1be0bb8b90e28a3925af337c54b9ba331bb7cda8bfef623a5  bench/v0/prompts.py
+924325ffb488fc0211caa975fbdc7bfb5a5701ba98de33899b2dbb2bddbe1178  bench/v1/check.py
+3da77cb275cd274ed92632cd6c3389f07e0d4174b04276fa6f932929d2f4e30e  bench/v1/vocab.py
+68278eda99a66efddcbf814d1e0bf649143afe60bf96e05b5ece18ce287371df  bench/oscar/captions/midicaps_train10k_stripped_qwen38_27b.jsonl
+job 9640821 node node1811.oscar.ccv.brown.edu 2026-11-26T03:58:08-05:00 tag train10k extra ''
+0832e992b926fc6e53eb181982a5a87e29e80d82ee296e068f8978294f69604e  bench/sft/label_yield.py
+f270d52ea0d1c5e6ae8e7f3ababd5dc121ede9709a421813636555a7de05156f  bench/v0/reward.py
+f8c445dae52d5bf1be0bb8b90e28a3925af337c54b9ba331bb7cda8bfef623a5  bench/v0/prompts.py
+924325ffb488fc0211caa975fbdc7bfb5a5701ba98de33899b2dbb2bddbe1178  bench/v1/check.py
+3da77cb275cd274ed92632cd6c3389f07e0d4174b04276fa6f932929d2f4e30e  bench/v1/vocab.py
+68278eda99a66efddcbf814d1e0bf649143afe60bf96e05b5ece18ce287371df  bench/oscar/captions/midicaps_train10k_stripped_qwen38_27b.jsonl
+job 9641117 node node1904.oscar.ccv.brown.edu 2026-11-26T04:23:22-05:00 tag pop909 glob '/users/xhuan175/scratch/pop909/POP909-Dataset/POP909/*/*.mid' extra ''
+1d3b3b7c1c73b32387ba203256d6279f2042ec313bf1b3e6f0433a14aae4abfa  bench/sft/key_examples.py
+0832e992b926fc6e53eb181982a5a87e29e80d82ee296e068f8978294f69604e  bench/sft/label_yield.py
+a2d98d8cd195e77c6a043f4d8e564e0af19e911d3f18b6632d308ac50c1516ac  bench/sft/yield_dist.py
+f270d52ea0d1c5e6ae8e7f3ababd5dc121ede9709a421813636555a7de05156f  bench/v0/reward.py
+f8c445dae52d5bf1be0bb8b90e28a3925af337c54b9ba331bb7cda8bfef623a5  bench/v0/prompts.py
+924325ffb488fc0211caa975fbdc7bfb5a5701ba98de33899b2dbb2bddbe1178  bench/v1/check.py
+3da77cb275cd274ed92632cd6c3389f07e0d4174b04276fa6f932929d2f4e30e  bench/v1/vocab.py
+68278eda99a66efddcbf814d1e0bf649143afe60bf96e05b5ece18ce287371df  bench/oscar/captions/midicaps_train10k_stripped_qwen38_27b.jsonl

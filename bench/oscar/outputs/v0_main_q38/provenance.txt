@@ -1,0 +1,3 @@
+job 9194914 node gpu3102.oscar.ccv.brown.edu shard 0/1 n 1 seed 0 2026-11-16T15:29:44-05:00
+fb70eb9f6792cfceedba50d64634fc1066c75f29c7c5feadac96809de64ace13  gen_vllm.py
+a17d9be58590aad5a469612d260f1e0960e6e624894b9d2e52b1a4df63084a6b  main_q38.jsonl

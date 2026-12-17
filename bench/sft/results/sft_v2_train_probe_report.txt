@@ -1,0 +1,26 @@
+probe_9681482_a: passes of at most 10000 tokens and 4096 label tokens
+  steps timed 23 (steps 2-24); mean 63,027 input tokens and 7.2 s per step
+  8,809 input tokens/s, 8,134 label tokens/s; 3.2 h per 100 million input tokens
+  step 1 (longest batch, with start-up): 131,072 tokens in 15.2 s
+  fit: -0.22 s per step + 0.117 s per 1,000 tokens (largest miss 0.5 s)
+  one pass over the set: 21.2 h by rate, 21.2 h by fit
+  train loss: first 0.498, last 0.725
+  peak GPU memory 12.55 GiB; 24 steps in 202.7 s
+  val loss at step 0: 0.7110 over 595,992 label tokens in 21.4 s, 27,850 label tokens/s
+  val loss at step 24: 0.7091 over 595,992 label tokens in 21.9 s, 27,214 label tokens/s
+probe_9681482_b: passes of at most 20000 tokens and 8192 label tokens
+  steps timed 23 (steps 2-24); mean 63,027 input tokens and 8.0 s per step
+  7,868 input tokens/s, 7,266 label tokens/s; 3.5 h per 100 million input tokens
+  step 1 (longest batch, with start-up): 131,072 tokens in 16.3 s
+  fit: -0.18 s per step + 0.130 s per 1,000 tokens (largest miss 0.4 s)
+  one pass over the set: 23.7 h by rate, 23.7 h by fit
+  train loss: first 0.498, last 0.725
+  peak GPU memory 21.19 GiB; 24 steps in 201.6 s
+probe_9681482_c: passes of at most 30000 tokens and 12288 label tokens
+  steps timed 23 (steps 2-24); mean 63,027 input tokens and 8.7 s per step
+  7,248 input tokens/s, 6,693 label tokens/s; 3.8 h per 100 million input tokens
+  step 1 (longest batch, with start-up): 131,072 tokens in 17.7 s
+  fit: -0.23 s per step + 0.142 s per 1,000 tokens (largest miss 0.5 s)
+  one pass over the set: 25.8 h by rate, 25.8 h by fit
+  train loss: first 0.498, last 0.725
+  peak GPU memory 30.14 GiB; 24 steps in 218.6 s

@@ -1,0 +1,55 @@
+sft_v5.jsonl: 162615 rows from 74065 files
+own labels: 162615 of 162615 rows pass the benchmark's gate and every constraint in their prompt
+duplicate ids: 0; files in both splits: 0
+instruments: in 162615 of 162615 rows every instrument the caption lists plays at least 8 notes; rows by number of listed instruments: 0: 15535, 1: 48740, 2: 11810, 3: 13988, 4: 14518, 5: 58024
+
+Rows by length
+ tokens    rows   train    val  top line  caption only 1 con. 2 con. 3 con. 4 con.  pitched  last_s
+    192   31967   30442   1525      6555          1344   6670  13005   9241   1707       62    10.4
+    384   31828   30298   1530      3916          2155   7255  11926   8418   2074      120    15.8
+    768   33294   31675   1619      1582          3447   7958  11665   7945   2279      187    21.9
+   1536   33311   31732   1579       344          4425   8567  11370   7051   1898      327    32.6
+   2046   32215   30662   1553       185          4881   8502  10787   6373   1672      419    39.2
+pitched: median pitched notes. last_s: median last onset.
+
+Rows by combination of constraint types (every row; the benchmark has the same number of items for each): 146363 rows with constraints, 16252 caption only
+  1 type    38952 (26.6% of them; benchmark 26.7%): key 9724, range 9716, polyphony 9821, intervals 9691
+  2 types   58753 (40.1% of them; benchmark 40.0%): key+range 9822, key+polyphony 9907, key+intervals 9703, range+polyphony 9575, range+intervals 9818, polyphony+intervals 9928
+  3 types   39028 (26.7% of them; benchmark 26.7%): key+range+polyphony 9666, key+range+intervals 9969, key+polyphony+intervals 9670, range+polyphony+intervals 9723
+  4 types    9630 (6.6% of them; benchmark 6.7%): key+range+polyphony+intervals 9630
+  polyphony limit 1: 12991 rows (8.9% of them; benchmark 8.9%), 0 of them with an interval ban (benchmark: never)
+
+Constraint types: share of rows where it is true / share of rows that carry it (unedited clips)
+ tokens         key              range           polyphony         intervals      all four true
+    192    66.8% /  66.8%    48.6% /  38.2%    99.3% /  43.0%    88.8% /  61.1%    26.2%
+    384    55.1% /  55.1%    54.7% /  42.2%    99.0% /  44.9%    89.8% /  62.1%    26.3%
+    768    46.0% /  45.9%    63.1% /  47.8%    98.5% /  44.4%    79.9% /  56.1%    24.7%
+   1536    39.2% /  39.2%    71.7% /  53.3%    97.9% /  43.2%    63.1% /  44.8%    19.7%
+   2046    36.7% /  36.7%    75.3% /  54.8%    97.9% /  42.3%    55.5% /  39.7%    17.3%
+range is true when at least one of the four range instruments the caption names can carry one of benchmark v3's ranges as it plays.
+
+Pass rate with another row's value of the same type (chance), rows that carry the type
+ tokens        key      range  polyphony  intervals
+    192      16.2%      35.3%      80.8%      64.5%
+    384      15.5%      32.7%      74.6%      53.0%
+    768      14.0%      31.0%      66.3%      42.5%
+   1536      13.2%      28.7%      61.0%      35.9%
+   2046      13.3%      27.8%      59.0%      34.7%
+
+Density by number of constraints: median pitched notes (median last onset, s), unedited clips
+ tokens         0 con.         1 con.         2 con.         3 con.         4 con.       top line
+    192     63 (  9.9)     63 (  9.7)     62 (  9.0)     62 (  8.8)     62 (  8.5)     62 ( 20.6)
+    384    124 ( 16.8)    123 ( 16.0)    119 ( 14.5)    112 ( 13.1)     90 ( 10.9)    123 ( 40.0)
+    768    236 ( 26.2)    211 ( 24.0)    184 ( 21.2)    165 ( 18.4)    155 ( 16.0)    252 ( 60.2)
+   1536    377 ( 39.3)    344 ( 35.0)    321 ( 32.0)    303 ( 28.7)    294 ( 27.0)    506 ( 69.4)
+   2046    456 ( 43.9)    437 ( 41.3)    414 ( 38.4)    393 ( 36.5)    382 ( 34.5)    253 ( 72.1)
+
+Key: 78091 rows; mode major  71.0%; named from MidiCaps' key  78.3%; spellings MidiCaps never uses   4.5%
+  C major 12085, G major 9254, D major 6964, F major 6799, A minor 4708, A major 4153, Bb major 3594, Eb major 3440, E minor 3185, E major 2999, D minor 2679, Ab major 2004, G minor 1939, C minor 1932, B minor 1792, F# minor 1339, F minor 1188, C# minor 1132, Db major 792, C# major 790, Cb major 656, B major 643, Gb major 629, F# major 609, A# minor 525, Bb minor 503, D# minor 465, G# minor 447, Eb minor 434, Ab minor 412
+Range (benchmark v3, per instrument): 77919 rows with 99264 range sentences; rows by number of restricted instruments: 1: 60120, 2: 14497, 3: 3058, 4: 244
+  sentences by instrument: piano 40304, acoustic guitar 17163, electric guitar 15159, bass 26638; by kind: window 66292, floor 18992, ceiling 13980
+  all rows by number of instruments that can carry a range: 0: 59502, 1: 59994, 2: 30789, 3: 11053, 4: 1277; rows that state a range for fewer instruments than can carry one: 17602
+  rows that carry a range, by length: 192: 13240, 384: 13698, 768: 15720, 1536: 17671, 2046: 17590
+Polyphony: 77920 rows; limit 1: 12991, limit 4: 37375, limit 8: 27554 (limit 1: 12582 top-line rows, 409 unedited)
+Intervals: 78132 rows; two distances banned  35.7%; by distance 1: 23257, 2: 7950, 6: 19325, 8: 3527, 10: 5429, 11: 18568, 13: 27988
+Wordings used (index per type; the last index, 3, is benchmark-only): key [0, 1, 2], range [0, 1, 2], polyphony [0, 1, 2], intervals [0, 1, 2]

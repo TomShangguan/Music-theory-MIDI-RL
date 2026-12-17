@@ -1,0 +1,15 @@
+v3_rl_v3_keyrange_step200: 8000 samples cut at 20 s (7 fail the gate and are left out). Rates are over the parts whose instrument plays.
+
+wording   kind      parts   play      met /  other    share /  other    r low  r high
+seen      window     4564  91.3%    24.6% /  24.6%    74.9% /  73.7%   -0.002  -0.021
+seen      floor      2236  91.1%    18.5% /  17.2%    66.2% /  65.0%   -0.018     nan
+seen      ceiling    1513  88.4%    12.7% /  13.5%    64.2% /  62.8%      nan  -0.022
+seen      any        8313  90.7%    20.8% /  20.6%    70.6% /  69.4%    0.011  -0.005
+held out  window     1501  91.3%    27.1% /  26.5%    75.3% /  75.0%   -0.031   0.007
+held out  floor       773  90.6%    21.1% /  19.6%    68.0% /  64.6%    0.016     nan
+held out  ceiling     541  89.6%    14.2% /  12.0%    62.4% /  60.5%      nan  -0.066
+held out  any        2815  90.8%    23.0% /  21.9%    70.8% /  69.4%   -0.012  -0.021
+all       window     6065  91.3%    25.2% /  25.1%    75.0% /  74.0%   -0.009  -0.014
+all       floor      3009  91.0%    19.1% /  17.8%    66.6% /  64.9%   -0.009     nan
+all       ceiling    2054  88.8%    13.1% /  13.1%    63.7% /  62.2%      nan  -0.033
+all       any       11128  90.8%    21.4% /  20.9%    70.7% /  69.4%    0.005  -0.009

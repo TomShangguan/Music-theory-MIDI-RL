@@ -1,0 +1,56 @@
+sft_v5_combo_counts.json: 319694 rows that can be used
+largest N with the benchmark's proportions: 9,769 rows per combination; planned N = 9,758 (0.999 of it)
+planned set: 146,370 rows with constraints + 16,263 caption-only rows = 162,633; 157,061 rows left out
+
+What limits N: rows for which the types hold, over the combinations that state them all
+  key                              true for    86,940 rows, stated by 8 of 15 combinations -> N <=    10,868
+  key+range                        true for    49,671 rows, stated by 4 of 15 combinations -> N <=    12,418
+  key+intervals                    true for    56,978 rows, stated by 4 of 15 combinations -> N <=    14,244
+  key+range+intervals              true for    34,029 rows, stated by 2 of 15 combinations -> N <=    17,014
+  intervals                        true for   160,359 rows, stated by 8 of 15 combinations -> N <=    20,045
+  range                            true for   164,962 rows, stated by 8 of 15 combinations -> N <=    20,620
+
+Rows by combination: now (every subset of the true types equally likely) and planned
+                                         now   share     planned   share
+  key                                  8,130    2.8%       9,758    6.7%
+  range                               26,221    9.0%       9,758    6.7%
+  polyphony                          115,645   39.8%       9,758    6.7%
+  intervals                           28,295    9.7%       9,758    6.7%
+  key+range                            3,333    1.1%       9,758    6.7%
+  key+polyphony                       13,756    4.7%       9,758    6.7%
+  key+intervals                        5,054    1.7%       9,758    6.7%
+  range+polyphony                     33,080   11.4%       9,758    6.7%
+  range+intervals                      8,479    2.9%       9,758    6.7%
+  polyphony+intervals                 26,863    9.2%       9,758    6.7%
+  key+range+polyphony                  4,797    1.6%       9,758    6.7%
+  key+range+intervals                  1,964    0.7%       9,758    6.7%
+  key+polyphony+intervals              4,915    1.7%       9,758    6.7%
+  range+polyphony+intervals            8,308    2.9%       9,758    6.7%
+  key+range+polyphony+intervals        1,985    0.7%       9,758    6.7%
+  caption only                        28,869              16,263
+  shares are of the rows with constraints.
+
+Rows by number of constraint types
+  1 types: now   178,291 ( 61.3%)   planned    39,032 ( 26.7%)   benchmark  26.7%
+  2 types: now    90,565 ( 31.1%)   planned    58,548 ( 40.0%)   benchmark  40.0%
+  3 types: now    19,984 (  6.9%)   planned    39,032 ( 26.7%)   benchmark  26.7%
+  4 types: now     1,985 (  0.7%)   planned     9,758 (  6.7%)   benchmark   6.7%
+
+Rows that state each type
+  key        true for    86,940   now    43,934 ( 15.1%)   planned    78,064 ( 53.3%)
+  range      true for   164,962   now    88,167 ( 30.3%)   planned    78,064 ( 53.3%)
+  polyphony  true for   312,571   now   209,349 ( 72.0%)   planned    78,064 ( 53.3%)
+  intervals  true for   160,359   now    85,863 ( 29.5%)   planned    78,064 ( 53.3%)
+  polyphony limit 1: planned 13,011 rows (8.9% of the rows with constraints; benchmark 8.9%)
+
+Planned rows by length and number of constraint types (range-cut rows count under the length below them)
+    tokens    usable   planned   1 types   2 types   3 types   4 types   caption
+       192    57,063    31,822     6,692    12,771     9,251     1,798     1,309
+       384    62,512    32,049     7,210    12,214     8,392     2,079     2,154
+       768    66,665    33,232     7,953    11,693     7,911     2,298     3,378
+      1536    67,049    33,272     8,530    11,180     7,062     1,926     4,574
+      2046    66,405    32,258     8,646    10,690     6,415     1,657     4,849
+  music tokens: 325 million usable, 161 million planned
+
+For comparison, the same proportions inside every length: 110,265 rows with constraints
+fitting: 6622 rounds, largest error of a cell 1.0e-07; 28 classes

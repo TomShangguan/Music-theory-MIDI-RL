@@ -1,0 +1,45 @@
+sft_v2.jsonl: 730722 rows from 147832 files
+own labels: 730722 of 730722 rows pass the benchmark's gate and every constraint in their prompt
+duplicate ids: 0; files in both splits: 0
+
+Rows by length
+ tokens    rows   train    val  top line  caption only 1 con. 2 con. 3 con. 4 con.  pitched  last_s
+    192  163915  155827   8088     22913         14065  54523  62887  27743   4697       51     8.2
+    384  162932  154890   8042     19761         14449  60505  60709  23612   3657       97    13.4
+    768  151909  144416   7493     11984         14259  64711  53040  17549   2350      180    21.5
+   1536  131615  125100   6515      2929         13549  64969  41020  10844   1233      332    33.8
+   2046  120351  114382   5969      1246         12967  62836  35285   8324    939      428    40.5
+pitched: median pitched notes. last_s: median last onset.
+
+Constraint types: share of rows where it is true / share of rows that carry it (unedited clips)
+ tokens         key              range           polyphony         intervals      all four true
+    192    63.2% /  30.6%    96.7% /  48.3%    99.2% /  49.8%    88.8% /  43.9%    55.6%
+    384    49.4% /  24.0%    94.4% /  48.2%    98.8% /  50.7%    83.4% /  41.8%    42.2%
+    768    36.2% /  17.6%    90.8% /  47.9%    98.1% /  52.7%    69.7% /  35.2%    28.4%
+   1536    25.0% /  12.4%    84.8% /  46.5%    97.1% /  55.4%    50.5% /  25.7%    16.5%
+   2046    21.3% /  10.6%    81.4% /  45.2%    96.6% /  56.9%    42.5% /  21.7%    12.7%
+range is the clip's own extent, not one of the benchmark's ranges: true when the notes lie on the piano and span at most the width cap.
+
+Pass rate with another row's value of the same type (chance), rows that carry the type
+ tokens        key      range  polyphony  intervals
+    192      19.6%      44.3%      78.0%      61.9%
+    384      17.5%      36.5%      74.0%      51.5%
+    768      15.2%      29.0%      67.9%      42.3%
+   1536      14.1%      22.3%      60.5%      35.5%
+   2046      13.2%      20.3%      58.5%      33.0%
+
+Density by number of constraints: median pitched notes (median last onset, s), unedited clips
+ tokens         0 con.         1 con.         2 con.         3 con.         4 con.       top line
+    192     48 (  7.3)     49 (  7.5)     47 (  7.3)     47 (  7.1)     45 (  6.9)     62 ( 19.7)
+    384     91 ( 12.0)     93 ( 12.5)     91 ( 12.0)     88 ( 11.5)     84 ( 10.6)    124 ( 38.2)
+    768    173 ( 20.2)    179 ( 20.8)    173 ( 20.0)    164 ( 18.8)    154 ( 17.3)    252 ( 61.5)
+   1536    337 ( 33.7)    338 ( 34.1)    326 ( 32.9)    304 ( 30.3)    293 ( 28.1)    508 ( 77.3)
+   2046    434 ( 41.0)    436 ( 41.2)    420 ( 39.5)    393 ( 37.1)    382 ( 34.7)    286 ( 72.1)
+
+Key: 138541 rows; mode major  68.6%; named from MidiCaps' key  76.5%; spellings MidiCaps never uses   4.5%
+  C major 19526, G major 15244, D major 11679, F major 11293, A minor 8806, A major 7791, Bb major 6404, E minor 6336, E major 6130, D minor 5557, Eb major 5479, G minor 3688, B minor 3677, C minor 3651, Ab major 3582, F# minor 2548, F minor 2323, C# minor 2138, C# major 1555, Db major 1512, Cb major 1280, B major 1264, F# major 1195, Gb major 1167, Bb minor 889, A# minor 870, G# minor 784, D# minor 742, Eb minor 731, Ab minor 700
+Range: 346136 rows; width p10 29, median 46, p90 59 semitones; at most 35 wide  20.1%; inside the benchmark's value grid  11.1%
+  by length, width at most 35: 192: 40.5%, 384: 26.5%, 768: 13.9%, 1536: 6.4%, 2046: 4.5%
+Polyphony: 414416 rows; limit 1: 71137, limit 4: 176111, limit 8: 167168 (limit 1: 58833 top-line rows, 12304 unedited)
+Intervals: 230053 rows; two distances banned  37.3%; by distance 1: 61784, 2: 22402, 6: 62939, 8: 12673, 10: 18923, 11: 55819, 13: 81227
+Wordings used (index per type; the last index, 3, is benchmark-only): key [0, 1, 2], range [0, 1, 2], polyphony [0, 1, 2], intervals [0, 1, 2]

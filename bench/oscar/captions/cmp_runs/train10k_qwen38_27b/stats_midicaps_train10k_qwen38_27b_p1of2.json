@@ -1,0 +1,87 @@
+{
+ "model": "Qwen/Qwen3.8-27B-FP8",
+ "revision_arg": "c3a462cc3d38cf351f3b26cbd763469eeb74ef81",
+ "vllm": "0.32.0",
+ "no_thinking": true,
+ "language_model_only": true,
+ "gpu_mem": 0.94,
+ "max_num_seqs": 128,
+ "kv_cache_dtype": null,
+ "max_model_len": 4096,
+ "rows": 5000,
+ "offset": 5000,
+ "startup_s": 77.7,
+ "rounds": [
+  {
+   "round": 0,
+   "n_sent": 5000,
+   "s": 1174.1,
+   "problems": 103,
+   "by_reason": {
+    "key": 16,
+    "chord": 51,
+    "tempo": 40,
+    "meter": 1
+   }
+  },
+  {
+   "round": 1,
+   "n_sent": 103,
+   "s": 30.5,
+   "problems": 6,
+   "by_reason": {
+    "chord": 4,
+    "tempo": 2
+   }
+  },
+  {
+   "round": 2,
+   "n_sent": 6,
+   "s": 3.2,
+   "problems": 4,
+   "by_reason": {
+    "chord": 3,
+    "tempo": 1
+   }
+  },
+  {
+   "round": 3,
+   "n_sent": 4,
+   "s": 2.7,
+   "problems": 3,
+   "by_reason": {
+    "chord": 3
+   }
+  }
+ ],
+ "round0_finish": {
+  "stop": 5000
+ },
+ "example_raw_output": "A joyful and melodic pop song featuring a piano and drums. It exudes an energetic and uplifting vibe, making it a perfect tune for spreading happiness and love.",
+ "gen_s": 1210.6,
+ "gen_tokens": 206470,
+ "captions_per_s_round0": 4.26,
+ "captions_per_s_total": 4.13,
+ "revision": "c3a462cc3d38cf351f3b26cbd763469eeb74ef81",
+ "quantization": "fp8 (e4m3)",
+ "kept": 4997,
+ "rejected": 3,
+ "rejected_by_reason": {
+  "chord": 3
+ },
+ "kept_by_repair_round": {
+  "0": 4897,
+  "1": 97,
+  "2": 2,
+  "3": 1
+ },
+ "rejected_by_rounds_used": {
+  "3": 3
+ },
+ "soft_flags_all_rows": {
+  "lost_instrument": 1
+ },
+ "soft_flags_kept": {
+  "lost_instrument": 1
+ }
+}

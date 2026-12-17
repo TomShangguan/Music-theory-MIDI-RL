@@ -1,0 +1,105 @@
+{
+ "model": "Qwen/Qwen3-30B-A3B-Instruct-2507-FP8",
+ "revision_arg": null,
+ "vllm": "0.32.0",
+ "no_thinking": false,
+ "language_model_only": false,
+ "gpu_mem": 0.9,
+ "max_num_seqs": null,
+ "kv_cache_dtype": null,
+ "max_model_len": 4096,
+ "rows": 8419,
+ "offset": 8419,
+ "startup_s": 83.2,
+ "rounds": [
+  {
+   "round": 0,
+   "n_sent": 8419,
+   "s": 191.2,
+   "problems": 2895,
+   "by_reason": {
+    "tempo": 1563,
+    "chord": 1230,
+    "meter": 557,
+    "added": 557,
+    "key": 189
+   }
+  },
+  {
+   "round": 1,
+   "n_sent": 2895,
+   "s": 80.5,
+   "problems": 1018,
+   "by_reason": {
+    "chord": 616,
+    "added": 361,
+    "key": 43,
+    "tempo": 265,
+    "meter": 96
+   }
+  },
+  {
+   "round": 2,
+   "n_sent": 1018,
+   "s": 30.1,
+   "problems": 664,
+   "by_reason": {
+    "chord": 471,
+    "added": 158,
+    "tempo": 174,
+    "meter": 108,
+    "key": 33
+   }
+  },
+  {
+   "round": 3,
+   "n_sent": 664,
+   "s": 19.1,
+   "problems": 566,
+   "by_reason": {
+    "chord": 420,
+    "tempo": 137,
+    "added": 137,
+    "meter": 85,
+    "key": 33
+   }
+  }
+ ],
+ "round0_finish": {
+  "stop": 8419
+ },
+ "example_raw_output": "This short electronic song is characterized by its energetic and melodic nature, evoking a sense of happiness and epic grandeur that would be well-suited for film.",
+ "gen_s": 321.7,
+ "gen_tokens": 571588,
+ "captions_per_s_round0": 44.03,
+ "captions_per_s_total": 26.17,
+ "revision": "5a5a776300a41aaa681dd7ff0106608ef2bc90db",
+ "quantization": "fp8 (e4m3)",
+ "kept": 7853,
+ "rejected": 566,
+ "rejected_by_reason": {
+  "chord": 420,
+  "tempo": 137,
+  "added": 137,
+  "meter": 85,
+  "key": 33
+ },
+ "kept_by_repair_round": {
+  "0": 5524,
+  "1": 1898,
+  "2": 356,
+  "3": 75
+ },
+ "rejected_by_rounds_used": {
+  "0": 244,
+  "1": 57,
+  "2": 57,
+  "3": 208
+ },
+ "soft_flags_all_rows": {
+  "lost_instrument": 6
+ },
+ "soft_flags_kept": {
+  "lost_instrument": 6
+ }
+}

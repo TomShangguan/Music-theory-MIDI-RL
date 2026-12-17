@@ -1,0 +1,58 @@
+{
+ "captions": "/users/xhuan175/scratch/midi_rl_oscar/captions_train_all/midicaps_train_all_stripped_qwen38_27b.jsonl",
+ "files": 10000,
+ "files_with_rows": 4921,
+ "unreadable": 0,
+ "rows": 10808,
+ "with_midicaps_key": 151370,
+ "options": {
+  "lengths": [
+   192,
+   384,
+   768,
+   1536,
+   2046
+  ],
+  "seed": 0,
+  "slack": 3,
+  "max_width": 60,
+  "min_pairs": 16,
+  "caption_only": 0.1,
+  "val_share": 0.05,
+  "range_mode": "instrument",
+  "instrument_filter": true
+ },
+ "combo_plan": {
+  "file": "/users/xhuan175/scratch/midi_rl_oscar/sft/data/sft_v5_pilot_combo_plan.json",
+  "sha256": "fd0fd9a3e1ffb356b0f0bfc3a791d6a32c25c2fdc62433940b5231c188f5cd9b",
+  "n": 646,
+  "counts": "/users/xhuan175/scratch/midi_rl_oscar/sft/data/sft_v5_pilot_combo_counts.json",
+  "caption_only": 0.1,
+  "rows_planned": 10767
+ },
+ "diag": {
+  "left_out_by_plan": 10123,
+  "listed_instrument_missing_clip_1536": 4311,
+  "listed_instrument_missing_clip_192": 7062,
+  "listed_instrument_missing_clip_2046": 3601,
+  "listed_instrument_missing_clip_384": 6664,
+  "listed_instrument_missing_clip_768": 5688,
+  "listed_instrument_missing_top_line_192": 3,
+  "listed_instrument_missing_top_line_384": 3,
+  "listed_instrument_missing_top_line_768": 2,
+  "no_gate_clip_1536": 18,
+  "no_gate_clip_192": 465,
+  "no_gate_clip_2046": 6,
+  "no_gate_clip_384": 154,
+  "no_gate_clip_768": 35,
+  "no_gate_top_line_1536": 1,
+  "no_gate_top_line_192": 18,
+  "no_gate_top_line_2046": 1,
+  "no_gate_top_line_384": 5,
+  "no_gate_top_line_768": 2,
+  "top_line_files": 1852,
+  "top_line_skipped_rest_layout": 9
+ },
+ "first_fail": null,
+ "errors": []
+}

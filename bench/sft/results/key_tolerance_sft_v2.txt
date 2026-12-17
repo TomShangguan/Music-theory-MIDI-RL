@@ -1,0 +1,18 @@
+/users/xhuan175/scratch/midi_rl_oscar/sft/data/sft_v2.jsonl: 100000 unedited rows read; 17752 full-length clips with a MidiCaps key
+share of notes in the labelled key: median 95.5%, lower quartile 88.9%, 10th percentile 80.1%
+the labelled key is the best-fitting scale (or ties for it) in 69.4% of clips
+
+ at least  labelled key  a fifth away  another key
+     100%         16.7%          3.5%         0.8%
+      95%         52.7%         16.9%         4.0%
+      90%         72.0%         40.7%         9.3%
+      85%         83.5%         64.6%        15.5%
+      80%         90.1%         79.7%        21.0%
+
+Clips for which some scale holds at least T% of the notes (could carry a key sentence), by length
+ length    clips    100%     95%     90%     85%     80%
+    192    21011   63.6%   78.4%   89.0%   94.5%   97.6%
+    384    21299   49.6%   74.0%   86.9%   93.9%   97.2%
+    768    20797   36.6%   68.4%   84.8%   93.0%   97.0%
+   1536    19141   25.2%   64.6%   82.8%   92.2%   96.6%
+   2046    17752   21.9%   63.4%   82.2%   91.8%   96.6%

@@ -1,0 +1,31 @@
+﻿== bench v3, combos all, credit for key+range, stops 10/20/30, chance_cap 1.0, range_equal 0, guard_credit True, narrow_charge 0.5 from 0.5: 300 simulated steps of 128 prompt-blind samples
+pool by the instruments a sample's caption names: none 1450, acoustic guitar 954, acoustic guitar+bass 688, acoustic guitar+bass+electric guitar 461, acoustic guitar+bass+electric guitar+piano 346, acoustic guitar+bass+piano 892, acoustic guitar+electric guitar 252, acoustic guitar+electric guitar+piano 274, acoustic guitar+piano 545, bass 655, bass+electric guitar 1197, bass+electric guitar+piano 909, bass+piano 1474, electric guitar 532, electric guitar+piano 496, piano 3875
+mean advantage per note of a restricted instrument, by pitch band of its home range (below it, five equal bands, above it; share of that instrument's judged notes):
+   piano           -0.0174 (2%)  -0.0049 (8%)  -0.0029 (17%)  +0.0069 (34%)  -0.0015 (28%)  -0.0180 (10%)  -0.0007 (2%)
+   acoustic guitar -0.0668 (2%)  -0.0265 (8%)  -0.0377 (19%)  -0.0061 (35%)  +0.0254 (27%)  +0.0300 (7%)  -0.0356 (2%)
+   electric guitar -0.0184 (2%)  -0.0145 (13%)  -0.0016 (21%)  -0.0026 (33%)  +0.0036 (22%)  +0.0426 (8%)  +0.0221 (2%)
+   bass            -0.0107 (3%)  -0.0120 (28%)  +0.0159 (39%)  +0.0131 (21%)  -0.0542 (7%)  -0.1308 (2%)  +0.0276 (1%)
+push toward higher pitches within the piano: mean -0.0018, standard error 0.0123, one step's spread 0.2121
+push toward higher pitches within the acoustic guitar: mean +0.0284, standard error 0.0188, one step's spread 0.3027
+push toward higher pitches within the electric guitar: mean +0.0118, standard error 0.0197, one step's spread 0.3240
+push toward higher pitches within the bass: mean -0.0061, standard error 0.0110, one step's spread 0.1859
+whole-sample reward on range prompts, minus its group mean (a missing restricted instrument costs 1):
+   stop 10 s: an instrument missing in 25% of samples, those -0.1380; all play +0.0821, and among those the correlation with the narrowest part's guard -0.051 (parts with a guard under 1: 10%)
+   stop 20 s: an instrument missing in 18% of samples, those -0.1718; all play +0.0514, and among those the correlation with the narrowest part's guard -0.022 (parts with a guard under 1: 9%)
+   stop 30 s: an instrument missing in 17% of samples, those -0.1769; all play +0.0443, and among those the correlation with the narrowest part's guard -0.014 (parts with a guard under 1: 10%)
+mean advantage per note (its three tokens), by notes sounding when it starts:
+   1: -0.0045 (share 10%)  2: -0.0022 (share 12%)  3-4: +0.0021 (share 29%)  5-8: +0.0003 (share 37%)  9+: +0.0014 (share 11%)
+mean advantage per note, by note length in seconds:
+   0-0.15: -0.0016 (share 38%)  0.15-0.3: +0.0013 (share 33%)  0.3-0.6: +0.0002 (share 19%)  0.6-1.2: +0.0007 (share 7%)  1.2-: +0.0017 (share 3%)
+mean advantage per note, by pitch (MIDI number; 48-53 is inside every range the generator asks for):
+   0-32: -0.0007 (share 2%)  33-47: -0.0030 (share 15%)  48-53: -0.0051 (share 10%)  54-65: +0.0016 (share 38%)  66-83: +0.0011 (share 33%)  84-127: -0.0022 (share 2%)
+push toward more notes sounding: mean +0.0007, standard error 0.0010, one step's spread 0.0166, steps above 0: 51%
+push toward longer notes: mean +0.0010, standard error 0.0010, one step's spread 0.0174, steps above 0: 52%
+push toward higher pitches: mean +0.0012, standard error 0.0020, one step's spread 0.0339, steps above 0: 50%
+push sample's summed advantage vs its texture (correlation): mean +0.0058, standard error 0.0054, one step's spread 0.0933, steps above 0: 54%
+running scales at the end: {'seq': 0.1372, 'tok_key': 0.4885, 'tok_range': 0.3651}
+whole-sample reward against density (30528 samples on rewarded prompts; pitched notes per second of the scored part):
+   sparsest third    0.0-  7.3 notes/s: reward minus group mean -0.0332 (standard error 0.0016), gated at the first stop 17.1%; not gated: +0.0066
+   middle third      7.3- 13.6 notes/s: reward minus group mean +0.0095 (standard error 0.0012), gated at the first stop 4.1%; not gated: +0.0157
+   densest third    13.6-217.0 notes/s: reward minus group mean +0.0237 (standard error 0.0012), gated at the first stop 1.1%; not gated: +0.0256
+   correlation of reward minus group mean with log density: +0.284; among samples not gated: +0.055

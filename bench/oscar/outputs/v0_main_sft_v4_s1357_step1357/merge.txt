@@ -1,0 +1,5 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+adapter ~/scratch/midi_rl_oscar/sft/ckpt/sft_v4_s1357/checkpoint-1357: r 64, alpha 128, on ['down_proj', 'gate_proj', 'k_proj', 'o_proj', 'q_proj', 'up_proj', 'v_proj']
+merged 112 adapted layers into ~/scratch/midi_rl_oscar/sft/merged/sft_v4_s1357_step1357
+mean loss on 8 val rows (3,648 tokens): base 1.3441, with the adapter 1.3053, merged model 1.3053
+merge check OK

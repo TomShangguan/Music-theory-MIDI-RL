@@ -1,0 +1,777 @@
+{
+ "tag": "v3_base",
+ "samples": 15000,
+ "outputs": [
+  "bench/oscar/outputs/v0_main_p148/merged.jsonl",
+  "bench/oscar/outputs/v3_range_base\\out_0of1.jsonl"
+ ],
+ "items": "D:\\Projects\\midi_rl\\bench\\v3\\main.jsonl",
+ "seed": 0,
+ "stops": {
+  "5": {
+   "samples": 15000,
+   "gate": 0.9356666666666666,
+   "pitched_median": 69.0,
+   "last_onset_s_median": 4.9,
+   "pass": 0.14173333333333332,
+   "pass_shuffled": 0.11746666666666666,
+   "by_k": {
+    "1": 0.31175,
+    "2": 0.11666666666666667,
+    "3": 0.0415,
+    "4": 0.013
+   },
+   "by_k_shuffled": {
+    "1": 0.28575,
+    "2": 0.087,
+    "3": 0.023,
+    "4": 0.005
+   },
+   "by_combo": {
+    "intervals": 0.359,
+    "key": 0.226,
+    "key+intervals": 0.102,
+    "key+polyphony": 0.1,
+    "key+polyphony+intervals": 0.094,
+    "key+range": 0.035,
+    "key+range+intervals": 0.02,
+    "key+range+polyphony": 0.013,
+    "key+range+polyphony+intervals": 0.013,
+    "polyphony": 0.521,
+    "polyphony+intervals": 0.307,
+    "range": 0.141,
+    "range+intervals": 0.068,
+    "range+polyphony": 0.088,
+    "range+polyphony+intervals": 0.039
+   },
+   "type": {
+    "key": {
+     "n": 8000,
+     "pass": 0.163375,
+     "partial": 0.6867328172740442,
+     "shuffled": 0.059375
+    },
+    "range": {
+     "n": 8000,
+     "pass": 0.145625,
+     "partial": 0.5777716707786844,
+     "shuffled": 0.140875
+    },
+    "polyphony": {
+     "n": 8000,
+     "pass": 0.609625,
+     "partial": 0.7904621879042705,
+     "shuffled": 0.60675
+    },
+    "intervals": {
+     "n": 8000,
+     "pass": 0.336125,
+     "partial": 0.9103770784236354,
+     "shuffled": 0.330125
+    }
+   },
+   "polyphony_max": {
+    "1": 0.05030487804878049,
+    "4": 0.5276532137518685,
+    "8": 0.9111576428357763
+   },
+   "limit4_on_limit8_samples": 0.5192940472629375,
+   "cut": 0.9979333333333333,
+   "lost_mean": 0.0011333333333333334,
+   "line": {
+    "other caption / limit 4 or 8 asked": 0.0401512423478574,
+    "other caption / no polyphony sentence": 0.03715753424657534,
+    "solo caption / limit 1 asked": 0.05030487804878049,
+    "solo caption / limit 4 or 8 asked": 0.05291005291005291,
+    "solo caption / no polyphony sentence": 0.052586206896551725
+   },
+   "line_n": {
+    "other caption / limit 4 or 8 asked": 5554,
+    "other caption / no polyphony sentence": 5840,
+    "solo caption / limit 1 asked": 1312,
+    "solo caption / limit 4 or 8 asked": 1134,
+    "solo caption / no polyphony sentence": 1160
+   }
+  },
+  "10": {
+   "samples": 15000,
+   "gate": 0.9784,
+   "pitched_median": 144.0,
+   "last_onset_s_median": 9.9,
+   "pass": 0.11426666666666667,
+   "pass_shuffled": 0.09713333333333334,
+   "by_k": {
+    "1": 0.266,
+    "2": 0.09083333333333334,
+    "3": 0.0245,
+    "4": 0.007
+   },
+   "by_k_shuffled": {
+    "1": 0.255,
+    "2": 0.0635,
+    "3": 0.0135,
+    "4": 0.002
+   },
+   "by_combo": {
+    "intervals": 0.261,
+    "key": 0.172,
+    "key+intervals": 0.064,
+    "key+polyphony": 0.094,
+    "key+polyphony+intervals": 0.06,
+    "key+range": 0.025,
+    "key+range+intervals": 0.008,
+    "key+range+polyphony": 0.007,
+    "key+range+polyphony+intervals": 0.007,
+    "polyphony": 0.51,
+    "polyphony+intervals": 0.246,
+    "range": 0.121,
+    "range+intervals": 0.046,
+    "range+polyphony": 0.07,
+    "range+polyphony+intervals": 0.023
+   },
+   "type": {
+    "key": {
+     "n": 8000,
+     "pass": 0.118375,
+     "partial": 0.7128658519782,
+     "shuffled": 0.039
+    },
+    "range": {
+     "n": 8000,
+     "pass": 0.120875,
+     "partial": 0.6129311282564904,
+     "shuffled": 0.1175
+    },
+    "polyphony": {
+     "n": 8000,
+     "pass": 0.5945,
+     "partial": 0.8237949571951109,
+     "shuffled": 0.58925
+    },
+    "intervals": {
+     "n": 8000,
+     "pass": 0.25575,
+     "partial": 0.9507616554439569,
+     "shuffled": 0.25025
+    }
+   },
+   "polyphony_max": {
+    "1": 0.041920731707317076,
+    "4": 0.47294469357249624,
+    "8": 0.9329943164822017
+   },
+   "limit4_on_limit8_samples": 0.4642536643733174,
+   "cut": 0.9696,
+   "lost_mean": 0.0018666666666666666,
+   "line": {
+    "other caption / limit 4 or 8 asked": 0.036910334893770255,
+    "other caption / no polyphony sentence": 0.03664383561643836,
+    "solo caption / limit 1 asked": 0.041920731707317076,
+    "solo caption / limit 4 or 8 asked": 0.04409171075837742,
+    "solo caption / no polyphony sentence": 0.04396551724137931
+   },
+   "line_n": {
+    "other caption / limit 4 or 8 asked": 5554,
+    "other caption / no polyphony sentence": 5840,
+    "solo caption / limit 1 asked": 1312,
+    "solo caption / limit 4 or 8 asked": 1134,
+    "solo caption / no polyphony sentence": 1160
+   }
+  },
+  "15": {
+   "samples": 15000,
+   "gate": 0.9851333333333333,
+   "pitched_median": 220.0,
+   "last_onset_s_median": 14.86,
+   "pass": 0.09646666666666667,
+   "pass_shuffled": 0.0838,
+   "by_k": {
+    "1": 0.23525,
+    "2": 0.071,
+    "3": 0.01875,
+    "4": 0.005
+   },
+   "by_k_shuffled": {
+    "1": 0.22925,
+    "2": 0.049833333333333334,
+    "3": 0.01,
+    "4": 0.001
+   },
+   "by_combo": {
+    "intervals": 0.21,
+    "key": 0.142,
+    "key+intervals": 0.046,
+    "key+polyphony": 0.069,
+    "key+polyphony+intervals": 0.043,
+    "key+range": 0.017,
+    "key+range+intervals": 0.007,
+    "key+range+polyphony": 0.006,
+    "key+range+polyphony+intervals": 0.005,
+    "polyphony": 0.482,
+    "polyphony+intervals": 0.198,
+    "range": 0.107,
+    "range+intervals": 0.035,
+    "range+polyphony": 0.061,
+    "range+polyphony+intervals": 0.019
+   },
+   "type": {
+    "key": {
+     "n": 8000,
+     "pass": 0.09525,
+     "partial": 0.7143047476309328,
+     "shuffled": 0.0305
+    },
+    "range": {
+     "n": 8000,
+     "pass": 0.10425,
+     "partial": 0.6213273052711867,
+     "shuffled": 0.1015
+    },
+    "polyphony": {
+     "n": 8000,
+     "pass": 0.56725,
+     "partial": 0.8265049396781664,
+     "shuffled": 0.567
+    },
+    "intervals": {
+     "n": 8000,
+     "pass": 0.205125,
+     "partial": 0.9572991450879169,
+     "shuffled": 0.202375
+    }
+   },
+   "polyphony_max": {
+    "1": 0.03125,
+    "4": 0.42092675635276533,
+    "8": 0.9240203410110679
+   },
+   "limit4_on_limit8_samples": 0.4202811845647622,
+   "cut": 0.8589333333333333,
+   "lost_mean": 0.020133333333333333,
+   "line": {
+    "other caption / limit 4 or 8 asked": 0.03312927619733525,
+    "other caption / no polyphony sentence": 0.031678082191780824,
+    "solo caption / limit 1 asked": 0.03125,
+    "solo caption / limit 4 or 8 asked": 0.036155202821869487,
+    "solo caption / no polyphony sentence": 0.03879310344827586
+   },
+   "line_n": {
+    "other caption / limit 4 or 8 asked": 5554,
+    "other caption / no polyphony sentence": 5840,
+    "solo caption / limit 1 asked": 1312,
+    "solo caption / limit 4 or 8 asked": 1134,
+    "solo caption / no polyphony sentence": 1160
+   }
+  },
+  "20": {
+   "samples": 15000,
+   "gate": 0.9876666666666667,
+   "pitched_median": 289.0,
+   "last_onset_s_median": 19.83,
+   "pass": 0.08646666666666666,
+   "pass_shuffled": 0.07673333333333333,
+   "by_k": {
+    "1": 0.2175,
+    "2": 0.0605,
+    "3": 0.01525,
+    "4": 0.003
+   },
+   "by_k_shuffled": {
+    "1": 0.21275,
+    "2": 0.043666666666666666,
+    "3": 0.009,
+    "4": 0.002
+   },
+   "by_combo": {
+    "intervals": 0.182,
+    "key": 0.122,
+    "key+intervals": 0.041,
+    "key+polyphony": 0.059,
+    "key+polyphony+intervals": 0.032,
+    "key+range": 0.013,
+    "key+range+intervals": 0.006,
+    "key+range+polyphony": 0.006,
+    "key+range+polyphony+intervals": 0.003,
+    "polyphony": 0.465,
+    "polyphony+intervals": 0.169,
+    "range": 0.101,
+    "range+intervals": 0.027,
+    "range+polyphony": 0.054,
+    "range+polyphony+intervals": 0.017
+   },
+   "type": {
+    "key": {
+     "n": 8000,
+     "pass": 0.08175,
+     "partial": 0.7148060924433449,
+     "shuffled": 0.02575
+    },
+    "range": {
+     "n": 8000,
+     "pass": 0.096125,
+     "partial": 0.6255013789048721,
+     "shuffled": 0.092375
+    },
+    "polyphony": {
+     "n": 8000,
+     "pass": 0.55075,
+     "partial": 0.8270597070491368,
+     "shuffled": 0.548
+    },
+    "intervals": {
+     "n": 8000,
+     "pass": 0.1765,
+     "partial": 0.9599630662449238,
+     "shuffled": 0.175875
+    }
+   },
+   "polyphony_max": {
+    "1": 0.028963414634146343,
+    "4": 0.3889387144992526,
+    "8": 0.9174394256655698
+   },
+   "limit4_on_limit8_samples": 0.39395752318276994,
+   "cut": 0.7004666666666667,
+   "lost_mean": 0.033133333333333334,
+   "line": {
+    "other caption / limit 4 or 8 asked": 0.02862801584443644,
+    "other caption / no polyphony sentence": 0.0273972602739726,
+    "solo caption / limit 1 asked": 0.028963414634146343,
+    "solo caption / limit 4 or 8 asked": 0.03350970017636684,
+    "solo caption / no polyphony sentence": 0.03706896551724138
+   },
+   "line_n": {
+    "other caption / limit 4 or 8 asked": 5554,
+    "other caption / no polyphony sentence": 5840,
+    "solo caption / limit 1 asked": 1312,
+    "solo caption / limit 4 or 8 asked": 1134,
+    "solo caption / no polyphony sentence": 1160
+   }
+  },
+  "30": {
+   "samples": 15000,
+   "gate": 0.9894,
+   "pitched_median": 370.0,
+   "last_onset_s_median": 26.76,
+   "pass": 0.07566666666666666,
+   "pass_shuffled": 0.0688,
+   "by_k": {
+    "1": 0.19825,
+    "2": 0.049166666666666664,
+    "3": 0.0115,
+    "4": 0.001
+   },
+   "by_k_shuffled": {
+    "1": 0.197,
+    "2": 0.035666666666666666,
+    "3": 0.007,
+    "4": 0.002
+   },
+   "by_combo": {
+    "intervals": 0.147,
+    "key": 0.109,
+    "key+intervals": 0.031,
+    "key+polyphony": 0.046,
+    "key+polyphony+intervals": 0.028,
+    "key+range": 0.009,
+    "key+range+intervals": 0.003,
+    "key+range+polyphony": 0.003,
+    "key+range+polyphony+intervals": 0.001,
+    "polyphony": 0.447,
+    "polyphony+intervals": 0.137,
+    "range": 0.09,
+    "range+intervals": 0.024,
+    "range+polyphony": 0.048,
+    "range+polyphony+intervals": 0.012
+   },
+   "type": {
+    "key": {
+     "n": 8000,
+     "pass": 0.068875,
+     "partial": 0.714432488478181,
+     "shuffled": 0.021375
+    },
+    "range": {
+     "n": 8000,
+     "pass": 0.087,
+     "partial": 0.6276585524347195,
+     "shuffled": 0.084
+    },
+    "polyphony": {
+     "n": 8000,
+     "pass": 0.532625,
+     "partial": 0.8269294598123366,
+     "shuffled": 0.53075
+    },
+    "intervals": {
+     "n": 8000,
+     "pass": 0.14825,
+     "partial": 0.961695858342723,
+     "shuffled": 0.147875
+    }
+   },
+   "polyphony_max": {
+    "1": 0.022865853658536585,
+    "4": 0.35754857997010464,
+    "8": 0.9078671851630272
+   },
+   "limit4_on_limit8_samples": 0.3679329943164822,
+   "cut": 0.4301333333333333,
+   "lost_mean": 0.04006666666666667,
+   "line": {
+    "other caption / limit 4 or 8 asked": 0.02502700756211739,
+    "other caption / no polyphony sentence": 0.02363013698630137,
+    "solo caption / limit 1 asked": 0.022865853658536585,
+    "solo caption / limit 4 or 8 asked": 0.0291005291005291,
+    "solo caption / no polyphony sentence": 0.027586206896551724
+   },
+   "line_n": {
+    "other caption / limit 4 or 8 asked": 5554,
+    "other caption / no polyphony sentence": 5840,
+    "solo caption / limit 1 asked": 1312,
+    "solo caption / limit 4 or 8 asked": 1134,
+    "solo caption / no polyphony sentence": 1160
+   }
+  },
+  "45": {
+   "samples": 15000,
+   "gate": 0.9899333333333333,
+   "pitched_median": 414.0,
+   "last_onset_s_median": 26.77,
+   "pass": 0.07053333333333334,
+   "pass_shuffled": 0.064,
+   "by_k": {
+    "1": 0.189,
+    "2": 0.043,
+    "3": 0.01075,
+    "4": 0.001
+   },
+   "by_k_shuffled": {
+    "1": 0.18725,
+    "2": 0.03166666666666667,
+    "3": 0.00525,
+    "4": 0.0
+   },
+   "by_combo": {
+    "intervals": 0.136,
+    "key": 0.1,
+    "key+intervals": 0.029,
+    "key+polyphony": 0.038,
+    "key+polyphony+intervals": 0.025,
+    "key+range": 0.008,
+    "key+range+intervals": 0.003,
+    "key+range+polyphony": 0.003,
+    "key+range+polyphony+intervals": 0.001,
+    "polyphony": 0.434,
+    "polyphony+intervals": 0.116,
+    "range": 0.086,
+    "range+intervals": 0.022,
+    "range+polyphony": 0.045,
+    "range+polyphony+intervals": 0.012
+   },
+   "type": {
+    "key": {
+     "n": 8000,
+     "pass": 0.0635,
+     "partial": 0.7140347268017444,
+     "shuffled": 0.020375
+    },
+    "range": {
+     "n": 8000,
+     "pass": 0.081375,
+     "partial": 0.6295527172786097,
+     "shuffled": 0.079375
+    },
+    "polyphony": {
+     "n": 8000,
+     "pass": 0.521625,
+     "partial": 0.8265544894277259,
+     "shuffled": 0.515
+    },
+    "intervals": {
+     "n": 8000,
+     "pass": 0.1345,
+     "partial": 0.9624937547989939,
+     "shuffled": 0.134375
+    }
+   },
+   "polyphony_max": {
+    "1": 0.01676829268292683,
+    "4": 0.3423019431988042,
+    "8": 0.8991923422075979
+   },
+   "limit4_on_limit8_samples": 0.3511815734370326,
+   "cut": 0.22146666666666667,
+   "lost_mean": 0.047,
+   "line": {
+    "other caption / limit 4 or 8 asked": 0.022866402592725963,
+    "other caption / no polyphony sentence": 0.021232876712328767,
+    "solo caption / limit 1 asked": 0.01676829268292683,
+    "solo caption / limit 4 or 8 asked": 0.027336860670194002,
+    "solo caption / no polyphony sentence": 0.025
+   },
+   "line_n": {
+    "other caption / limit 4 or 8 asked": 5554,
+    "other caption / no polyphony sentence": 5840,
+    "solo caption / limit 1 asked": 1312,
+    "solo caption / limit 4 or 8 asked": 1134,
+    "solo caption / no polyphony sentence": 1160
+   }
+  },
+  "60": {
+   "samples": 15000,
+   "gate": 0.9899333333333333,
+   "pitched_median": 432.0,
+   "last_onset_s_median": 26.775,
+   "pass": 0.069,
+   "pass_shuffled": 0.06266666666666666,
+   "by_k": {
+    "1": 0.186,
+    "2": 0.041166666666666664,
+    "3": 0.01075,
+    "4": 0.001
+   },
+   "by_k_shuffled": {
+    "1": 0.1845,
+    "2": 0.030333333333333334,
+    "3": 0.005,
+    "4": 0.0
+   },
+   "by_combo": {
+    "intervals": 0.131,
+    "key": 0.097,
+    "key+intervals": 0.029,
+    "key+polyphony": 0.034,
+    "key+polyphony+intervals": 0.025,
+    "key+range": 0.008,
+    "key+range+intervals": 0.003,
+    "key+range+polyphony": 0.003,
+    "key+range+polyphony+intervals": 0.001,
+    "polyphony": 0.431,
+    "polyphony+intervals": 0.114,
+    "range": 0.085,
+    "range+intervals": 0.019,
+    "range+polyphony": 0.043,
+    "range+polyphony+intervals": 0.012
+   },
+   "type": {
+    "key": {
+     "n": 8000,
+     "pass": 0.061125,
+     "partial": 0.7135594342111525,
+     "shuffled": 0.0195
+    },
+    "range": {
+     "n": 8000,
+     "pass": 0.079875,
+     "partial": 0.6293933653096173,
+     "shuffled": 0.0775
+    },
+    "polyphony": {
+     "n": 8000,
+     "pass": 0.516625,
+     "partial": 0.825981418818357,
+     "shuffled": 0.509375
+    },
+    "intervals": {
+     "n": 8000,
+     "pass": 0.131375,
+     "partial": 0.9626533058869482,
+     "shuffled": 0.130125
+    }
+   },
+   "polyphony_max": {
+    "1": 0.01600609756097561,
+    "4": 0.3339312406576981,
+    "8": 0.895901884534849
+   },
+   "limit4_on_limit8_samples": 0.34400239306012564,
+   "cut": 0.12333333333333334,
+   "lost_mean": 0.0608,
+   "line": {
+    "other caption / limit 4 or 8 asked": 0.022146200936262152,
+    "other caption / no polyphony sentence": 0.020205479452054795,
+    "solo caption / limit 1 asked": 0.01600609756097561,
+    "solo caption / limit 4 or 8 asked": 0.026455026455026454,
+    "solo caption / no polyphony sentence": 0.02327586206896552
+   },
+   "line_n": {
+    "other caption / limit 4 or 8 asked": 5554,
+    "other caption / no polyphony sentence": 5840,
+    "solo caption / limit 1 asked": 1312,
+    "solo caption / limit 4 or 8 asked": 1134,
+    "solo caption / no polyphony sentence": 1160
+   }
+  },
+  "90": {
+   "samples": 15000,
+   "gate": 0.9894666666666667,
+   "pitched_median": 444.0,
+   "last_onset_s_median": 26.775,
+   "pass": 0.0678,
+   "pass_shuffled": 0.0618,
+   "by_k": {
+    "1": 0.184,
+    "2": 0.03983333333333333,
+    "3": 0.01025,
+    "4": 0.001
+   },
+   "by_k_shuffled": {
+    "1": 0.18275,
+    "2": 0.029666666666666668,
+    "3": 0.0045,
+    "4": 0.0
+   },
+   "by_combo": {
+    "intervals": 0.13,
+    "key": 0.095,
+    "key+intervals": 0.028,
+    "key+polyphony": 0.034,
+    "key+polyphony+intervals": 0.025,
+    "key+range": 0.008,
+    "key+range+intervals": 0.003,
+    "key+range+polyphony": 0.002,
+    "key+range+polyphony+intervals": 0.001,
+    "polyphony": 0.427,
+    "polyphony+intervals": 0.112,
+    "range": 0.084,
+    "range+intervals": 0.016,
+    "range+polyphony": 0.041,
+    "range+polyphony+intervals": 0.011
+   },
+   "type": {
+    "key": {
+     "n": 8000,
+     "pass": 0.06025,
+     "partial": 0.713207971229261,
+     "shuffled": 0.019125
+    },
+    "range": {
+     "n": 8000,
+     "pass": 0.078125,
+     "partial": 0.6291870241814397,
+     "shuffled": 0.076375
+    },
+    "polyphony": {
+     "n": 8000,
+     "pass": 0.514125,
+     "partial": 0.8255582436824977,
+     "shuffled": 0.505
+    },
+    "intervals": {
+     "n": 8000,
+     "pass": 0.12825,
+     "partial": 0.9619391502506012,
+     "shuffled": 0.1275
+    }
+   },
+   "polyphony_max": {
+    "1": 0.01524390243902439,
+    "4": 0.3303437967115097,
+    "8": 0.8938079569249178
+   },
+   "limit4_on_limit8_samples": 0.34101106790308106,
+   "cut": 0.038933333333333334,
+   "lost_mean": 0.8699333333333333,
+   "line": {
+    "other caption / limit 4 or 8 asked": 0.020885848037450486,
+    "other caption / no polyphony sentence": 0.018835616438356163,
+    "solo caption / limit 1 asked": 0.01524390243902439,
+    "solo caption / limit 4 or 8 asked": 0.02292768959435626,
+    "solo caption / no polyphony sentence": 0.019827586206896553
+   },
+   "line_n": {
+    "other caption / limit 4 or 8 asked": 5554,
+    "other caption / no polyphony sentence": 5840,
+    "solo caption / limit 1 asked": 1312,
+    "solo caption / limit 4 or 8 asked": 1134,
+    "solo caption / no polyphony sentence": 1160
+   }
+  },
+  "full": {
+   "samples": 15000,
+   "gate": 0.9780666666666666,
+   "pitched_median": 446.0,
+   "last_onset_s_median": 26.785,
+   "pass": 0.06553333333333333,
+   "pass_shuffled": 0.05926666666666667,
+   "by_k": {
+    "1": 0.17825,
+    "2": 0.0385,
+    "3": 0.0095,
+    "4": 0.001
+   },
+   "by_k_shuffled": {
+    "1": 0.1745,
+    "2": 0.029,
+    "3": 0.00425,
+    "4": 0.0
+   },
+   "by_combo": {
+    "intervals": 0.124,
+    "key": 0.092,
+    "key+intervals": 0.027,
+    "key+polyphony": 0.034,
+    "key+polyphony+intervals": 0.023,
+    "key+range": 0.008,
+    "key+range+intervals": 0.003,
+    "key+range+polyphony": 0.002,
+    "key+range+polyphony+intervals": 0.001,
+    "polyphony": 0.412,
+    "polyphony+intervals": 0.106,
+    "range": 0.085,
+    "range+intervals": 0.015,
+    "range+polyphony": 0.041,
+    "range+polyphony+intervals": 0.01
+   },
+   "type": {
+    "key": {
+     "n": 8000,
+     "pass": 0.05825,
+     "partial": 0.7040510768451523,
+     "shuffled": 0.0185
+    },
+    "range": {
+     "n": 8000,
+     "pass": 0.076625,
+     "partial": 0.6239750538446195,
+     "shuffled": 0.07475
+    },
+    "polyphony": {
+     "n": 8000,
+     "pass": 0.50325,
+     "partial": 0.815804935851168,
+     "shuffled": 0.48975
+    },
+    "intervals": {
+     "n": 8000,
+     "pass": 0.122375,
+     "partial": 0.952505367083249,
+     "shuffled": 0.122375
+    }
+   },
+   "polyphony_max": {
+    "1": 0.010670731707317074,
+    "4": 0.31898355754858,
+    "8": 0.880945258749626
+   },
+   "limit4_on_limit8_samples": 0.32994316482201613,
+   "cut": 0.0,
+   "lost_mean": 0.0,
+   "line": {
+    "other caption / limit 4 or 8 asked": 0.018365142239827152,
+    "other caption / no polyphony sentence": 0.01523972602739726,
+    "solo caption / limit 1 asked": 0.010670731707317074,
+    "solo caption / limit 4 or 8 asked": 0.01763668430335097,
+    "solo caption / no polyphony sentence": 0.016379310344827588
+   },
+   "line_n": {
+    "other caption / limit 4 or 8 asked": 5554,
+    "other caption / no polyphony sentence": 5840,
+    "solo caption / limit 1 asked": 1312,
+    "solo caption / limit 4 or 8 asked": 1134,
+    "solo caption / no polyphony sentence": 1160
+   }
+  }
+ }
+}

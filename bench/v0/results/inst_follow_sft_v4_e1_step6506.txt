@@ -1,0 +1,35 @@
+sft_v4_e1_step6506: 15000 stored samples. Caption's instrument list and caption text name the same groups in 87.9% of samples.
+
+Group plays at least 8 notes before the stop: caption names it / caption does not name it
+group             named    not        10 s              30 s              full         at least 1 note, 30 s
+piano              7707   7293    75.6% /  19.3%    82.6% /  20.5%    83.9% /  20.6%    83.3% /  21.2%
+acoustic guitar    3850  11150    72.0% /   2.6%    79.6% /   3.2%    81.6% /   3.3%    80.3% /   3.3%
+electric guitar    3922  11078    58.7% /   2.9%    70.5% /   4.2%    73.3% /   4.4%    71.6% /   4.5%
+bass               5941   9059    54.5% /  10.4%    77.8% /  16.5%    81.4% /  17.7%    79.8% /  17.7%
+violin              519  14481    30.6% /   0.1%    41.8% /   0.1%    46.8% /   0.2%    43.5% /   0.2%
+cello               295  14705    34.2% /   0.1%    44.4% /   0.2%    49.2% /   0.2%    47.5% /   0.2%
+trumpet             792  14208    41.2% /   0.8%    55.1% /   1.1%    58.3% /   1.2%    57.1% /   1.2%
+trombone            608  14392    41.6% /   0.8%    52.3% /   1.1%    54.4% /   1.1%    54.3% /   1.2%
+alto sax            618  14382    34.8% /   0.8%    52.3% /   1.4%    57.1% /   1.6%    55.8% /   1.6%
+tenor sax           451  14549    36.4% /   0.7%    52.1% /   1.0%    55.2% /   1.1%    55.2% /   1.1%
+clarinet            576  14424    48.8% /   0.2%    62.7% /   0.4%    66.3% /   0.4%    64.9% /   0.4%
+flute               862  14138    29.9% /   0.5%    50.2% /   1.1%    56.4% /   1.2%    52.7% /   1.2%
+
+Same, with 'named' taken from the caption text the model reads (30 s, at least 8 notes)
+piano              7707   7293    82.6% /  20.5%
+acoustic guitar    3458  11542    79.6% /   5.8%
+electric guitar    3199  11801    69.8% /   8.4%
+bass               5474   9526    77.6% /  19.6%
+
+All named groups (of the 12) play at least 8 notes, by how many the caption names
+named groups  samples      10 s      30 s      full
+           1     4410     82.2%     88.1%     89.4%
+           2     4018     37.4%     55.6%     60.0%
+           3     3190     21.1%     35.7%     39.5%
+           4      945     11.2%     22.6%     24.2%
+
+Solo captions that name exactly one of the 12 groups (30 s)
+group             samples  plays 8+  share of pitched notes  only pitched instrument  median instruments
+piano                1858     99.1%                   98.7%                    97.6%                   1
+acoustic guitar       383    100.0%                   99.4%                    97.7%                   1
+electric guitar        26     96.2%                   90.8%                    80.8%                   1

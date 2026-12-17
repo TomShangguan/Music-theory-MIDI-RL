@@ -1,0 +1,596 @@
+{
+ "chord|A minor|p0": {
+  "prompt": "A single piano chord: A minor.",
+  "n": 128,
+  "metrics": {
+   "first = chord": 0.046875,
+   "first contains": 0.0625,
+   "all in chord": 0.078125,
+   "all = chord": 0.0390625
+  },
+  "control": {
+   "first = chord": 0.008,
+   "first contains": 0.024,
+   "all in chord": 0.008,
+   "all = chord": 0.0
+  },
+  "mean_first_size": 2.171875,
+  "top_first_onsets": [
+   [
+    [
+     57
+    ],
+    5
+   ],
+   [
+    [
+     52
+    ],
+    4
+   ],
+   [
+    [
+     71
+    ],
+    4
+   ]
+  ]
+ },
+ "chord|A minor|p1": {
+  "prompt": "A solo piano plays only a A minor chord, held for one bar.",
+  "n": 127,
+  "metrics": {
+   "first = chord": 0.11023622047244094,
+   "first contains": 0.11811023622047244,
+   "all in chord": 0.07086614173228346,
+   "all = chord": 0.06299212598425197
+  },
+  "control": {
+   "first = chord": 0.008,
+   "first contains": 0.024,
+   "all in chord": 0.008,
+   "all = chord": 0.0
+  },
+  "mean_first_size": 2.4015748031496065,
+  "top_first_onsets": [
+   [
+    [
+     45
+    ],
+    6
+   ],
+   [
+    [
+     72
+    ],
+    5
+   ],
+   [
+    [
+     57
+    ],
+    4
+   ]
+  ]
+ },
+ "chord|C major|p0": {
+  "prompt": "A single piano chord: C major.",
+  "n": 128,
+  "metrics": {
+   "first = chord": 0.125,
+   "first contains": 0.1640625,
+   "all in chord": 0.171875,
+   "all = chord": 0.1171875
+  },
+  "control": {
+   "first = chord": 0.0,
+   "first contains": 0.016,
+   "all in chord": 0.032,
+   "all = chord": 0.008
+  },
+  "mean_first_size": 2.9765625,
+  "top_first_onsets": [
+   [
+    [
+     55
+    ],
+    11
+   ],
+   [
+    [
+     60
+    ],
+    5
+   ],
+   [
+    [
+     48
+    ],
+    4
+   ]
+  ]
+ },
+ "chord|C major|p1": {
+  "prompt": "A solo piano plays only a C major chord, held for one bar.",
+  "n": 127,
+  "metrics": {
+   "first = chord": 0.05511811023622047,
+   "first contains": 0.09448818897637795,
+   "all in chord": 0.09448818897637795,
+   "all = chord": 0.07086614173228346
+  },
+  "control": {
+   "first = chord": 0.0,
+   "first contains": 0.016,
+   "all in chord": 0.032,
+   "all = chord": 0.008
+  },
+  "mean_first_size": 2.6141732283464565,
+  "top_first_onsets": [
+   [
+    [
+     67
+    ],
+    9
+   ],
+   [
+    [
+     48
+    ],
+    5
+   ],
+   [
+    [
+     43
+    ],
+    5
+   ]
+  ]
+ },
+ "chord|F# major|p0": {
+  "prompt": "A single piano chord: F# major.",
+  "n": 128,
+  "metrics": {
+   "first = chord": 0.1015625,
+   "first contains": 0.1015625,
+   "all in chord": 0.09375,
+   "all = chord": 0.0546875
+  },
+  "control": {
+   "first = chord": 0.0,
+   "first contains": 0.008,
+   "all in chord": 0.0,
+   "all = chord": 0.0
+  },
+  "mean_first_size": 2.6015625,
+  "top_first_onsets": [
+   [
+    [
+     73
+    ],
+    5
+   ],
+   [
+    [
+     42
+    ],
+    5
+   ],
+   [
+    [
+     44
+    ],
+    4
+   ]
+  ]
+ },
+ "chord|F# major|p1": {
+  "prompt": "A solo piano plays only a F# major chord, held for one bar.",
+  "n": 125,
+  "metrics": {
+   "first = chord": 0.08,
+   "first contains": 0.096,
+   "all in chord": 0.12,
+   "all = chord": 0.088
+  },
+  "control": {
+   "first = chord": 0.0,
+   "first contains": 0.008,
+   "all in chord": 0.0,
+   "all = chord": 0.0
+  },
+  "mean_first_size": 2.336,
+  "top_first_onsets": [
+   [
+    [
+     73
+    ],
+    7
+   ],
+   [
+    [
+     66
+    ],
+    6
+   ],
+   [
+    [
+     42,
+     54
+    ],
+    5
+   ]
+  ]
+ },
+ "chord|G7|p0": {
+  "prompt": "A single piano chord: G7.",
+  "n": 128,
+  "metrics": {
+   "first = chord": 0.0390625,
+   "first contains": 0.0390625,
+   "all in chord": 0.0625,
+   "all = chord": 0.0234375
+  },
+  "control": {
+   "first = chord": 0.0,
+   "first contains": 0.0,
+   "all in chord": 0.024,
+   "all = chord": 0.0
+  },
+  "mean_first_size": 2.90625,
+  "top_first_onsets": [
+   [
+    [
+     67
+    ],
+    4
+   ],
+   [
+    [
+     64
+    ],
+    3
+   ],
+   [
+    [
+     43
+    ],
+    3
+   ]
+  ]
+ },
+ "chord|G7|p1": {
+  "prompt": "A solo piano plays only a G7 chord, held for one bar.",
+  "n": 128,
+  "metrics": {
+   "first = chord": 0.0078125,
+   "first contains": 0.0234375,
+   "all in chord": 0.0234375,
+   "all = chord": 0.0078125
+  },
+  "control": {
+   "first = chord": 0.0,
+   "first contains": 0.0,
+   "all in chord": 0.024,
+   "all = chord": 0.0
+  },
+  "mean_first_size": 2.6171875,
+  "top_first_onsets": [
+   [
+    [
+     74
+    ],
+    5
+   ],
+   [
+    [
+     55
+    ],
+    5
+   ],
+   [
+    [
+     67
+    ],
+    4
+   ]
+  ]
+ },
+ "note|A3|p0": {
+  "prompt": "A single piano note: A3.",
+  "n": 127,
+  "metrics": {
+   "first exact": 0.007874015748031496,
+   "first contains": 0.11811023622047244,
+   "first pc": 0.2992125984251969,
+   "all exact": 0.0
+  },
+  "control": {
+   "first exact": 0.024,
+   "first contains": 0.064,
+   "first pc": 0.232,
+   "all exact": 0.0
+  },
+  "mean_first_size": 2.6692913385826773,
+  "top_first_onsets": [
+   [
+    [
+     69
+    ],
+    3
+   ],
+   [
+    [
+     59
+    ],
+    2
+   ],
+   [
+    [
+     50
+    ],
+    2
+   ]
+  ]
+ },
+ "note|A3|p1": {
+  "prompt": "A solo piano plays only the note A3, held for one bar.",
+  "n": 128,
+  "metrics": {
+   "first exact": 0.03125,
+   "first contains": 0.2265625,
+   "first pc": 0.4453125,
+   "all exact": 0.0
+  },
+  "control": {
+   "first exact": 0.024,
+   "first contains": 0.064,
+   "first pc": 0.232,
+   "all exact": 0.0
+  },
+  "mean_first_size": 3.0390625,
+  "top_first_onsets": [
+   [
+    [
+     57
+    ],
+    4
+   ],
+   [
+    [
+     59
+    ],
+    3
+   ],
+   [
+    [
+     55
+    ],
+    3
+   ]
+  ]
+ },
+ "note|C4|p0": {
+  "prompt": "A single piano note: C4.",
+  "n": 128,
+  "metrics": {
+   "first exact": 0.0078125,
+   "first contains": 0.171875,
+   "first pc": 0.5,
+   "all exact": 0.0
+  },
+  "control": {
+   "first exact": 0.016,
+   "first contains": 0.064,
+   "first pc": 0.272,
+   "all exact": 0.0
+  },
+  "mean_first_size": 2.4453125,
+  "top_first_onsets": [
+   [
+    [
+     48
+    ],
+    7
+   ],
+   [
+    [
+     55
+    ],
+    7
+   ],
+   [
+    [
+     36,
+     48
+    ],
+    4
+   ]
+  ]
+ },
+ "note|C4|p1": {
+  "prompt": "A solo piano plays only the note C4, held for one bar.",
+  "n": 127,
+  "metrics": {
+   "first exact": 0.047244094488188976,
+   "first contains": 0.28346456692913385,
+   "first pc": 0.5275590551181102,
+   "all exact": 0.0
+  },
+  "control": {
+   "first exact": 0.016,
+   "first contains": 0.064,
+   "first pc": 0.272,
+   "all exact": 0.0
+  },
+  "mean_first_size": 3.559055118110236,
+  "top_first_onsets": [
+   [
+    [
+     60
+    ],
+    6
+   ],
+   [
+    [
+     48
+    ],
+    5
+   ],
+   [
+    [
+     36
+    ],
+    3
+   ]
+  ]
+ },
+ "note|E5|p0": {
+  "prompt": "A single piano note: E5.",
+  "n": 125,
+  "metrics": {
+   "first exact": 0.024,
+   "first contains": 0.12,
+   "first pc": 0.576,
+   "all exact": 0.0
+  },
+  "control": {
+   "first exact": 0.0,
+   "first contains": 0.056,
+   "first pc": 0.192,
+   "all exact": 0.0
+  },
+  "mean_first_size": 2.496,
+  "top_first_onsets": [
+   [
+    [
+     52
+    ],
+    7
+   ],
+   [
+    [
+     40
+    ],
+    5
+   ],
+   [
+    [
+     47
+    ],
+    4
+   ]
+  ]
+ },
+ "note|E5|p1": {
+  "prompt": "A solo piano plays only the note E5, held for one bar.",
+  "n": 128,
+  "metrics": {
+   "first exact": 0.0234375,
+   "first contains": 0.125,
+   "first pc": 0.4453125,
+   "all exact": 0.0
+  },
+  "control": {
+   "first exact": 0.0,
+   "first contains": 0.056,
+   "first pc": 0.192,
+   "all exact": 0.0
+  },
+  "mean_first_size": 2.5,
+  "top_first_onsets": [
+   [
+    [
+     59
+    ],
+    5
+   ],
+   [
+    [
+     40
+    ],
+    5
+   ],
+   [
+    [
+     56
+    ],
+    4
+   ]
+  ]
+ },
+ "note|F#4|p0": {
+  "prompt": "A single piano note: F#4.",
+  "n": 128,
+  "metrics": {
+   "first exact": 0.015625,
+   "first contains": 0.09375,
+   "first pc": 0.3125,
+   "all exact": 0.0
+  },
+  "control": {
+   "first exact": 0.008,
+   "first contains": 0.008,
+   "first pc": 0.072,
+   "all exact": 0.0
+  },
+  "mean_first_size": 2.640625,
+  "top_first_onsets": [
+   [
+    [
+     49
+    ],
+    9
+   ],
+   [
+    [
+     54
+    ],
+    6
+   ],
+   [
+    [
+     42
+    ],
+    3
+   ]
+  ]
+ },
+ "note|F#4|p1": {
+  "prompt": "A solo piano plays only the note F#4, held for one bar.",
+  "n": 127,
+  "metrics": {
+   "first exact": 0.031496062992125984,
+   "first contains": 0.11023622047244094,
+   "first pc": 0.3464566929133858,
+   "all exact": 0.0
+  },
+  "control": {
+   "first exact": 0.008,
+   "first contains": 0.008,
+   "first pc": 0.072,
+   "all exact": 0.0
+  },
+  "mean_first_size": 2.3464566929133857,
+  "top_first_onsets": [
+   [
+    [
+     42
+    ],
+    5
+   ],
+   [
+    [
+     66
+    ],
+    4
+   ],
+   [
+    [
+     73
+    ],
+    3
+   ]
+  ]
+ }
+}

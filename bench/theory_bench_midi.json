@@ -1,0 +1,2938 @@
+[
+{
+"id": 0,
+"subject": "knowledge",
+"answer": "D",
+"letter0": "A",
+"letter5": "A",
+"option": "B"
+},
+{
+"id": 1,
+"subject": "knowledge",
+"answer": "D",
+"letter0": "C",
+"letter5": "A",
+"option": "B"
+},
+{
+"id": 2,
+"subject": "knowledge",
+"answer": "B",
+"letter0": "A",
+"letter5": "A",
+"option": "A"
+},
+{
+"id": 3,
+"subject": "knowledge",
+"answer": "C",
+"letter0": "A",
+"letter5": "A",
+"option": "A"
+},
+{
+"id": 4,
+"subject": "knowledge",
+"answer": "C",
+"letter0": "C",
+"letter5": "C",
+"option": "A"
+},
+{
+"id": 5,
+"subject": "knowledge",
+"answer": "C",
+"letter0": "A",
+"letter5": "B",
+"option": "B"
+},
+{
+"id": 6,
+"subject": "knowledge",
+"answer": "C",
+"letter0": "A",
+"letter5": "A",
+"option": "D"
+},
+{
+"id": 7,
+"subject": "knowledge",
+"answer": "A",
+"letter0": "A",
+"letter5": "B",
+"option": "A"
+},
+{
+"id": 8,
+"subject": "knowledge",
+"answer": "A",
+"letter0": "A",
+"letter5": "B",
+"option": "A"
+},
+{
+"id": 9,
+"subject": "knowledge",
+"answer": "B",
+"letter0": "A",
+"letter5": "B",
+"option": "D"
+},
+{
+"id": 10,
+"subject": "knowledge",
+"answer": "D",
+"letter0": "B",
+"letter5": "A",
+"option": "B"
+},
+{
+"id": 11,
+"subject": "knowledge",
+"answer": "A",
+"letter0": "A",
+"letter5": "A",
+"option": "A"
+},
+{
+"id": 12,
+"subject": "knowledge",
+"answer": "B",
+"letter0": "C",
+"letter5": "A",
+"option": "B"
+},
+{
+"id": 14,
+"subject": "knowledge",
+"answer": "D",
+"letter0": "B",
+"letter5": "A",
+"option": "B"
+},
+{
+"id": 15,
+"subject": "knowledge",
+"answer": "A",
+"letter0": "A",
+"letter5": "B",
+"option": "D"
+},
+{
+"id": 16,
+"subject": "knowledge",
+"answer": "B",
+"letter0": "A",
+"letter5": "A",
+"option": "A"
+},
+{
+"id": 17,
+"subject": "knowledge",
+"answer": "A",
+"letter0": "A",
+"letter5": "A",
+"option": "C"
+},
+{
+"id": 18,
+"subject": "knowledge",
+"answer": "C",
+"letter0": "A",
+"letter5": "A",
+"option": "C"
+},
+{
+"id": 19,
+"subject": "knowledge",
+"answer": "D",
+"letter0": "A",
+"letter5": "A",
+"option": "B"
+},
+{
+"id": 20,
+"subject": "knowledge",
+"answer": "A",
+"letter0": "A",
+"letter5": "B",
+"option": "A"
+},
+{
+"id": 21,
+"subject": "knowledge",
+"answer": "A",
+"letter0": "C",
+"letter5": "A",
+"option": "C"
+},
+{
+"id": 22,
+"subject": "knowledge",
+"answer": "C",
+"letter0": "A",
+"letter5": "B",
+"option": "A"
+},
+{
+"id": 23,
+"subject": "knowledge",
+"answer": "B",
+"letter0": "A",
+"letter5": "B",
+"option": "A"
+},
+{
+"id": 24,
+"subject": "knowledge",
+"answer": "A",
+"letter0": "C",
+"letter5": "A",
+"option": "A"
+},
+{
+"id": 25,
+"subject": "knowledge",
+"answer": "D",
+"letter0": "A",
+"letter5": "B",
+"option": "B"
+},
+{
+"id": 26,
+"subject": "knowledge",
+"answer": "D",
+"letter0": "A",
+"letter5": "A",
+"option": "B"
+},
+{
+"id": 27,
+"subject": "knowledge",
+"answer": "C",
+"letter0": "A",
+"letter5": "A",
+"option": "A"
+},
+{
+"id": 28,
+"subject": "knowledge",
+"answer": "A",
+"letter0": "A",
+"letter5": "A",
+"option": "D"
+},
+{
+"id": 29,
+"subject": "knowledge",
+"answer": "D",
+"letter0": "A",
+"letter5": "A",
+"option": "C"
+},
+{
+"id": 30,
+"subject": "knowledge",
+"answer": "D",
+"letter0": "A",
+"letter5": "C",
+"option": "B"
+},
+{
+"id": 31,
+"subject": "knowledge",
+"answer": "A",
+"letter0": "C",
+"letter5": "A",
+"option": "D"
+},
+{
+"id": 32,
+"subject": "knowledge",
+"answer": "C",
+"letter0": "A",
+"letter5": "A",
+"option": "D"
+},
+{
+"id": 33,
+"subject": "knowledge",
+"answer": "A",
+"letter0": "C",
+"letter5": "C",
+"option": "B"
+},
+{
+"id": 34,
+"subject": "knowledge",
+"answer": "A",
+"letter0": "A",
+"letter5": "A",
+"option": "A"
+},
+{
+"id": 35,
+"subject": "knowledge",
+"answer": "C",
+"letter0": "A",
+"letter5": "A",
+"option": "B"
+},
+{
+"id": 36,
+"subject": "knowledge",
+"answer": "C",
+"letter0": "B",
+"letter5": "A",
+"option": "D"
+},
+{
+"id": 37,
+"subject": "knowledge",
+"answer": "B",
+"letter0": "A",
+"letter5": "A",
+"option": "D"
+},
+{
+"id": 38,
+"subject": "knowledge",
+"answer": "B",
+"letter0": "A",
+"letter5": "A",
+"option": "C"
+},
+{
+"id": 39,
+"subject": "knowledge",
+"answer": "D",
+"letter0": "B",
+"letter5": "B",
+"option": "A"
+},
+{
+"id": 40,
+"subject": "knowledge",
+"answer": "C",
+"letter0": "A",
+"letter5": "A",
+"option": "D"
+},
+{
+"id": 42,
+"subject": "knowledge",
+"answer": "A",
+"letter0": "A",
+"letter5": "A",
+"option": "C"
+},
+{
+"id": 43,
+"subject": "knowledge",
+"answer": "D",
+"letter0": "A",
+"letter5": "B",
+"option": "B"
+},
+{
+"id": 44,
+"subject": "knowledge",
+"answer": "C",
+"letter0": "A",
+"letter5": "A",
+"option": "C"
+},
+{
+"id": 45,
+"subject": "knowledge",
+"answer": "C",
+"letter0": "A",
+"letter5": "B",
+"option": "B"
+},
+{
+"id": 46,
+"subject": "knowledge",
+"answer": "C",
+"letter0": "A",
+"letter5": "A",
+"option": "D"
+},
+{
+"id": 48,
+"subject": "knowledge",
+"answer": "B",
+"letter0": "A",
+"letter5": "B",
+"option": "A"
+},
+{
+"id": 49,
+"subject": "knowledge",
+"answer": "C",
+"letter0": "A",
+"letter5": "B",
+"option": "C"
+},
+{
+"id": 50,
+"subject": "knowledge",
+"answer": "D",
+"letter0": "A",
+"letter5": "A",
+"option": "D"
+},
+{
+"id": 51,
+"subject": "knowledge",
+"answer": "C",
+"letter0": "B",
+"letter5": "B",
+"option": "B"
+},
+{
+"id": 52,
+"subject": "knowledge",
+"answer": "D",
+"letter0": "A",
+"letter5": "A",
+"option": "A"
+},
+{
+"id": 53,
+"subject": "knowledge",
+"answer": "C",
+"letter0": "A",
+"letter5": "B",
+"option": "B"
+},
+{
+"id": 54,
+"subject": "knowledge",
+"answer": "A",
+"letter0": "A",
+"letter5": "A",
+"option": "A"
+},
+{
+"id": 55,
+"subject": "knowledge",
+"answer": "B",
+"letter0": "A",
+"letter5": "A",
+"option": "B"
+},
+{
+"id": 56,
+"subject": "knowledge",
+"answer": "C",
+"letter0": "C",
+"letter5": "A",
+"option": "A"
+},
+{
+"id": 57,
+"subject": "knowledge",
+"answer": "B",
+"letter0": "A",
+"letter5": "A",
+"option": "A"
+},
+{
+"id": 58,
+"subject": "knowledge",
+"answer": "B",
+"letter0": "A",
+"letter5": "A",
+"option": "A"
+},
+{
+"id": 59,
+"subject": "knowledge",
+"answer": "D",
+"letter0": "D",
+"letter5": "B",
+"option": "B"
+},
+{
+"id": 60,
+"subject": "knowledge",
+"answer": "A",
+"letter0": "A",
+"letter5": "C",
+"option": "A"
+},
+{
+"id": 61,
+"subject": "knowledge",
+"answer": "B",
+"letter0": "A",
+"letter5": "B",
+"option": "C"
+},
+{
+"id": 62,
+"subject": "knowledge",
+"answer": "C",
+"letter0": "A",
+"letter5": "A",
+"option": "A"
+},
+{
+"id": 63,
+"subject": "knowledge",
+"answer": "D",
+"letter0": "A",
+"letter5": "A",
+"option": "D"
+},
+{
+"id": 64,
+"subject": "knowledge",
+"answer": "B",
+"letter0": "A",
+"letter5": "B",
+"option": "B"
+},
+{
+"id": 65,
+"subject": "knowledge",
+"answer": "A",
+"letter0": "C",
+"letter5": "A",
+"option": "A"
+},
+{
+"id": 66,
+"subject": "knowledge",
+"answer": "B",
+"letter0": "A",
+"letter5": "B",
+"option": "C"
+},
+{
+"id": 67,
+"subject": "knowledge",
+"answer": "A",
+"letter0": "C",
+"letter5": "C",
+"option": "C"
+},
+{
+"id": 68,
+"subject": "knowledge",
+"answer": "B",
+"letter0": "A",
+"letter5": "B",
+"option": "B"
+},
+{
+"id": 69,
+"subject": "knowledge",
+"answer": "D",
+"letter0": "A",
+"letter5": "C",
+"option": "D"
+},
+{
+"id": 70,
+"subject": "knowledge",
+"answer": "B",
+"letter0": "A",
+"letter5": "B",
+"option": "C"
+},
+{
+"id": 71,
+"subject": "knowledge",
+"answer": "B",
+"letter0": "C",
+"letter5": "C",
+"option": "A"
+},
+{
+"id": 72,
+"subject": "knowledge",
+"answer": "D",
+"letter0": "A",
+"letter5": "B",
+"option": "B"
+},
+{
+"id": 73,
+"subject": "knowledge",
+"answer": "B",
+"letter0": "A",
+"letter5": "B",
+"option": "D"
+},
+{
+"id": 74,
+"subject": "knowledge",
+"answer": "D",
+"letter0": "A",
+"letter5": "A",
+"option": "A"
+},
+{
+"id": 75,
+"subject": "knowledge",
+"answer": "C",
+"letter0": "C",
+"letter5": "B",
+"option": "C"
+},
+{
+"id": 76,
+"subject": "knowledge",
+"answer": "A",
+"letter0": "B",
+"letter5": "A",
+"option": "D"
+},
+{
+"id": 77,
+"subject": "knowledge",
+"answer": "B",
+"letter0": "A",
+"letter5": "A",
+"option": "B"
+},
+{
+"id": 78,
+"subject": "knowledge",
+"answer": "D",
+"letter0": "A",
+"letter5": "B",
+"option": "D"
+},
+{
+"id": 79,
+"subject": "knowledge",
+"answer": "C",
+"letter0": "A",
+"letter5": "A",
+"option": "C"
+},
+{
+"id": 80,
+"subject": "knowledge",
+"answer": "D",
+"letter0": "A",
+"letter5": "B",
+"option": "C"
+},
+{
+"id": 81,
+"subject": "knowledge",
+"answer": "B",
+"letter0": "B",
+"letter5": "B",
+"option": "D"
+},
+{
+"id": 82,
+"subject": "knowledge",
+"answer": "A",
+"letter0": "A",
+"letter5": "A",
+"option": "C"
+},
+{
+"id": 83,
+"subject": "knowledge",
+"answer": "D",
+"letter0": "A",
+"letter5": "A",
+"option": "D"
+},
+{
+"id": 84,
+"subject": "knowledge",
+"answer": "D",
+"letter0": "A",
+"letter5": "A",
+"option": "B"
+},
+{
+"id": 85,
+"subject": "knowledge",
+"answer": "B",
+"letter0": "A",
+"letter5": "A",
+"option": "C"
+},
+{
+"id": 86,
+"subject": "knowledge",
+"answer": "C",
+"letter0": "A",
+"letter5": "A",
+"option": "D"
+},
+{
+"id": 87,
+"subject": "knowledge",
+"answer": "A",
+"letter0": "A",
+"letter5": "A",
+"option": "B"
+},
+{
+"id": 89,
+"subject": "knowledge",
+"answer": "B",
+"letter0": "A",
+"letter5": "A",
+"option": "B"
+},
+{
+"id": 90,
+"subject": "knowledge",
+"answer": "A",
+"letter0": "A",
+"letter5": "A",
+"option": "B"
+},
+{
+"id": 91,
+"subject": "knowledge",
+"answer": "B",
+"letter0": "A",
+"letter5": "B",
+"option": "C"
+},
+{
+"id": 92,
+"subject": "knowledge",
+"answer": "A",
+"letter0": "A",
+"letter5": "B",
+"option": "D"
+},
+{
+"id": 93,
+"subject": "knowledge",
+"answer": "C",
+"letter0": "C",
+"letter5": "B",
+"option": "A"
+},
+{
+"id": 94,
+"subject": "knowledge",
+"answer": "B",
+"letter0": "A",
+"letter5": "A",
+"option": "C"
+},
+{
+"id": 95,
+"subject": "knowledge",
+"answer": "A",
+"letter0": "A",
+"letter5": "C",
+"option": "B"
+},
+{
+"id": 96,
+"subject": "knowledge",
+"answer": "A",
+"letter0": "B",
+"letter5": "A",
+"option": "C"
+},
+{
+"id": 97,
+"subject": "knowledge",
+"answer": "C",
+"letter0": "C",
+"letter5": "C",
+"option": "B"
+},
+{
+"id": 98,
+"subject": "knowledge",
+"answer": "A",
+"letter0": "A",
+"letter5": "C",
+"option": "A"
+},
+{
+"id": 99,
+"subject": "knowledge",
+"answer": "C",
+"letter0": "A",
+"letter5": "B",
+"option": "C"
+},
+{
+"id": 101,
+"subject": "knowledge",
+"answer": "D",
+"letter0": "A",
+"letter5": "A",
+"option": "A"
+},
+{
+"id": 102,
+"subject": "knowledge",
+"answer": "A",
+"letter0": "B",
+"letter5": "C",
+"option": "B"
+},
+{
+"id": 103,
+"subject": "knowledge",
+"answer": "C",
+"letter0": "A",
+"letter5": "B",
+"option": "C"
+},
+{
+"id": 104,
+"subject": "knowledge",
+"answer": "C",
+"letter0": "A",
+"letter5": "C",
+"option": "D"
+},
+{
+"id": 105,
+"subject": "knowledge",
+"answer": "D",
+"letter0": "A",
+"letter5": "A",
+"option": "B"
+},
+{
+"id": 106,
+"subject": "knowledge",
+"answer": "B",
+"letter0": "A",
+"letter5": "A",
+"option": "D"
+},
+{
+"id": 107,
+"subject": "knowledge",
+"answer": "A",
+"letter0": "C",
+"letter5": "A",
+"option": "A"
+},
+{
+"id": 108,
+"subject": "knowledge",
+"answer": "C",
+"letter0": "A",
+"letter5": "B",
+"option": "A"
+},
+{
+"id": 109,
+"subject": "knowledge",
+"answer": "B",
+"letter0": "C",
+"letter5": "C",
+"option": "C"
+},
+{
+"id": 110,
+"subject": "knowledge",
+"answer": "B",
+"letter0": "A",
+"letter5": "B",
+"option": "C"
+},
+{
+"id": 111,
+"subject": "knowledge",
+"answer": "D",
+"letter0": "A",
+"letter5": "A",
+"option": "D"
+},
+{
+"id": 112,
+"subject": "knowledge",
+"answer": "B",
+"letter0": "C",
+"letter5": "A",
+"option": "B"
+},
+{
+"id": 113,
+"subject": "knowledge",
+"answer": "B",
+"letter0": "A",
+"letter5": "C",
+"option": "C"
+},
+{
+"id": 114,
+"subject": "knowledge",
+"answer": "D",
+"letter0": "A",
+"letter5": "B",
+"option": "B"
+},
+{
+"id": 115,
+"subject": "knowledge",
+"answer": "D",
+"letter0": "A",
+"letter5": "A",
+"option": "D"
+},
+{
+"id": 116,
+"subject": "knowledge",
+"answer": "B",
+"letter0": "A",
+"letter5": "A",
+"option": "B"
+},
+{
+"id": 117,
+"subject": "knowledge",
+"answer": "B",
+"letter0": "A",
+"letter5": "B",
+"option": "C"
+},
+{
+"id": 118,
+"subject": "knowledge",
+"answer": "C",
+"letter0": "D",
+"letter5": "B",
+"option": "B"
+},
+{
+"id": 119,
+"subject": "knowledge",
+"answer": "D",
+"letter0": "A",
+"letter5": "B",
+"option": "A"
+},
+{
+"id": 120,
+"subject": "knowledge",
+"answer": "C",
+"letter0": "C",
+"letter5": "A",
+"option": "B"
+},
+{
+"id": 121,
+"subject": "knowledge",
+"answer": "D",
+"letter0": "A",
+"letter5": "B",
+"option": "A"
+},
+{
+"id": 122,
+"subject": "knowledge",
+"answer": "D",
+"letter0": "A",
+"letter5": "A",
+"option": "D"
+},
+{
+"id": 123,
+"subject": "knowledge",
+"answer": "B",
+"letter0": "A",
+"letter5": "A",
+"option": "C"
+},
+{
+"id": 124,
+"subject": "knowledge",
+"answer": "A",
+"letter0": "A",
+"letter5": "A",
+"option": "D"
+},
+{
+"id": 125,
+"subject": "knowledge",
+"answer": "B",
+"letter0": "A",
+"letter5": "C",
+"option": "D"
+},
+{
+"id": 126,
+"subject": "knowledge",
+"answer": "D",
+"letter0": "A",
+"letter5": "A",
+"option": "D"
+},
+{
+"id": 127,
+"subject": "knowledge",
+"answer": "A",
+"letter0": "A",
+"letter5": "A",
+"option": "B"
+},
+{
+"id": 128,
+"subject": "knowledge",
+"answer": "C",
+"letter0": "C",
+"letter5": "C",
+"option": "C"
+},
+{
+"id": 129,
+"subject": "knowledge",
+"answer": "D",
+"letter0": "A",
+"letter5": "A",
+"option": "B"
+},
+{
+"id": 130,
+"subject": "knowledge",
+"answer": "B",
+"letter0": "A",
+"letter5": "B",
+"option": "C"
+},
+{
+"id": 131,
+"subject": "knowledge",
+"answer": "D",
+"letter0": "A",
+"letter5": "D",
+"option": "B"
+},
+{
+"id": 132,
+"subject": "reasoning",
+"answer": "A",
+"letter0": "C",
+"letter5": "B",
+"option": "A"
+},
+{
+"id": 133,
+"subject": "reasoning",
+"answer": "B",
+"letter0": "A",
+"letter5": "A",
+"option": "C"
+},
+{
+"id": 134,
+"subject": "knowledge",
+"answer": "B",
+"letter0": "C",
+"letter5": "C",
+"option": "D"
+},
+{
+"id": 135,
+"subject": "knowledge",
+"answer": "A",
+"letter0": "A",
+"letter5": "A",
+"option": "A"
+},
+{
+"id": 136,
+"subject": "knowledge",
+"answer": "C",
+"letter0": "C",
+"letter5": "A",
+"option": "A"
+},
+{
+"id": 137,
+"subject": "reasoning",
+"answer": "B",
+"letter0": "C",
+"letter5": "A",
+"option": "A"
+},
+{
+"id": 138,
+"subject": "reasoning",
+"answer": "A",
+"letter0": "C",
+"letter5": "A",
+"option": "D"
+},
+{
+"id": 139,
+"subject": "reasoning",
+"answer": "B",
+"letter0": "A",
+"letter5": "B",
+"option": "A"
+},
+{
+"id": 140,
+"subject": "knowledge",
+"answer": "B",
+"letter0": "C",
+"letter5": "A",
+"option": "C"
+},
+{
+"id": 141,
+"subject": "knowledge",
+"answer": "D",
+"letter0": "A",
+"letter5": "A",
+"option": "D"
+},
+{
+"id": 142,
+"subject": "knowledge",
+"answer": "D",
+"letter0": "D",
+"letter5": "A",
+"option": "C"
+},
+{
+"id": 143,
+"subject": "knowledge",
+"answer": "C",
+"letter0": "A",
+"letter5": "A",
+"option": "D"
+},
+{
+"id": 144,
+"subject": "knowledge",
+"answer": "B",
+"letter0": "A",
+"letter5": "C",
+"option": "C"
+},
+{
+"id": 145,
+"subject": "knowledge",
+"answer": "B",
+"letter0": "A",
+"letter5": "A",
+"option": "C"
+},
+{
+"id": 146,
+"subject": "knowledge",
+"answer": "C",
+"letter0": "A",
+"letter5": "C",
+"option": "A"
+},
+{
+"id": 147,
+"subject": "knowledge",
+"answer": "C",
+"letter0": "C",
+"letter5": "A",
+"option": "A"
+},
+{
+"id": 148,
+"subject": "knowledge",
+"answer": "B",
+"letter0": "A",
+"letter5": "A",
+"option": "D"
+},
+{
+"id": 149,
+"subject": "knowledge",
+"answer": "A",
+"letter0": "C",
+"letter5": "B",
+"option": "B"
+},
+{
+"id": 150,
+"subject": "knowledge",
+"answer": "A",
+"letter0": "C",
+"letter5": "B",
+"option": "C"
+},
+{
+"id": 151,
+"subject": "knowledge",
+"answer": "B",
+"letter0": "A",
+"letter5": "A",
+"option": "B"
+},
+{
+"id": 152,
+"subject": "knowledge",
+"answer": "D",
+"letter0": "A",
+"letter5": "B",
+"option": "C"
+},
+{
+"id": 153,
+"subject": "knowledge",
+"answer": "B",
+"letter0": "A",
+"letter5": "A",
+"option": "A"
+},
+{
+"id": 154,
+"subject": "knowledge",
+"answer": "A",
+"letter0": "A",
+"letter5": "B",
+"option": "C"
+},
+{
+"id": 155,
+"subject": "knowledge",
+"answer": "A",
+"letter0": "A",
+"letter5": "A",
+"option": "A"
+},
+{
+"id": 156,
+"subject": "knowledge",
+"answer": "B",
+"letter0": "A",
+"letter5": "B",
+"option": "D"
+},
+{
+"id": 157,
+"subject": "knowledge",
+"answer": "D",
+"letter0": "C",
+"letter5": "B",
+"option": "A"
+},
+{
+"id": 158,
+"subject": "knowledge",
+"answer": "B",
+"letter0": "C",
+"letter5": "A",
+"option": "C"
+},
+{
+"id": 159,
+"subject": "reasoning",
+"answer": "D",
+"letter0": "C",
+"letter5": "C",
+"option": "A"
+},
+{
+"id": 160,
+"subject": "knowledge",
+"answer": "B",
+"letter0": "C",
+"letter5": "D",
+"option": "D"
+},
+{
+"id": 161,
+"subject": "knowledge",
+"answer": "D",
+"letter0": "A",
+"letter5": "A",
+"option": "D"
+},
+{
+"id": 162,
+"subject": "knowledge",
+"answer": "D",
+"letter0": "A",
+"letter5": "C",
+"option": "C"
+},
+{
+"id": 163,
+"subject": "knowledge",
+"answer": "C",
+"letter0": "D",
+"letter5": "A",
+"option": "D"
+},
+{
+"id": 164,
+"subject": "knowledge",
+"answer": "A",
+"letter0": "A",
+"letter5": "C",
+"option": "D"
+},
+{
+"id": 165,
+"subject": "knowledge",
+"answer": "B",
+"letter0": "A",
+"letter5": "B",
+"option": "B"
+},
+{
+"id": 166,
+"subject": "reasoning",
+"answer": "C",
+"letter0": "A",
+"letter5": "A",
+"option": "A"
+},
+{
+"id": 167,
+"subject": "knowledge",
+"answer": "D",
+"letter0": "A",
+"letter5": "B",
+"option": "D"
+},
+{
+"id": 168,
+"subject": "knowledge",
+"answer": "B",
+"letter0": "A",
+"letter5": "A",
+"option": "A"
+},
+{
+"id": 169,
+"subject": "knowledge",
+"answer": "B",
+"letter0": "C",
+"letter5": "A",
+"option": "D"
+},
+{
+"id": 170,
+"subject": "knowledge",
+"answer": "B",
+"letter0": "A",
+"letter5": "A",
+"option": "A"
+},
+{
+"id": 171,
+"subject": "reasoning",
+"answer": "B",
+"letter0": "A",
+"letter5": "A",
+"option": "C"
+},
+{
+"id": 172,
+"subject": "knowledge",
+"answer": "B",
+"letter0": "A",
+"letter5": "C",
+"option": "B"
+},
+{
+"id": 173,
+"subject": "reasoning",
+"answer": "B",
+"letter0": "A",
+"letter5": "A",
+"option": "A"
+},
+{
+"id": 174,
+"subject": "knowledge",
+"answer": "B",
+"letter0": "A",
+"letter5": "A",
+"option": "D"
+},
+{
+"id": 175,
+"subject": "knowledge",
+"answer": "B",
+"letter0": "C",
+"letter5": "C",
+"option": "B"
+},
+{
+"id": 176,
+"subject": "knowledge",
+"answer": "B",
+"letter0": "A",
+"letter5": "A",
+"option": "D"
+},
+{
+"id": 177,
+"subject": "reasoning",
+"answer": "C",
+"letter0": "B",
+"letter5": "A",
+"option": "C"
+},
+{
+"id": 178,
+"subject": "reasoning",
+"answer": "C",
+"letter0": "B",
+"letter5": "A",
+"option": "C"
+},
+{
+"id": 179,
+"subject": "reasoning",
+"answer": "A",
+"letter0": "C",
+"letter5": "B",
+"option": "D"
+},
+{
+"id": 180,
+"subject": "knowledge",
+"answer": "B",
+"letter0": "A",
+"letter5": "A",
+"option": "B"
+},
+{
+"id": 181,
+"subject": "knowledge",
+"answer": "C",
+"letter0": "A",
+"letter5": "A",
+"option": "B"
+},
+{
+"id": 182,
+"subject": "knowledge",
+"answer": "A",
+"letter0": "A",
+"letter5": "A",
+"option": "A"
+},
+{
+"id": 183,
+"subject": "knowledge",
+"answer": "C",
+"letter0": "A",
+"letter5": "A",
+"option": "D"
+},
+{
+"id": 184,
+"subject": "knowledge",
+"answer": "A",
+"letter0": "A",
+"letter5": "A",
+"option": "D"
+},
+{
+"id": 185,
+"subject": "reasoning",
+"answer": "B",
+"letter0": "B",
+"letter5": "C",
+"option": "D"
+},
+{
+"id": 186,
+"subject": "knowledge",
+"answer": "C",
+"letter0": "C",
+"letter5": "B",
+"option": "D"
+},
+{
+"id": 187,
+"subject": "reasoning",
+"answer": "A",
+"letter0": "A",
+"letter5": "A",
+"option": "D"
+},
+{
+"id": 188,
+"subject": "knowledge",
+"answer": "C",
+"letter0": "A",
+"letter5": "A",
+"option": "A"
+},
+{
+"id": 189,
+"subject": "knowledge",
+"answer": "A",
+"letter0": "A",
+"letter5": "A",
+"option": "D"
+},
+{
+"id": 190,
+"subject": "knowledge",
+"answer": "B",
+"letter0": "C",
+"letter5": "A",
+"option": "B"
+},
+{
+"id": 191,
+"subject": "knowledge",
+"answer": "C",
+"letter0": "A",
+"letter5": "A",
+"option": "B"
+},
+{
+"id": 192,
+"subject": "knowledge",
+"answer": "C",
+"letter0": "A",
+"letter5": "A",
+"option": "B"
+},
+{
+"id": 193,
+"subject": "knowledge",
+"answer": "D",
+"letter0": "C",
+"letter5": "A",
+"option": "A"
+},
+{
+"id": 194,
+"subject": "knowledge",
+"answer": "D",
+"letter0": "A",
+"letter5": "A",
+"option": "D"
+},
+{
+"id": 195,
+"subject": "reasoning",
+"answer": "B",
+"letter0": "A",
+"letter5": "A",
+"option": "C"
+},
+{
+"id": 196,
+"subject": "knowledge",
+"answer": "A",
+"letter0": "C",
+"letter5": "C",
+"option": "C"
+},
+{
+"id": 197,
+"subject": "knowledge",
+"answer": "A",
+"letter0": "A",
+"letter5": "A",
+"option": "B"
+},
+{
+"id": 198,
+"subject": "reasoning",
+"answer": "A",
+"letter0": "A",
+"letter5": "A",
+"option": "C"
+},
+{
+"id": 199,
+"subject": "reasoning",
+"answer": "B",
+"letter0": "C",
+"letter5": "A",
+"option": "D"
+},
+{
+"id": 200,
+"subject": "knowledge",
+"answer": "A",
+"letter0": "A",
+"letter5": "A",
+"option": "B"
+},
+{
+"id": 201,
+"subject": "reasoning",
+"answer": "C",
+"letter0": "C",
+"letter5": "A",
+"option": "A"
+},
+{
+"id": 202,
+"subject": "knowledge",
+"answer": "D",
+"letter0": "C",
+"letter5": "C",
+"option": "B"
+},
+{
+"id": 203,
+"subject": "knowledge",
+"answer": "A",
+"letter0": "D",
+"letter5": "A",
+"option": "B"
+},
+{
+"id": 204,
+"subject": "reasoning",
+"answer": "D",
+"letter0": "B",
+"letter5": "A",
+"option": "C"
+},
+{
+"id": 205,
+"subject": "knowledge",
+"answer": "A",
+"letter0": "A",
+"letter5": "A",
+"option": "A"
+},
+{
+"id": 206,
+"subject": "knowledge",
+"answer": "B",
+"letter0": "A",
+"letter5": "B",
+"option": "B"
+},
+{
+"id": 207,
+"subject": "knowledge",
+"answer": "D",
+"letter0": "A",
+"letter5": "A",
+"option": "A"
+},
+{
+"id": 208,
+"subject": "reasoning",
+"answer": "D",
+"letter0": "A",
+"letter5": "A",
+"option": "D"
+},
+{
+"id": 209,
+"subject": "knowledge",
+"answer": "C",
+"letter0": "C",
+"letter5": "C",
+"option": "B"
+},
+{
+"id": 210,
+"subject": "knowledge",
+"answer": "C",
+"letter0": "A",
+"letter5": "A",
+"option": "A"
+},
+{
+"id": 211,
+"subject": "knowledge",
+"answer": "D",
+"letter0": "A",
+"letter5": "B",
+"option": "B"
+},
+{
+"id": 212,
+"subject": "reasoning",
+"answer": "A",
+"letter0": "A",
+"letter5": "B",
+"option": "B"
+},
+{
+"id": 213,
+"subject": "reasoning",
+"answer": "B",
+"letter0": "C",
+"letter5": "A",
+"option": "B"
+},
+{
+"id": 214,
+"subject": "knowledge",
+"answer": "B",
+"letter0": "C",
+"letter5": "A",
+"option": "D"
+},
+{
+"id": 215,
+"subject": "knowledge",
+"answer": "C",
+"letter0": "A",
+"letter5": "A",
+"option": "B"
+},
+{
+"id": 216,
+"subject": "reasoning",
+"answer": "D",
+"letter0": "C",
+"letter5": "A",
+"option": "C"
+},
+{
+"id": 217,
+"subject": "knowledge",
+"answer": "D",
+"letter0": "A",
+"letter5": "A",
+"option": "B"
+},
+{
+"id": 218,
+"subject": "reasoning",
+"answer": "D",
+"letter0": "C",
+"letter5": "C",
+"option": "C"
+},
+{
+"id": 219,
+"subject": "knowledge",
+"answer": "A",
+"letter0": "A",
+"letter5": "A",
+"option": "C"
+},
+{
+"id": 220,
+"subject": "knowledge",
+"answer": "A",
+"letter0": "A",
+"letter5": "B",
+"option": "C"
+},
+{
+"id": 221,
+"subject": "knowledge",
+"answer": "A",
+"letter0": "A",
+"letter5": "A",
+"option": "A"
+},
+{
+"id": 222,
+"subject": "knowledge",
+"answer": "C",
+"letter0": "A",
+"letter5": "A",
+"option": "B"
+},
+{
+"id": 223,
+"subject": "knowledge",
+"answer": "D",
+"letter0": "A",
+"letter5": "B",
+"option": "D"
+},
+{
+"id": 224,
+"subject": "knowledge",
+"answer": "B",
+"letter0": "A",
+"letter5": "A",
+"option": "C"
+},
+{
+"id": 225,
+"subject": "knowledge",
+"answer": "C",
+"letter0": "A",
+"letter5": "B",
+"option": "C"
+},
+{
+"id": 226,
+"subject": "reasoning",
+"answer": "A",
+"letter0": "C",
+"letter5": "A",
+"option": "D"
+},
+{
+"id": 227,
+"subject": "reasoning",
+"answer": "D",
+"letter0": "A",
+"letter5": "A",
+"option": "C"
+},
+{
+"id": 228,
+"subject": "knowledge",
+"answer": "C",
+"letter0": "A",
+"letter5": "B",
+"option": "D"
+},
+{
+"id": 229,
+"subject": "knowledge",
+"answer": "B",
+"letter0": "C",
+"letter5": "B",
+"option": "B"
+},
+{
+"id": 230,
+"subject": "knowledge",
+"answer": "A",
+"letter0": "A",
+"letter5": "A",
+"option": "B"
+},
+{
+"id": 231,
+"subject": "knowledge",
+"answer": "A",
+"letter0": "A",
+"letter5": "A",
+"option": "B"
+},
+{
+"id": 232,
+"subject": "knowledge",
+"answer": "B",
+"letter0": "A",
+"letter5": "A",
+"option": "D"
+},
+{
+"id": 233,
+"subject": "knowledge",
+"answer": "C",
+"letter0": "C",
+"letter5": "C",
+"option": "A"
+},
+{
+"id": 234,
+"subject": "knowledge",
+"answer": "C",
+"letter0": "C",
+"letter5": "B",
+"option": "D"
+},
+{
+"id": 235,
+"subject": "reasoning",
+"answer": "C",
+"letter0": "C",
+"letter5": "B",
+"option": "D"
+},
+{
+"id": 236,
+"subject": "reasoning",
+"answer": "B",
+"letter0": "C",
+"letter5": "C",
+"option": "C"
+},
+{
+"id": 237,
+"subject": "knowledge",
+"answer": "C",
+"letter0": "A",
+"letter5": "A",
+"option": "D"
+},
+{
+"id": 238,
+"subject": "reasoning",
+"answer": "A",
+"letter0": "B",
+"letter5": "A",
+"option": "D"
+},
+{
+"id": 239,
+"subject": "knowledge",
+"answer": "A",
+"letter0": "C",
+"letter5": "A",
+"option": "B"
+},
+{
+"id": 240,
+"subject": "knowledge",
+"answer": "B",
+"letter0": "C",
+"letter5": "C",
+"option": "D"
+},
+{
+"id": 241,
+"subject": "knowledge",
+"answer": "A",
+"letter0": "A",
+"letter5": "A",
+"option": "C"
+},
+{
+"id": 242,
+"subject": "reasoning",
+"answer": "C",
+"letter0": "C",
+"letter5": "A",
+"option": "B"
+},
+{
+"id": 243,
+"subject": "knowledge",
+"answer": "B",
+"letter0": "A",
+"letter5": "A",
+"option": "B"
+},
+{
+"id": 244,
+"subject": "knowledge",
+"answer": "C",
+"letter0": "D",
+"letter5": "C",
+"option": "D"
+},
+{
+"id": 245,
+"subject": "knowledge",
+"answer": "C",
+"letter0": "A",
+"letter5": "A",
+"option": "D"
+},
+{
+"id": 246,
+"subject": "knowledge",
+"answer": "B",
+"letter0": "A",
+"letter5": "B",
+"option": "A"
+},
+{
+"id": 247,
+"subject": "knowledge",
+"answer": "B",
+"letter0": "A",
+"letter5": "B",
+"option": "C"
+},
+{
+"id": 248,
+"subject": "knowledge",
+"answer": "C",
+"letter0": "B",
+"letter5": "B",
+"option": "B"
+},
+{
+"id": 249,
+"subject": "reasoning",
+"answer": "D",
+"letter0": "B",
+"letter5": "A",
+"option": "A"
+},
+{
+"id": 250,
+"subject": "reasoning",
+"answer": "D",
+"letter0": "A",
+"letter5": "A",
+"option": "A"
+},
+{
+"id": 251,
+"subject": "knowledge",
+"answer": "B",
+"letter0": "A",
+"letter5": "A",
+"option": "B"
+},
+{
+"id": 252,
+"subject": "knowledge",
+"answer": "B",
+"letter0": "A",
+"letter5": "A",
+"option": "A"
+},
+{
+"id": 253,
+"subject": "reasoning",
+"answer": "D",
+"letter0": "A",
+"letter5": "A",
+"option": "A"
+},
+{
+"id": 254,
+"subject": "reasoning",
+"answer": "D",
+"letter0": "C",
+"letter5": "A",
+"option": "B"
+},
+{
+"id": 255,
+"subject": "knowledge",
+"answer": "D",
+"letter0": "C",
+"letter5": "A",
+"option": "C"
+},
+{
+"id": 256,
+"subject": "knowledge",
+"answer": "D",
+"letter0": "A",
+"letter5": "C",
+"option": "D"
+},
+{
+"id": 257,
+"subject": "knowledge",
+"answer": "D",
+"letter0": "A",
+"letter5": "B",
+"option": "D"
+},
+{
+"id": 258,
+"subject": "knowledge",
+"answer": "B",
+"letter0": "A",
+"letter5": "A",
+"option": "D"
+},
+{
+"id": 259,
+"subject": "knowledge",
+"answer": "A",
+"letter0": "B",
+"letter5": "A",
+"option": "D"
+},
+{
+"id": 260,
+"subject": "reasoning",
+"answer": "A",
+"letter0": "D",
+"letter5": "A",
+"option": "B"
+},
+{
+"id": 261,
+"subject": "knowledge",
+"answer": "A",
+"letter0": "B",
+"letter5": "A",
+"option": "D"
+},
+{
+"id": 262,
+"subject": "knowledge",
+"answer": "B",
+"letter0": "A",
+"letter5": "B",
+"option": "A"
+},
+{
+"id": 263,
+"subject": "knowledge",
+"answer": "A",
+"letter0": "A",
+"letter5": "B",
+"option": "C"
+},
+{
+"id": 264,
+"subject": "knowledge",
+"answer": "C",
+"letter0": "A",
+"letter5": "A",
+"option": "A"
+},
+{
+"id": 265,
+"subject": "knowledge",
+"answer": "B",
+"letter0": "A",
+"letter5": "A",
+"option": "A"
+},
+{
+"id": 266,
+"subject": "reasoning",
+"answer": "C",
+"letter0": "B",
+"letter5": "A",
+"option": "A"
+},
+{
+"id": 267,
+"subject": "knowledge",
+"answer": "B",
+"letter0": "A",
+"letter5": "A",
+"option": "C"
+},
+{
+"id": 268,
+"subject": "knowledge",
+"answer": "D",
+"letter0": "A",
+"letter5": "B",
+"option": "D"
+},
+{
+"id": 269,
+"subject": "reasoning",
+"answer": "B",
+"letter0": "A",
+"letter5": "B",
+"option": "D"
+},
+{
+"id": 270,
+"subject": "reasoning",
+"answer": "A",
+"letter0": "C",
+"letter5": "C",
+"option": "C"
+},
+{
+"id": 271,
+"subject": "knowledge",
+"answer": "C",
+"letter0": "A",
+"letter5": "A",
+"option": "A"
+},
+{
+"id": 272,
+"subject": "knowledge",
+"answer": "C",
+"letter0": "C",
+"letter5": "A",
+"option": "A"
+},
+{
+"id": 273,
+"subject": "knowledge",
+"answer": "A",
+"letter0": "B",
+"letter5": "B",
+"option": "C"
+},
+{
+"id": 274,
+"subject": "knowledge",
+"answer": "C",
+"letter0": "C",
+"letter5": "A",
+"option": "D"
+},
+{
+"id": 275,
+"subject": "knowledge",
+"answer": "B",
+"letter0": "A",
+"letter5": "A",
+"option": "A"
+},
+{
+"id": 276,
+"subject": "knowledge",
+"answer": "B",
+"letter0": "A",
+"letter5": "B",
+"option": "A"
+},
+{
+"id": 277,
+"subject": "knowledge",
+"answer": "C",
+"letter0": "C",
+"letter5": "A",
+"option": "B"
+},
+{
+"id": 278,
+"subject": "reasoning",
+"answer": "C",
+"letter0": "A",
+"letter5": "A",
+"option": "A"
+},
+{
+"id": 279,
+"subject": "reasoning",
+"answer": "B",
+"letter0": "A",
+"letter5": "A",
+"option": "B"
+},
+{
+"id": 280,
+"subject": "knowledge",
+"answer": "C",
+"letter0": "C",
+"letter5": "A",
+"option": "D"
+},
+{
+"id": 281,
+"subject": "knowledge",
+"answer": "A",
+"letter0": "A",
+"letter5": "A",
+"option": "C"
+},
+{
+"id": 282,
+"subject": "knowledge",
+"answer": "A",
+"letter0": "A",
+"letter5": "B",
+"option": "D"
+},
+{
+"id": 283,
+"subject": "knowledge",
+"answer": "D",
+"letter0": "C",
+"letter5": "A",
+"option": "D"
+},
+{
+"id": 284,
+"subject": "knowledge",
+"answer": "B",
+"letter0": "C",
+"letter5": "C",
+"option": "D"
+},
+{
+"id": 285,
+"subject": "reasoning",
+"answer": "C",
+"letter0": "C",
+"letter5": "A",
+"option": "A"
+},
+{
+"id": 286,
+"subject": "knowledge",
+"answer": "C",
+"letter0": "C",
+"letter5": "B",
+"option": "C"
+},
+{
+"id": 287,
+"subject": "reasoning",
+"answer": "D",
+"letter0": "A",
+"letter5": "B",
+"option": "C"
+},
+{
+"id": 288,
+"subject": "knowledge",
+"answer": "A",
+"letter0": "D",
+"letter5": "A",
+"option": "A"
+},
+{
+"id": 289,
+"subject": "knowledge",
+"answer": "D",
+"letter0": "D",
+"letter5": "A",
+"option": "D"
+},
+{
+"id": 290,
+"subject": "reasoning",
+"answer": "D",
+"letter0": "A",
+"letter5": "A",
+"option": "C"
+},
+{
+"id": 291,
+"subject": "knowledge",
+"answer": "B",
+"letter0": "A",
+"letter5": "A",
+"option": "B"
+},
+{
+"id": 292,
+"subject": "knowledge",
+"answer": "A",
+"letter0": "A",
+"letter5": "B",
+"option": "C"
+},
+{
+"id": 293,
+"subject": "knowledge",
+"answer": "C",
+"letter0": "A",
+"letter5": "C",
+"option": "C"
+},
+{
+"id": 294,
+"subject": "knowledge",
+"answer": "C",
+"letter0": "A",
+"letter5": "A",
+"option": "B"
+},
+{
+"id": 295,
+"subject": "knowledge",
+"answer": "D",
+"letter0": "A",
+"letter5": "A",
+"option": "B"
+},
+{
+"id": 296,
+"subject": "knowledge",
+"answer": "C",
+"letter0": "A",
+"letter5": "A",
+"option": "A"
+},
+{
+"id": 297,
+"subject": "knowledge",
+"answer": "C",
+"letter0": "A",
+"letter5": "A",
+"option": "B"
+},
+{
+"id": 298,
+"subject": "knowledge",
+"answer": "A",
+"letter0": "A",
+"letter5": "A",
+"option": "A"
+},
+{
+"id": 299,
+"subject": "reasoning",
+"answer": "D",
+"letter0": "A",
+"letter5": "B",
+"option": "B"
+},
+{
+"id": 300,
+"subject": "knowledge",
+"answer": "B",
+"letter0": "A",
+"letter5": "A",
+"option": "A"
+},
+{
+"id": 301,
+"subject": "reasoning",
+"answer": "D",
+"letter0": "A",
+"letter5": "B",
+"option": "B"
+},
+{
+"id": 302,
+"subject": "knowledge",
+"answer": "C",
+"letter0": "D",
+"letter5": "A",
+"option": "C"
+},
+{
+"id": 303,
+"subject": "knowledge",
+"answer": "B",
+"letter0": "A",
+"letter5": "A",
+"option": "B"
+},
+{
+"id": 304,
+"subject": "knowledge",
+"answer": "C",
+"letter0": "A",
+"letter5": "B",
+"option": "A"
+},
+{
+"id": 305,
+"subject": "knowledge",
+"answer": "B",
+"letter0": "A",
+"letter5": "A",
+"option": "D"
+},
+{
+"id": 306,
+"subject": "knowledge",
+"answer": "C",
+"letter0": "A",
+"letter5": "A",
+"option": "C"
+},
+{
+"id": 307,
+"subject": "knowledge",
+"answer": "D",
+"letter0": "C",
+"letter5": "D",
+"option": "C"
+},
+{
+"id": 308,
+"subject": "knowledge",
+"answer": "B",
+"letter0": "A",
+"letter5": "B",
+"option": "C"
+},
+{
+"id": 309,
+"subject": "knowledge",
+"answer": "A",
+"letter0": "A",
+"letter5": "A",
+"option": "A"
+},
+{
+"id": 310,
+"subject": "reasoning",
+"answer": "B",
+"letter0": "C",
+"letter5": "C",
+"option": "A"
+},
+{
+"id": 311,
+"subject": "knowledge",
+"answer": "B",
+"letter0": "A",
+"letter5": "D",
+"option": "B"
+},
+{
+"id": 312,
+"subject": "knowledge",
+"answer": "D",
+"letter0": "D",
+"letter5": "A",
+"option": "D"
+},
+{
+"id": 313,
+"subject": "reasoning",
+"answer": "A",
+"letter0": "B",
+"letter5": "C",
+"option": "B"
+},
+{
+"id": 314,
+"subject": "knowledge",
+"answer": "A",
+"letter0": "C",
+"letter5": "C",
+"option": "C"
+},
+{
+"id": 315,
+"subject": "knowledge",
+"answer": "D",
+"letter0": "C",
+"letter5": "D",
+"option": "B"
+},
+{
+"id": 316,
+"subject": "knowledge",
+"answer": "A",
+"letter0": "A",
+"letter5": "A",
+"option": "C"
+},
+{
+"id": 317,
+"subject": "knowledge",
+"answer": "D",
+"letter0": "A",
+"letter5": "D",
+"option": "A"
+},
+{
+"id": 318,
+"subject": "knowledge",
+"answer": "A",
+"letter0": "D",
+"letter5": "D",
+"option": "B"
+},
+{
+"id": 319,
+"subject": "knowledge",
+"answer": "D",
+"letter0": "A",
+"letter5": "A",
+"option": "D"
+},
+{
+"id": 320,
+"subject": "reasoning",
+"answer": "A",
+"letter0": "C",
+"letter5": "C",
+"option": "A"
+},
+{
+"id": 321,
+"subject": "knowledge",
+"answer": "C",
+"letter0": "A",
+"letter5": "A",
+"option": "D"
+},
+{
+"id": 322,
+"subject": "reasoning",
+"answer": "C",
+"letter0": "A",
+"letter5": "A",
+"option": "B"
+},
+{
+"id": 323,
+"subject": "reasoning",
+"answer": "D",
+"letter0": "A",
+"letter5": "B",
+"option": "D"
+},
+{
+"id": 324,
+"subject": "reasoning",
+"answer": "B",
+"letter0": "A",
+"letter5": "C",
+"option": "D"
+},
+{
+"id": 325,
+"subject": "reasoning",
+"answer": "D",
+"letter0": "C",
+"letter5": "A",
+"option": "A"
+},
+{
+"id": 326,
+"subject": "reasoning",
+"answer": "A",
+"letter0": "A",
+"letter5": "A",
+"option": "B"
+},
+{
+"id": 327,
+"subject": "reasoning",
+"answer": "A",
+"letter0": "A",
+"letter5": "A",
+"option": "B"
+},
+{
+"id": 328,
+"subject": "reasoning",
+"answer": "D",
+"letter0": "A",
+"letter5": "B",
+"option": "D"
+},
+{
+"id": 329,
+"subject": "reasoning",
+"answer": "D",
+"letter0": "A",
+"letter5": "B",
+"option": "B"
+},
+{
+"id": 330,
+"subject": "reasoning",
+"answer": "B",
+"letter0": "A",
+"letter5": "A",
+"option": "C"
+},
+{
+"id": 331,
+"subject": "reasoning",
+"answer": "B",
+"letter0": "A",
+"letter5": "B",
+"option": "C"
+},
+{
+"id": 332,
+"subject": "reasoning",
+"answer": "B",
+"letter0": "A",
+"letter5": "A",
+"option": "A"
+},
+{
+"id": 333,
+"subject": "reasoning",
+"answer": "B",
+"letter0": "A",
+"letter5": "A",
+"option": "C"
+},
+{
+"id": 334,
+"subject": "reasoning",
+"answer": "C",
+"letter0": "C",
+"letter5": "A",
+"option": "A"
+},
+{
+"id": 335,
+"subject": "reasoning",
+"answer": "B",
+"letter0": "A",
+"letter5": "A",
+"option": "B"
+},
+{
+"id": 336,
+"subject": "reasoning",
+"answer": "D",
+"letter0": "A",
+"letter5": "A",
+"option": "A"
+},
+{
+"id": 337,
+"subject": "reasoning",
+"answer": "D",
+"letter0": "A",
+"letter5": "B",
+"option": "D"
+},
+{
+"id": 338,
+"subject": "reasoning",
+"answer": "B",
+"letter0": "A",
+"letter5": "B",
+"option": "D"
+},
+{
+"id": 339,
+"subject": "reasoning",
+"answer": "B",
+"letter0": "A",
+"letter5": "B",
+"option": "B"
+},
+{
+"id": 340,
+"subject": "reasoning",
+"answer": "A",
+"letter0": "A",
+"letter5": "C",
+"option": "C"
+},
+{
+"id": 341,
+"subject": "reasoning",
+"answer": "C",
+"letter0": "A",
+"letter5": "A",
+"option": "C"
+},
+{
+"id": 342,
+"subject": "reasoning",
+"answer": "B",
+"letter0": "B",
+"letter5": "A",
+"option": "C"
+},
+{
+"id": 343,
+"subject": "reasoning",
+"answer": "D",
+"letter0": "A",
+"letter5": "A",
+"option": "A"
+},
+{
+"id": 344,
+"subject": "reasoning",
+"answer": "C",
+"letter0": "A",
+"letter5": "A",
+"option": "A"
+},
+{
+"id": 345,
+"subject": "reasoning",
+"answer": "C",
+"letter0": "C",
+"letter5": "A",
+"option": "C"
+},
+{
+"id": 346,
+"subject": "reasoning",
+"answer": "A",
+"letter0": "C",
+"letter5": "A",
+"option": "A"
+},
+{
+"id": 347,
+"subject": "reasoning",
+"answer": "B",
+"letter0": "C",
+"letter5": "A",
+"option": "C"
+},
+{
+"id": 348,
+"subject": "reasoning",
+"answer": "D",
+"letter0": "B",
+"letter5": "A",
+"option": "B"
+},
+{
+"id": 349,
+"subject": "reasoning",
+"answer": "D",
+"letter0": "A",
+"letter5": "B",
+"option": "C"
+},
+{
+"id": 350,
+"subject": "reasoning",
+"answer": "C",
+"letter0": "A",
+"letter5": "A",
+"option": "A"
+},
+{
+"id": 351,
+"subject": "reasoning",
+"answer": "C",
+"letter0": "A",
+"letter5": "A",
+"option": "C"
+},
+{
+"id": 352,
+"subject": "reasoning",
+"answer": "B",
+"letter0": "A",
+"letter5": "A",
+"option": "B"
+},
+{
+"id": 353,
+"subject": "reasoning",
+"answer": "B",
+"letter0": "A",
+"letter5": "A",
+"option": "D"
+},
+{
+"id": 354,
+"subject": "reasoning",
+"answer": "B",
+"letter0": "A",
+"letter5": "A",
+"option": "D"
+},
+{
+"id": 355,
+"subject": "reasoning",
+"answer": "B",
+"letter0": "A",
+"letter5": "B",
+"option": "C"
+},
+{
+"id": 356,
+"subject": "reasoning",
+"answer": "B",
+"letter0": "A",
+"letter5": "A",
+"option": "A"
+},
+{
+"id": 357,
+"subject": "reasoning",
+"answer": "B",
+"letter0": "A",
+"letter5": "A",
+"option": "D"
+},
+{
+"id": 358,
+"subject": "reasoning",
+"answer": "C",
+"letter0": "A",
+"letter5": "A",
+"option": "C"
+},
+{
+"id": 359,
+"subject": "reasoning",
+"answer": "D",
+"letter0": "A",
+"letter5": "B",
+"option": "D"
+},
+{
+"id": 360,
+"subject": "reasoning",
+"answer": "C",
+"letter0": "A",
+"letter5": "A",
+"option": "C"
+},
+{
+"id": 361,
+"subject": "reasoning",
+"answer": "C",
+"letter0": "A",
+"letter5": "A",
+"option": "B"
+},
+{
+"id": 362,
+"subject": "reasoning",
+"answer": "D",
+"letter0": "A",
+"letter5": "B",
+"option": "A"
+},
+{
+"id": 363,
+"subject": "reasoning",
+"answer": "B",
+"letter0": "A",
+"letter5": "A",
+"option": "C"
+},
+{
+"id": 364,
+"subject": "reasoning",
+"answer": "A",
+"letter0": "A",
+"letter5": "A",
+"option": "A"
+},
+{
+"id": 365,
+"subject": "reasoning",
+"answer": "A",
+"letter0": "D",
+"letter5": "B",
+"option": "A"
+},
+{
+"id": 366,
+"subject": "reasoning",
+"answer": "A",
+"letter0": "C",
+"letter5": "B",
+"option": "B"
+},
+{
+"id": 367,
+"subject": "reasoning",
+"answer": "A",
+"letter0": "A",
+"letter5": "A",
+"option": "C"
+},
+{
+"id": 368,
+"subject": "reasoning",
+"answer": "C",
+"letter0": "A",
+"letter5": "A",
+"option": "D"
+},
+{
+"id": 369,
+"subject": "reasoning",
+"answer": "B",
+"letter0": "A",
+"letter5": "A",
+"option": "B"
+},
+{
+"id": 370,
+"subject": "reasoning",
+"answer": "D",
+"letter0": "A",
+"letter5": "A",
+"option": "D"
+},
+{
+"id": 371,
+"subject": "reasoning",
+"answer": "A",
+"letter0": "A",
+"letter5": "A",
+"option": "D"
+}
+]

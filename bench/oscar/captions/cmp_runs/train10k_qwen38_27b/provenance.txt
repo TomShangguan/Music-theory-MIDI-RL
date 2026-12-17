@@ -1,0 +1,6 @@
+job 9237944 node gpu2709.oscar.ccv.brown.edu model Qwen/Qwen3.8-27B-FP8 rev c3a462cc3d38cf351f3b26cbd763469eeb74ef81 flags '--no_thinking --language_model_only --max_num_seqs 128 --gpu_mem 0.94 --limit 5000 --offset 0 --revision c3a462cc3d38cf351f3b26cbd763469eeb74ef81' 2026-11-17T13:22:50-05:00
+1961e3b462e03874a316518bc9ef327d6a7ea81e9796912552721f1989ced641  strip_captions.py
+c743dfb644be8232e49cd7542ffa2d284bd1c9f0ba4901574b1aa1fa8a753c8c  midicaps_train10k_raw.jsonl
+job 9237945 node gpu2709.oscar.ccv.brown.edu model Qwen/Qwen3.8-27B-FP8 rev c3a462cc3d38cf351f3b26cbd763469eeb74ef81 flags '--no_thinking --language_model_only --max_num_seqs 128 --gpu_mem 0.94 --limit 5000 --offset 5000 --revision c3a462cc3d38cf351f3b26cbd763469eeb74ef81' 2026-11-17T13:46:37-05:00
+1961e3b462e03874a316518bc9ef327d6a7ea81e9796912552721f1989ced641  strip_captions.py
+c743dfb644be8232e49cd7542ffa2d284bd1c9f0ba4901574b1aa1fa8a753c8c  midicaps_train10k_raw.jsonl

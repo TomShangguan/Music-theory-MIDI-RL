@@ -1,0 +1,27 @@
+# Python and OS caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
+._*
+
+# Secrets (the code needs none; the Hugging Face login stays in its own cache)
+.env
+.env.*
+
+# Data, logs and results that the scripts write when run here (see README.md)
+data/
+runs/
+logs/
+docs/
+
+# Model weights and checkpoints
+*.safetensors
+*.bin
+*.pt
+*.pth
+checkpoint-*/
+
+
+# Training logs of the RL runs under bench/ are kept on purpose (see bench/README.md)
+!bench/rl/runs/

@@ -1,0 +1,67 @@
+Null test of the per-note credit (null_mixed.py), 2026-11-29. Pool: the SFT model's 15,000 benchmark outputs (v0_main_sft_v4_e1_step6506).
+chance_cap 0.5 (as in the runs):
+== combos all: 400 simulated steps of 128 prompt-blind samples
+mean advantage per note (its three tokens), by notes sounding when it starts:
+   1: +0.0958 (share 12%)  2: -0.0400 (share 15%)  3-4: -0.0052 (share 32%)  5-8: +0.0010 (share 33%)  9+: -0.0489 (share 8%)
+mean advantage per note, by note length in seconds:
+   0-0.15: +0.0198 (share 38%)  0.15-0.3: -0.0007 (share 34%)  0.3-0.6: -0.0040 (share 18%)  0.6-1.2: -0.0437 (share 6%)  1.2-: -0.0958 (share 3%)
+push toward more notes sounding: mean -0.0251, standard error 0.0061, one step's spread 0.1214, steps above 0: 45%
+push toward longer notes: mean -0.0250, standard error 0.0038, one step's spread 0.0767, steps above 0: 39%
+push sample's summed advantage vs its texture (correlation): mean -0.0439, standard error 0.0078, one step's spread 0.1567, steps above 0: 40%
+running scales at the end: {'seq': 0.1805, 'tok_intervals': 0.1735, 'tok_key': 0.4948, 'tok_polyphony': 0.0584, 'tok_range': 0.3473}
+== combos polyphony: 200 simulated steps of 128 prompt-blind samples
+mean advantage per note (its three tokens), by notes sounding when it starts:
+   1: +0.5359 (share 12%)  2: -0.1856 (share 15%)  3-4: -0.0462 (share 32%)  5-8: -0.0400 (share 33%)  9+: -0.0805 (share 8%)
+mean advantage per note, by note length in seconds:
+   0-0.15: +0.1046 (share 38%)  0.15-0.3: +0.0234 (share 34%)  0.3-0.6: -0.0781 (share 19%)  0.6-1.2: -0.2356 (share 6%)  1.2-: -0.4878 (share 3%)
+push toward more notes sounding: mean -0.0744, standard error 0.0086, one step's spread 0.1217, steps above 0: 26%
+push toward longer notes: mean -0.1387, standard error 0.0092, one step's spread 0.1299, steps above 0: 13%
+push sample's summed advantage vs its texture (correlation): mean -0.1375, standard error 0.0102, one step's spread 0.1444, steps above 0: 20%
+running scales at the end: {'seq': 0.1867, 'tok_polyphony': 0.0784}
+== combos intervals: 200 simulated steps of 128 prompt-blind samples
+mean advantage per note (its three tokens), by notes sounding when it starts:
+   1: -0.0064 (share 12%)  2: -0.0121 (share 15%)  3-4: -0.0066 (share 32%)  5-8: +0.0000 (share 33%)  9+: +0.0462 (share 8%)
+mean advantage per note, by note length in seconds:
+   0-0.15: +0.0030 (share 38%)  0.15-0.3: -0.0109 (share 34%)  0.3-0.6: +0.0031 (share 19%)  0.6-1.2: -0.0085 (share 6%)  1.2-: +0.0504 (share 3%)
+push toward more notes sounding: mean +0.0404, standard error 0.0170, one step's spread 0.2401, steps above 0: 55%
+push toward longer notes: mean +0.0071, standard error 0.0054, one step's spread 0.0763, steps above 0: 56%
+push sample's summed advantage vs its texture (correlation): mean +0.0351, standard error 0.0124, one step's spread 0.1758, steps above 0: 57%
+running scales at the end: {'seq': 0.1788, 'tok_intervals': 0.173}
+== combos range: 200 simulated steps of 128 prompt-blind samples
+mean advantage per note (its three tokens), by notes sounding when it starts:
+   1: -0.0924 (share 12%)  2: -0.0276 (share 15%)  3-4: +0.0228 (share 32%)  5-8: +0.0250 (share 33%)  9+: -0.0120 (share 8%)
+mean advantage per note, by note length in seconds:
+   0-0.15: -0.0274 (share 38%)  0.15-0.3: -0.0024 (share 34%)  0.3-0.6: +0.0298 (share 19%)  0.6-1.2: +0.0555 (share 6%)  1.2-: +0.0536 (share 3%)
+push toward more notes sounding: mean +0.0143, standard error 0.0021, one step's spread 0.0301, steps above 0: 66%
+push toward longer notes: mean +0.0259, standard error 0.0021, one step's spread 0.0302, steps above 0: 80%
+push sample's summed advantage vs its texture (correlation): mean +0.0605, standard error 0.0068, one step's spread 0.0962, steps above 0: 74%
+running scales at the end: {'seq': 0.1783, 'tok_range': 0.3593}
+== combos key: 200 simulated steps of 128 prompt-blind samples
+mean advantage per note (its three tokens), by notes sounding when it starts:
+   1: +0.0068 (share 12%)  2: -0.0008 (share 15%)  3-4: +0.0011 (share 32%)  5-8: -0.0004 (share 33%)  9+: -0.0123 (share 8%)
+mean advantage per note, by note length in seconds:
+   0-0.15: +0.0062 (share 38%)  0.15-0.3: -0.0018 (share 34%)  0.3-0.6: -0.0029 (share 19%)  0.6-1.2: -0.0090 (share 6%)  1.2-: -0.0110 (share 3%)
+push toward more notes sounding: mean -0.0050, standard error 0.0027, one step's spread 0.0387, steps above 0: 44%
+push toward longer notes: mean -0.0045, standard error 0.0026, one step's spread 0.0361, steps above 0: 48%
+push sample's summed advantage vs its texture (correlation): mean -0.0150, standard error 0.0072, one step's spread 0.1014, steps above 0: 45%
+running scales at the end: {'seq': 0.1935, 'tok_key': 0.4955}
+
+chance_cap 1.0 (no cap), pool = first half:
+== combos polyphony: 120 simulated steps of 128 prompt-blind samples
+mean advantage per note (its three tokens), by notes sounding when it starts:
+   1: -0.1158 (share 12%)  2: +0.0362 (share 15%)  3-4: +0.0183 (share 32%)  5-8: +0.0051 (share 33%)  9+: +0.0036 (share 8%)
+mean advantage per note, by note length in seconds:
+   0-0.15: -0.0270 (share 38%)  0.15-0.3: +0.0111 (share 34%)  0.3-0.6: +0.0087 (share 19%)  0.6-1.2: +0.0317 (share 7%)  1.2-: -0.0026 (share 3%)
+push toward more notes sounding: mean +0.0168, standard error 0.0110, one step's spread 0.1205, steps above 0: 59%
+push toward longer notes: mean +0.0240, standard error 0.0117, one step's spread 0.1284, steps above 0: 54%
+push sample's summed advantage vs its texture (correlation): mean +0.0082, standard error 0.0146, one step's spread 0.1597, steps above 0: 57%
+running scales at the end: {'seq': 0.1824, 'tok_polyphony': 0.0713}
+== combos range: 120 simulated steps of 128 prompt-blind samples
+mean advantage per note (its three tokens), by notes sounding when it starts:
+   1: -0.0178 (share 12%)  2: -0.0036 (share 15%)  3-4: +0.0018 (share 32%)  5-8: +0.0036 (share 33%)  9+: +0.0064 (share 8%)
+mean advantage per note, by note length in seconds:
+   0-0.15: +0.0004 (share 38%)  0.15-0.3: -0.0039 (share 34%)  0.3-0.6: +0.0035 (share 19%)  0.6-1.2: +0.0046 (share 7%)  1.2-: -0.0014 (share 3%)
+push toward more notes sounding: mean +0.0053, standard error 0.0029, one step's spread 0.0316, steps above 0: 56%
+push toward longer notes: mean +0.0005, standard error 0.0029, one step's spread 0.0318, steps above 0: 52%
+push sample's summed advantage vs its texture (correlation): mean +0.0155, standard error 0.0106, one step's spread 0.1165, steps above 0: 52%
+running scales at the end: {'seq': 0.1782, 'tok_range': 0.3183}

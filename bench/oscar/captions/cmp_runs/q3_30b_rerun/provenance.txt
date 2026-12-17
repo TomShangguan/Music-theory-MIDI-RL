@@ -1,0 +1,6 @@
+job 9168757 node gpu3104.oscar.ccv.brown.edu model Qwen/Qwen3-30B-A3B-Instruct-2507-FP8 rev default flags ' --limit 8419 --offset 0' 2026-11-16T04:52:44-05:00
+1961e3b462e03874a316518bc9ef327d6a7ea81e9796912552721f1989ced641  strip_captions.py
+c4107df2722a8f7385752339d01b3af5890d25f72ca2e58de32d5b76f6326c3a  midicaps_test_raw.jsonl
+job 9169057 node gpu3103.oscar.ccv.brown.edu model Qwen/Qwen3-30B-A3B-Instruct-2507-FP8 rev default flags ' --limit 8419 --offset 8419' 2026-11-16T05:04:28-05:00
+1961e3b462e03874a316518bc9ef327d6a7ea81e9796912552721f1989ced641  strip_captions.py
+c4107df2722a8f7385752339d01b3af5890d25f72ca2e58de32d5b76f6326c3a  midicaps_test_raw.jsonl

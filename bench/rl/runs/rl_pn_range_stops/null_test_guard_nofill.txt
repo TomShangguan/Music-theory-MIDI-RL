@@ -1,0 +1,12 @@
+== combos range, credit for all, stops 10/20/30, chance_cap 1.0, range_equal 0, guard_credit True: 100 simulated steps of 128 prompt-blind samples
+mean advantage per note (its three tokens), by notes sounding when it starts:
+   1: -0.0215 (share 12%)  2: -0.0110 (share 14%)  3-4: +0.0064 (share 31%)  5-8: +0.0053 (share 34%)  9+: +0.0059 (share 9%)
+mean advantage per note, by note length in seconds:
+   0-0.15: -0.0007 (share 40%)  0.15-0.3: -0.0034 (share 34%)  0.3-0.6: +0.0046 (share 18%)  0.6-1.2: +0.0102 (share 6%)  1.2-: +0.0025 (share 3%)
+mean advantage per note, by pitch (MIDI number; 48-53 is inside every range the generator asks for):
+   0-32: -0.0047 (share 2%)  33-47: -0.0474 (share 15%)  48-53: +0.0024 (share 10%)  54-65: +0.0139 (share 39%)  66-83: +0.0046 (share 31%)  84-127: +0.0047 (share 3%)
+push toward more notes sounding: mean +0.0068, standard error 0.0020, one step's spread 0.0195, steps above 0: 61%
+push toward longer notes: mean +0.0026, standard error 0.0021, one step's spread 0.0213, steps above 0: 54%
+push toward higher pitches: mean +0.0122, standard error 0.0069, one step's spread 0.0693, steps above 0: 59%
+push sample's summed advantage vs its texture (correlation): mean +0.0349, standard error 0.0094, one step's spread 0.0941, steps above 0: 65%
+running scales at the end: {'seq': 0.1073, 'tok_range': 0.3137}

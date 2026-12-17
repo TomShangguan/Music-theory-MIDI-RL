@@ -1,0 +1,17 @@
+job 9753697 node gpu2708.oscar.ccv.brown.edu 2026-11-29T00:08:30-05:00 budget 50 sync 0 extra '--model /users/xhuan175/scratch/midi_rl_oscar/sft/merged/sft_v4_e1_step6506 --combos key --credit pair --lr 1e-4 --w_seq 0.25 --chance_cap 0.5 --scale_ema 0.9 --adv_clip 20'
+989f3c0deb1c217fac821dfe5c65756745ede37fac55823c378f699ce80b7acd  bench/rl/base_stats.py
+1537c02444ff933df0ed703171ea2cc5a0373abfcfe20534b7de7a320c5514f2  bench/rl/credit.py
+6dc9cb663035a0a96ce9443e215dacedd30e7fe48bfe294d39edeafd3e936140  bench/rl/grpo.py
+be5cdb33490e6aa19f145f29acdf338e7671acfeee42859c55ab3db14cf373b9  bench/rl/merge_adapter.py
+ba360f871ee1e02f248df6441c987e590dc1eff5e03c2e489aa2cc2d8de4dee7  bench/rl/midi_logitsproc.py
+b673621c63b493f6fde17a469c6b79a9abbf1b01731127ba038a587dc538b0ea  bench/rl/reward_rl.py
+d7da177e08d51d617d1d19178881fe31c53260915f6213cf653876339756fa1e  bench/rl/rollout_check.py
+46c53d56fbe935ee4f3be1290bbdc9dbcb55cf35792c805fec3979d81246da1c  bench/rl/test_rl.py
+cfa5ddd81173d0f0114dd5c74106f9e2b876562041623062eac0fd76e87c973f  bench/rl/base_stats.json
+f8c445dae52d5bf1be0bb8b90e28a3925af337c54b9ba331bb7cda8bfef623a5  bench/v0/prompts.py
+f270d52ea0d1c5e6ae8e7f3ababd5dc121ede9709a421813636555a7de05156f  bench/v0/reward.py
+924325ffb488fc0211caa975fbdc7bfb5a5701ba98de33899b2dbb2bddbe1178  bench/v1/check.py
+3da77cb275cd274ed92632cd6c3389f07e0d4174b04276fa6f932929d2f4e30e  bench/v1/vocab.py
+cd813ec9de5c12cfc41167db3226a4a104471de3481e156afbb64b0bc29d068a  bench/oscar/gen_vllm.py
+a935772ff7b8beb7dc95a0055959e8eabde0503b91560edb1c9081b7ade1ec02  bench/oscar/midi_llm_utils.py
+d70d55f4b3d30bfa4a70b80943ca4f78f86b1788eb5de362d8ae65c6962c0183  bench/oscar/topk_logitsproc.py

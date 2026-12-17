@@ -1,0 +1,57 @@
+sft_v3_combo_counts.json: 796887 rows that can be used
+largest N with the benchmark's proportions: 26,298 rows per combination; planned N = 26,271 (0.999 of it)
+planned set: 394,065 rows with constraints + 43,785 caption-only rows = 437,850; 359,037 rows left out
+
+What limits N: rows for which the types hold, over the combinations that state them all
+  range                            true for   238,996 rows, stated by 8 of 15 combinations -> N <=    29,874
+  key+range                        true for   124,072 rows, stated by 4 of 15 combinations -> N <=    31,018
+  range+intervals                  true for   157,130 rows, stated by 4 of 15 combinations -> N <=    39,282
+  key                              true for   317,006 rows, stated by 8 of 15 combinations -> N <=    39,626
+  key+range+intervals              true for    91,594 rows, stated by 2 of 15 combinations -> N <=    45,797
+  range+polyphony                  true for   238,145 rows, stated by 4 of 15 combinations -> N <=    59,536
+
+Rows by combination: now (every subset of the true types equally likely) and planned
+                                         now   share     planned   share
+  key                                 34,429    4.7%      26,271    6.7%
+  range                               30,722    4.2%      26,271    6.7%
+  polyphony                          267,296   36.9%      26,271    6.7%
+  intervals                           84,594   11.7%      26,271    6.7%
+  key+range                           11,015    1.5%      26,271    6.7%
+  key+polyphony                       37,527    5.2%      26,271    6.7%
+  key+intervals                       23,865    3.3%      26,271    6.7%
+  range+polyphony                     58,233    8.0%      26,271    6.7%
+  range+intervals                     19,530    2.7%      26,271    6.7%
+  polyphony+intervals                 82,281   11.3%      26,271    6.7%
+  key+range+polyphony                 16,912    2.3%      26,271    6.7%
+  key+range+intervals                  7,783    1.1%      26,271    6.7%
+  key+polyphony+intervals             23,653    3.3%      26,271    6.7%
+  range+polyphony+intervals           19,305    2.7%      26,271    6.7%
+  key+range+polyphony+intervals        7,951    1.1%      26,271    6.7%
+  caption only                        71,791              43,785
+  shares are of the rows with constraints.
+
+Rows by number of constraint types
+  1 types: now   417,041 ( 57.5%)   planned   105,084 ( 26.7%)   benchmark  26.7%
+  2 types: now   232,451 ( 32.1%)   planned   157,626 ( 40.0%)   benchmark  40.0%
+  3 types: now    67,653 (  9.3%)   planned   105,084 ( 26.7%)   benchmark  26.7%
+  4 types: now     7,951 (  1.1%)   planned    26,271 (  6.7%)   benchmark   6.7%
+
+Rows that state each type
+  key        true for   317,006   now   163,135 ( 22.5%)   planned   210,168 ( 53.3%)
+  range      true for   238,996   now   171,451 ( 23.6%)   planned   210,168 ( 53.3%)
+  polyphony  true for   783,279   now   513,158 ( 70.8%)   planned   210,168 ( 53.3%)
+  intervals  true for   498,005   now   268,962 ( 37.1%)   planned   210,168 ( 53.3%)
+  polyphony limit 1: planned 35,028 rows (8.9% of the rows with constraints; benchmark 8.9%)
+
+Planned rows by length and number of constraint types (range-cut rows count under the length below them)
+    tokens    usable   planned   1 types   2 types   3 types   4 types   caption
+  under 192    22,883    20,821     1,844     7,157     8,961     2,859         0
+       192   174,819   125,982    23,511    48,446    38,022    10,948     5,055
+       384   179,682   112,032    25,902    43,023    28,651     7,122     7,333
+       768   164,492    84,792    23,542    30,652    17,381     3,590     9,628
+      1536   134,660    53,057    16,779    16,642     7,504     1,177    10,955
+      2046   120,351    41,166    13,506    11,706     4,565       575    10,814
+  music tokens: 693 million usable, 308 million planned
+
+For comparison, the same proportions inside every length: 337,050 rows with constraints
+fitting: 6951 rounds, largest error of a cell 1.0e-07; 42 classes

@@ -1,0 +1,234 @@
+{
+ "ALL": {
+  "items": 15000,
+  "gate": 0.9237333333333333,
+  "truncated": 0.13326666666666667,
+  "pass@1": 0.07146666666666666,
+  "partial": 0.7042996406875515,
+  "by_type": {
+   "intervals": 0.22525,
+   "key": 0.087375,
+   "polyphony": 0.33725,
+   "range": 0.032375
+  }
+ },
+ "k=1 (all combos)": {
+  "items": 4000,
+  "gate": 0.92925,
+  "truncated": 0.1275,
+  "pass@1": 0.1765,
+  "partial": 0.7124234190445093,
+  "by_type": {
+   "intervals": 0.229,
+   "key": 0.113,
+   "polyphony": 0.333,
+   "range": 0.031
+  }
+ },
+ "k=2 (all combos)": {
+  "items": 6000,
+  "gate": 0.921,
+  "truncated": 0.138,
+  "pass@1": 0.0485,
+  "partial": 0.6982827812391827,
+  "by_type": {
+   "intervals": 0.21333333333333335,
+   "key": 0.089,
+   "polyphony": 0.3263333333333333,
+   "range": 0.03166666666666667
+  }
+ },
+ "k=3 (all combos)": {
+  "items": 4000,
+  "gate": 0.925,
+  "truncated": 0.133,
+  "pass@1": 0.018,
+  "partial": 0.7064124381282704,
+  "by_type": {
+   "intervals": 0.235,
+   "key": 0.08466666666666667,
+   "polyphony": 0.3393333333333333,
+   "range": 0.03166666666666667
+  }
+ },
+ "k=4 (all combos)": {
+  "items": 1000,
+  "gate": 0.913,
+  "truncated": 0.129,
+  "pass@1": 0.003,
+  "partial": 0.6994544941870562,
+  "by_type": {
+   "intervals": 0.228,
+   "key": 0.065,
+   "polyphony": 0.368,
+   "range": 0.038
+  }
+ },
+ "key": {
+  "items": 1000,
+  "gate": 0.936,
+  "truncated": 0.118,
+  "pass@1": 0.113,
+  "partial": 0.6993469963080943,
+  "by_type": {
+   "key": 0.113
+  }
+ },
+ "range": {
+  "items": 1000,
+  "gate": 0.908,
+  "truncated": 0.173,
+  "pass@1": 0.031,
+  "partial": 0.5675522350648989,
+  "by_type": {
+   "range": 0.031
+  }
+ },
+ "polyphony": {
+  "items": 1000,
+  "gate": 0.933,
+  "truncated": 0.101,
+  "pass@1": 0.333,
+  "partial": 0.6667525139057653,
+  "by_type": {
+   "polyphony": 0.333
+  }
+ },
+ "intervals": {
+  "items": 1000,
+  "gate": 0.94,
+  "truncated": 0.118,
+  "pass@1": 0.229,
+  "partial": 0.9160419308992791,
+  "by_type": {
+   "intervals": 0.229
+  }
+ },
+ "key+range": {
+  "items": 1000,
+  "gate": 0.911,
+  "truncated": 0.158,
+  "pass@1": 0.007,
+  "partial": 0.5919072846748955,
+  "by_type": {
+   "key": 0.059,
+   "range": 0.032
+  }
+ },
+ "key+polyphony": {
+  "items": 1000,
+  "gate": 0.926,
+  "truncated": 0.121,
+  "pass@1": 0.057,
+  "partial": 0.6705620283130681,
+  "by_type": {
+   "key": 0.113,
+   "polyphony": 0.34
+  }
+ },
+ "key+intervals": {
+  "items": 1000,
+  "gate": 0.923,
+  "truncated": 0.15,
+  "pass@1": 0.04,
+  "partial": 0.7841039930708942,
+  "by_type": {
+   "intervals": 0.194,
+   "key": 0.095
+  }
+ },
+ "range+polyphony": {
+  "items": 1000,
+  "gate": 0.932,
+  "truncated": 0.123,
+  "pass@1": 0.019,
+  "partial": 0.6146822875402349,
+  "by_type": {
+   "polyphony": 0.293,
+   "range": 0.035
+  }
+ },
+ "range+intervals": {
+  "items": 1000,
+  "gate": 0.907,
+  "truncated": 0.16,
+  "pass@1": 0.021,
+  "partial": 0.7195076229500132,
+  "by_type": {
+   "intervals": 0.223,
+   "range": 0.028
+  }
+ },
+ "polyphony+intervals": {
+  "items": 1000,
+  "gate": 0.927,
+  "truncated": 0.116,
+  "pass@1": 0.147,
+  "partial": 0.8089334708859901,
+  "by_type": {
+   "intervals": 0.223,
+   "polyphony": 0.346
+  }
+ },
+ "key+range+polyphony": {
+  "items": 1000,
+  "gate": 0.93,
+  "truncated": 0.129,
+  "pass@1": 0.003,
+  "partial": 0.6270020935818182,
+  "by_type": {
+   "key": 0.066,
+   "polyphony": 0.324,
+   "range": 0.03
+  }
+ },
+ "key+range+intervals": {
+  "items": 1000,
+  "gate": 0.922,
+  "truncated": 0.148,
+  "pass@1": 0.004,
+  "partial": 0.7051246362702845,
+  "by_type": {
+   "intervals": 0.239,
+   "key": 0.079,
+   "range": 0.03
+  }
+ },
+ "key+polyphony+intervals": {
+  "items": 1000,
+  "gate": 0.923,
+  "truncated": 0.117,
+  "pass@1": 0.048,
+  "partial": 0.7601871676348273,
+  "by_type": {
+   "intervals": 0.253,
+   "key": 0.109,
+   "polyphony": 0.351
+  }
+ },
+ "range+polyphony+intervals": {
+  "items": 1000,
+  "gate": 0.925,
+  "truncated": 0.138,
+  "pass@1": 0.017,
+  "partial": 0.7333358550261514,
+  "by_type": {
+   "intervals": 0.213,
+   "polyphony": 0.343,
+   "range": 0.035
+  }
+ },
+ "key+range+polyphony+intervals": {
+  "items": 1000,
+  "gate": 0.913,
+  "truncated": 0.129,
+  "pass@1": 0.003,
+  "partial": 0.6994544941870562,
+  "by_type": {
+   "intervals": 0.228,
+   "key": 0.065,
+   "polyphony": 0.368,
+   "range": 0.038
+  }
+ }
+}
