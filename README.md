@@ -105,9 +105,6 @@ The folder READMEs have the commands. In the order of the report:
 - **Zhuyue Zhang** generated model samples and evaluated them with CLaMP 3, and wrote the scoring pipeline and the
   MIDI-to-audio renderer for that evaluation (`eval/`).
 
-Large language models and coding agents, mainly Claude Code, assisted with code, cluster jobs, analysis and writing.
-The research idea, the problem and the method design are the authors'; the report's AI use statement has the
-details.
 
 ## Sources and licences
 
